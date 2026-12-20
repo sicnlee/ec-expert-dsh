@@ -1,0 +1,805 @@
+{
+  "project": {
+    "basepath": "/scs/api",
+    "name": "数据罗盘"
+  },
+  "menu": [
+    {
+      "index": 0,
+      "_id": 11989,
+      "name": "公共分类",
+      "project_id": 1141,
+      "desc": "公共分类",
+      "uid": 2196,
+      "add_time": 1781054977,
+      "up_time": 1781054977,
+      "__v": 0,
+      "list": []
+    },
+    {
+      "index": 0,
+      "_id": 12088,
+      "name": "销售日历-订单",
+      "project_id": 1141,
+      "desc": null,
+      "uid": 1813,
+      "add_time": 1781675945,
+      "up_time": 1781675945,
+      "__v": 0,
+      "list": [
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [
+            "销售日历"
+          ],
+          "_id": 125418,
+          "method": "POST",
+          "catid": 12088,
+          "title": "数据罗盘-销售日历-订单-列表每日数据",
+          "path": "/sale-calendar-order/order-detail-date",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781676434,
+          "up_time": 1796028627
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125420,
+          "method": "POST",
+          "catid": 12088,
+          "title": "数据罗盘-销售日历-订单-所有页汇总",
+          "path": "/sale-calendar-order/order-total",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781686748,
+          "up_time": 1796028632
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125424,
+          "method": "POST",
+          "catid": 12088,
+          "title": "数据罗盘-销售日历-订单-列表汇总",
+          "path": "/api/sale-calendar-order/order",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781690816,
+          "up_time": 1796028636
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "_id": 12095,
+      "name": "销售日历-仓库SKU",
+      "project_id": 1141,
+      "desc": null,
+      "uid": 1813,
+      "add_time": 1781675964,
+      "up_time": 1781675964,
+      "__v": 0,
+      "list": [
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125421,
+          "method": "POST",
+          "catid": 12095,
+          "title": "数据罗盘-销售日历-仓库SKU-列表每日数据",
+          "path": "/api/sale-calendar-sku/sku-detail-date",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781688727,
+          "up_time": 1796207660
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125425,
+          "method": "POST",
+          "catid": 12095,
+          "title": "数据罗盘-销售日历-仓库SKU-列表汇总",
+          "path": "/api/sale-calendar-sku/sku",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781691685,
+          "up_time": 1796028599
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125426,
+          "method": "POST",
+          "catid": 12095,
+          "title": "数据罗盘-销售日历-仓库SKU-所有页汇总(✅️)",
+          "path": "/api/sale-calendar-sku/sku-total",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781691929,
+          "up_time": 1786727912
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "_id": 12074,
+      "name": "品类分析",
+      "project_id": 1141,
+      "desc": "品类分析",
+      "uid": 1813,
+      "add_time": 1781622523,
+      "up_time": 1781622523,
+      "__v": 0,
+      "list": [
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [
+            "品类分析"
+          ],
+          "_id": 125412,
+          "method": "POST",
+          "catid": 12074,
+          "title": "数据罗盘-品类分析-列表",
+          "path": "/category-analyse/page",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781622651,
+          "up_time": 1796028489
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125413,
+          "method": "POST",
+          "catid": 12074,
+          "title": "数据罗盘-品类分析-所有页汇总",
+          "path": "/category-analyse/queryTotal",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781623522,
+          "up_time": 1796028496
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [
+            "品类分析"
+          ],
+          "_id": 125414,
+          "method": "POST",
+          "catid": 12074,
+          "title": "数据罗盘-品类分析-图表",
+          "path": "/category-analyse/char",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781624018,
+          "up_time": 1796028501
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "_id": 12039,
+      "name": "销售排行榜-产品",
+      "project_id": 1141,
+      "desc": null,
+      "uid": 1813,
+      "add_time": 1781492965,
+      "up_time": 1781492965,
+      "__v": 0,
+      "list": [
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125400,
+          "method": "POST",
+          "catid": 12039,
+          "title": "数据罗盘-销售排行榜-产品-列表",
+          "path": "/sales-ranking/product-page",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781493074,
+          "up_time": 1796028508
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125401,
+          "method": "POST",
+          "catid": 12039,
+          "title": "数据罗盘-销售排行榜-产品-所有页汇总",
+          "path": "/sales-ranking/product-queryTotal",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781493969,
+          "up_time": 1796028512
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "_id": 12032,
+      "name": "销售排行榜-店铺",
+      "project_id": 1141,
+      "desc": null,
+      "uid": 1813,
+      "add_time": 1781260939,
+      "up_time": 1781260939,
+      "__v": 0,
+      "list": [
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125397,
+          "method": "POST",
+          "catid": 12032,
+          "title": "数据罗盘-销售排行榜-店铺-销售情况",
+          "path": "/ranking-list-user-account/view-list",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781261053,
+          "up_time": 1796028518
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125398,
+          "method": "POST",
+          "catid": 12032,
+          "title": "数据罗盘-销售排行榜-店铺-销售分布",
+          "path": "/ranking-list-user-account/view-list-ratio",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781491042,
+          "up_time": 1796028523
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [],
+          "_id": 125399,
+          "method": "POST",
+          "catid": 12032,
+          "title": "数据罗盘-销售排行榜-店铺-每日销售趋势",
+          "path": "/ranking-list-user-account/view-list-by-days",
+          "project_id": 1141,
+          "uid": 1813,
+          "add_time": 1781491395,
+          "up_time": 1796028528
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "_id": 11991,
+      "name": "销售排行榜-人员",
+      "project_id": 1141,
+      "desc": null,
+      "uid": 2196,
+      "add_time": 1781055048,
+      "up_time": 1781055700,
+      "__v": 0,
+      "list": [
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [
+            "数据罗盘-销售排行榜-人员(员工销售情况)"
+          ],
+          "_id": 125203,
+          "method": "POST",
+          "title": "数据罗盘-销售排行榜-人员(员工销售情况)",
+          "path": "/ranking-list-human/view-list",
+          "project_id": 1141,
+          "catid": 11991,
+          "uid": 2196,
+          "add_time": 1781056184,
+          "up_time": 1796028542
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [
+            "数据罗盘-销售排行榜-人员(员工销售分布)"
+          ],
+          "_id": 125207,
+          "method": "POST",
+          "title": "数据罗盘-销售排行榜-人员(员工销售分布)",
+          "path": "/ranking-list-human/view-list-ratio",
+          "project_id": 1141,
+          "catid": 11991,
+          "uid": 2196,
+          "add_time": 1781056185,
+          "up_time": 1796028549
+        },
+        {
+          "edit_uid": 0,
+          "status": "done",
+          "index": 0,
+          "tag": [
+            "数据罗盘-销售排行榜-人员"
+          ],
+          "_id": 125211,
+          "method": "POST",
+          "title": "数据罗盘-销售排行榜-人员(每日销售情况)",
+          "path": "/ranking-list-human/view-list-by-days",
+          "project_id": 1141,
+          "catid": 11991,
+          "uid": 2196,
+          "add_time": 1781056185,
+          "up_time": 1796028554
+        }
+      ]
+    }
+  ],
+  "apis": [
+    {
+      "_id": 125203,
+      "method": "POST",
+      "title": "数据罗盘-销售排行榜-人员(员工销售情况)",
+      "path": "/ranking-list-human/view-list",
+      "catid": 11991,
+      "tag": [
+        "数据罗盘-销售排行榜-人员(员工销售情况)"
+      ],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"description\":\"查询销售排行榜列表请求参数\",\"properties\":{\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 USD、CNY、EUR 等\",\"example\":\"USD\"},\"dimension\":{\"type\":\"string\",\"description\":\"人员维度：seller-销售负责人；purchase-采购负责人；develop-开发负责人；productSku-平台SKU绑定人员\",\"enum\":[\"seller\",\"purchase\",\"develop\",\"productSku\"],\"example\":\"seller\"},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\",\"example\":\"+8\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间\",\"enum\":[\"payTime\"],\"example\":\"payTime\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss 或 yyyy-MM（按月时使用）\",\"example\":\"2025-06-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss 或 yyyy-MM（按月时使用）\",\"example\":\"2025-06-30 23:59:59\"}},\"$$ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"description\":\"下拉筛选条件（本接口仅支持 orderType 订单类型筛选）\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型，本接口仅支持 orderType-订单类型\",\"enum\":[\"orderType\"],\"example\":\"orderType\"},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"},\"example\":[\"1\",\"2\"]}},\"$$ref\":\"#/components/schemas/SelectOptionsCondition\"}}},\"$$ref\":\"#/components/schemas/ViewListRequest\",\"required\":[\"currencyCode\",\"dimension\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d387e9df47e107d9391d1",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"sellerResponsibleCode\":{\"type\":\"string\",\"description\":\"销售负责人编码\"},\"sellerResponsibleName\":{\"type\":\"string\",\"description\":\"销售负责人名称\"},\"warehouseSkuUnitSales\":{\"type\":\"number\",\"description\":\"销售数量\"},\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售金额\"},\"grossProfit\":{\"type\":\"number\",\"description\":\"毛利\"},\"grossProfitRate\":{\"type\":\"string\",\"description\":\"毛利率\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"required\":[\"sellerResponsibleCode\",\"sellerResponsibleName\",\"warehouseSkuUnitSales\",\"salesAmountGoods\",\"grossProfit\",\"grossProfitRate\",\"currencyCode\",\"currencySymbol\"]},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "desc": "<p>查询销售排行榜列表，支持按人员维度分组，按时间范围、币种、订单类型筛选</p>\n",
+      "markdown": "查询销售排行榜列表，支持按人员维度分组，按时间范围、币种、订单类型筛选"
+    },
+    {
+      "_id": 125207,
+      "method": "POST",
+      "title": "数据罗盘-销售排行榜-人员(员工销售分布)",
+      "path": "/ranking-list-human/view-list-ratio",
+      "catid": 11991,
+      "tag": [
+        "数据罗盘-销售排行榜-人员(员工销售分布)"
+      ],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"description\":\"查询销售排行榜人员占比请求参数（无需分页）\",\"properties\":{\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 USD、CNY、EUR 等\",\"example\":\"USD\"},\"dimension\":{\"type\":\"string\",\"description\":\"人员维度：seller-销售负责人；purchase-采购负责人；develop-开发负责人；productSku-平台SKU绑定人员\",\"enum\":[\"seller\",\"purchase\",\"develop\",\"productSku\"],\"example\":\"seller\"},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\",\"example\":\"+8\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间\",\"enum\":[\"payTime\"],\"example\":\"payTime\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss 或 yyyy-MM（按月时使用）\",\"example\":\"2025-06-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss 或 yyyy-MM（按月时使用）\",\"example\":\"2025-06-30 23:59:59\"}},\"$$ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"description\":\"下拉筛选条件（本接口仅支持 orderType 订单类型筛选）\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型，本接口仅支持 orderType-订单类型\",\"enum\":[\"orderType\"],\"example\":\"orderType\"},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"},\"example\":[\"1\",\"2\"]}},\"$$ref\":\"#/components/schemas/SelectOptionsCondition\"}}},\"$$ref\":\"#/components/schemas/ViewListRatioRequest\",\"required\":[\"currencyCode\",\"dimension\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38859df47e107d9391d2",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"sellerResponsibleCode\":{\"type\":\"string\",\"description\":\"销售负责人编码\"},\"sellerResponsibleName\":{\"type\":\"string\",\"description\":\"销售负责人名称\"},\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售金额\"},\"salesAmountGoodsRatio\":{\"type\":\"string\",\"description\":\"销售金额比率\"}},\"required\":[\"sellerResponsibleCode\",\"sellerResponsibleName\",\"salesAmountGoods\",\"salesAmountGoodsRatio\"]},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "desc": "<p>查询销售排行榜列表中各人员的销售金额占比，返回前20名及其他汇总</p>\n",
+      "markdown": "查询销售排行榜列表中各人员的销售金额占比，返回前20名及其他汇总"
+    },
+    {
+      "_id": 125211,
+      "method": "POST",
+      "title": "数据罗盘-销售排行榜-人员(每日销售情况)",
+      "path": "/ranking-list-human/view-list-by-days",
+      "catid": 11991,
+      "tag": [
+        "数据罗盘-销售排行榜-人员"
+      ],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"description\":\"查询销售排行榜人员每日报告请求参数（RankingListHumanDto，继承 SearchConditionDto，额外支持 human 人员筛选）\",\"properties\":{\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 USD、CNY、EUR 等\",\"example\":\"USD\"},\"dimension\":{\"type\":\"string\",\"description\":\"人员维度：seller-销售负责人；purchase-采购负责人；develop-开发负责人；productSku-平台SKU绑定人员\",\"enum\":[\"seller\",\"purchase\",\"develop\",\"productSku\"],\"example\":\"seller\"},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\",\"example\":\"+8\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间\",\"enum\":[\"payTime\"],\"example\":\"payTime\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss 或 yyyy-MM（按月时使用）\",\"example\":\"2025-06-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss 或 yyyy-MM（按月时使用）\",\"example\":\"2025-06-30 23:59:59\"}},\"$$ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"description\":\"下拉筛选条件（本接口仅支持 orderType 订单类型筛选）\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型，本接口仅支持 orderType-订单类型\",\"enum\":[\"orderType\"],\"example\":\"orderType\"},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"},\"example\":[\"1\",\"2\"]}},\"$$ref\":\"#/components/schemas/SelectOptionsCondition\"}}},\"$$ref\":\"#/components/schemas/ViewListByDaysRequest\",\"required\":[\"currencyCode\",\"dimension\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d388a9df47e107d9391d3",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"dataDate\":{\"type\":\"string\",\"description\":\"销售日期\"},\"warehouseSkuUnitSales\":{\"type\":\"number\",\"description\":\"销售数量\"},\"salesAmountGoods\":{\"type\":\"string\",\"description\":\"销售金额\"},\"grossProfit\":{\"type\":\"string\",\"description\":\"毛利\"},\"grossProfitRate\":{\"type\":\"string\",\"description\":\"毛利率\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"required\":[\"dataDate\",\"warehouseSkuUnitSales\",\"salesAmountGoods\",\"grossProfit\",\"grossProfitRate\",\"currencyCode\",\"currencySymbol\"]},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "desc": "<p>查询销售排行榜中指定人员在每日/每月的销售数据趋势，入参为 RankingListHumanDto（继承 SearchConditionDto，额外支持 human 人员筛选）</p>\n",
+      "markdown": "查询销售排行榜中指定人员在每日/每月的销售数据趋势，入参为 RankingListHumanDto（继承 SearchConditionDto，额外支持 human 人员筛选）"
+    },
+    {
+      "_id": 125397,
+      "method": "POST",
+      "title": "数据罗盘-销售排行榜-店铺-销售情况",
+      "path": "/ranking-list-user-account/view-list",
+      "catid": 12032,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR等\",\"enum\":[\"RMB\"]},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\",\"enum\":[\"payTime\"]},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：orderType-订单类型；platform-平台；userAccount-店铺\",\"enum\":[\"orderType\",\"platform\",\"userAccount\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"}}}}}},\"required\":[\"currencyCode\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38669df47e107d9391ce",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"description\":\"销售排行榜店铺Vo\",\"properties\":{\"userAccount\":{\"type\":\"string\",\"description\":\"店铺账号\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺别名\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"warehouseSkuUnitSales\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"销量\"},\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售金额（保留3位小数）\"},\"grossProfit\":{\"type\":\"number\",\"description\":\"毛利\"},\"grossProfitRate\":{\"type\":\"string\",\"description\":\"毛利率（百分比格式，如：12.34%）\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号（如 $、¥、€）\"}},\"$$ref\":\"#/components/schemas/RankingListUserAccountVo\"},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}},\"$$ref\":\"#/components/schemas/DataResultListRankingListUserAccountVo\"}",
+      "desc": "<p>获取店铺维度的销售排行图表，以柱状图+折线图展示各店铺的销量、订单总金额、毛利排名。<br>\n当用户需要对比各店铺销售业绩、识别头部/尾部店铺或了解店铺销售概况时使用。<br>\n图表视图，不支持分页；支持按平台和订单类型筛选；需指定日期范围。</p>\n",
+      "markdown": "获取店铺维度的销售排行图表，以柱状图+折线图展示各店铺的销量、订单总金额、毛利排名。\n当用户需要对比各店铺销售业绩、识别头部/尾部店铺或了解店铺销售概况时使用。\n图表视图，不支持分页；支持按平台和订单类型筛选；需指定日期范围。"
+    },
+    {
+      "_id": 125398,
+      "method": "POST",
+      "title": "数据罗盘-销售排行榜-店铺-销售分布",
+      "path": "/ranking-list-user-account/view-list-ratio",
+      "catid": 12032,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR等\",\"enum\":[\"RMB\"]},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\",\"enum\":[\"payTime\"]},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：orderType-订单类型；platform-平台；userAccount-店铺\",\"enum\":[\"orderType\",\"platform\",\"userAccount\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"}}}}}},\"required\":[\"currencyCode\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d386b9df47e107d9391cf",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"description\":\"销售排行榜店铺占比Vo\",\"properties\":{\"userAccount\":{\"type\":\"string\",\"description\":\"店铺账号\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺别名\"},\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售金额（保留3位小数）\"},\"salesAmountGoodsRatio\":{\"type\":\"string\",\"description\":\"占比（百分比格式，如：12.34%）\"}},\"$$ref\":\"#/components/schemas/RankingListUserAccountRatioVo\"},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}},\"$$ref\":\"#/components/schemas/DataResultListRankingListUserAccountRatioVo\"}",
+      "desc": "<p>获取店铺维度的销售分布环形饼图，展示各店铺的订单总金额和占比百分比。<br>\n当用户需要分析各店铺销售额贡献度、查看销售集中度或对比店铺占比时使用。<br>\n图表视图；点击可联动右边每日销售趋势；需指定日期范围。</p>\n",
+      "markdown": "获取店铺维度的销售分布环形饼图，展示各店铺的订单总金额和占比百分比。\n当用户需要分析各店铺销售额贡献度、查看销售集中度或对比店铺占比时使用。\n图表视图；点击可联动右边每日销售趋势；需指定日期范围。"
+    },
+    {
+      "_id": 125399,
+      "method": "POST",
+      "title": "数据罗盘-销售排行榜-店铺-每日销售趋势",
+      "path": "/ranking-list-user-account/view-list-by-days",
+      "catid": 12032,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR等\",\"enum\":[\"RMB\"]},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\",\"enum\":[\"payTime\"]},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：orderType-订单类型；platform-平台；userAccount-店铺\",\"enum\":[\"orderType\",\"platform\",\"userAccount\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"}}}}}},\"required\":[\"currencyCode\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38709df47e107d9391d0",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"description\":\"销售排行榜店铺每日报告Vo\",\"properties\":{\"dataDate\":{\"type\":\"string\",\"description\":\"日期\"},\"warehouseSkuUnitSales\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"销量\"},\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售金额（保留3位小数）\"},\"grossProfit\":{\"type\":\"number\",\"description\":\"毛利\"},\"grossProfitRate\":{\"type\":\"string\",\"description\":\"毛利率（百分比格式，如：12.34%）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号（如 $、¥、€）\"}},\"$$ref\":\"#/components/schemas/RankingListUserAccountDaysVo\"},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}},\"$$ref\":\"#/components/schemas/DataResultListRankingListUserAccountDaysVo\"}",
+      "desc": "<p>获取店铺维度的每日销售趋势图表，以柱状图展示每日订单总金额和毛利，以折线图展示每日销量。<br>\n当用户需要了解店铺销售走势、识别销量波动规律或对比不同日期表现时使用。<br>\n图表视图；可通过点击左侧销售分布饼图联动筛选特定店铺；需指定日期范围。</p>\n",
+      "markdown": "获取店铺维度的每日销售趋势图表，以柱状图展示每日订单总金额和毛利，以折线图展示每日销量。\n当用户需要了解店铺销售走势、识别销量波动规律或对比不同日期表现时使用。\n图表视图；可通过点击左侧销售分布饼图联动筛选特定店铺；需指定日期范围。"
+    },
+    {
+      "_id": 125400,
+      "method": "POST",
+      "title": "数据罗盘-销售排行榜-产品-列表",
+      "path": "/sales-ranking/product-page",
+      "catid": 12039,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码\",\"default\":1},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小\",\"default\":20},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，默认：warehouseSkuUnitSales\",\"enum\":[\"warehouseSkuUnitSales\"]},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序方式：desc-降序；asc-升序\",\"enum\":[\"desc\",\"asc\"]},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR等\",\"enum\":[\"RMB\"]},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\"},\"timeType\":{\"type\":\"string\",\"enum\":[\"payTime\"],\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；userAccount-店铺；warehouse-仓库；site-站点；orderType-订单类型\",\"enum\":[\"platform\",\"userAccount\",\"warehouse\",\"site\",\"orderType\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"}}}}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入条件查询列表\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：warehouseSku-仓库SKU，productTitle-产品名称，productStyle-产品款式\",\"enum\":[\"warehouseSku\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入的值列表\",\"items\":{\"type\":\"string\"}}}}}},\"required\":[\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d385c9df47e107d9391cc",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺别名\"},\"site\":{\"type\":\"string\",\"description\":\"站点\"},\"warehouseSkuId\":{\"type\":\"number\",\"description\":\"仓库SKU ID\"},\"warehouseSku\":{\"type\":\"string\",\"description\":\"仓库SKU\"},\"productTitle\":{\"type\":\"string\",\"description\":\"产品标题\"},\"pdPicUrl\":{\"type\":\"string\",\"description\":\"商品图片URL\"},\"pdPicUrlResize\":{\"type\":\"string\",\"description\":\"标准化商品图片URL\"},\"warehouseSkuUnitSales\":{\"type\":\"number\",\"description\":\"销量\"},\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售额\"},\"warehouseSkuUnitSalesMonthAvg\":{\"type\":\"null\",\"description\":\"上月日均销量\"},\"salesAmountGoodsMonthAvg\":{\"type\":\"null\",\"description\":\"上月日均销售额\"},\"grossProfit\":{\"type\":\"number\",\"description\":\"毛利\"},\"grossProfitRateBigDecimal\":{\"type\":\"number\",\"description\":\"毛利\"},\"grossProfitRate\":{\"type\":\"string\",\"description\":\"毛利率\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"货币代码\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"货币符号\"}},\"required\":[\"platform\",\"userAccount\",\"platformUserName\",\"site\",\"warehouseSkuId\",\"warehouseSku\",\"productTitle\",\"pdPicUrl\",\"pdPicUrlResize\",\"warehouseSkuUnitSales\",\"salesAmountGoods\",\"warehouseSkuUnitSalesMonthAvg\",\"salesAmountGoodsMonthAvg\",\"grossProfit\",\"grossProfitRateBigDecimal\",\"grossProfitRate\",\"currencyCode\",\"currencySymbol\"]},\"description\":\"返回真实列表\"},\"total\":{\"type\":\"number\",\"description\":\"总数\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "desc": "<p>查询产品维度的销售排行列表，展示各产品（含图片）的平台、店铺、站点、销量、订单总金额、上月日均销量、上月日均销售额、毛利和毛利率。<br>\n当用户需要找出畅销/滞销产品、分析产品销售表现或对比产品盈利能力时使用。<br>\n分页列表；支持按平台、店铺、仓库筛选和仓库SKU搜索；支持自定义列；需指定日期范围。</p>\n",
+      "markdown": "查询产品维度的销售排行列表，展示各产品（含图片）的平台、店铺、站点、销量、订单总金额、上月日均销量、上月日均销售额、毛利和毛利率。\n当用户需要找出畅销/滞销产品、分析产品销售表现或对比产品盈利能力时使用。\n分页列表；支持按平台、店铺、仓库筛选和仓库SKU搜索；支持自定义列；需指定日期范围。"
+    },
+    {
+      "_id": 125401,
+      "method": "POST",
+      "title": "数据罗盘-销售排行榜-产品-所有页汇总",
+      "path": "/sales-ranking/product-queryTotal",
+      "catid": 12039,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码\",\"default\":1},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小\",\"default\":20},\"pageTotalType\":{\"type\":\"integer\",\"description\":\"页面汇总类型：0-当前页汇总；1-所有页汇总，默认值 1\",\"enum\":[0,1],\"default\":1},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，默认：warehouseSkuUnitSales\",\"enum\":[\"warehouseSkuUnitSales\"]},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序方式：desc-降序；asc-升序\",\"enum\":[\"desc\",\"asc\"]},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR等\",\"enum\":[\"RMB\"]},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\",\"enum\":[\"payTime\"]},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；userAccount-店铺；warehouse-仓库；site-站点；orderType-订单类型\",\"enum\":[\"platform\",\"userAccount\",\"warehouse\",\"site\",\"orderType\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"}}}}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入条件查询列表\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：warehouseSku-仓库SKU，productTitle-产品名称，productStyle-产品款式\",\"enum\":[\"productStyle\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入的值列表\",\"items\":{\"type\":\"string\"}}}}}},\"required\":[\"pageNo\",\"pageSize\",\"pageTotalType\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38609df47e107d9391cd",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"totalWarehouseSkuUnitSales\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"总销量\"},\"totalSalesAmountGoods\":{\"type\":\"number\",\"description\":\"总销售额（保留3位小数）\"},\"totalGrossProfit\":{\"type\":\"number\",\"description\":\"总毛利（保留3位小数）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号（如 $、¥、€）\"}},\"$$ref\":\"#/components/schemas/SalesRankingProductStatisticsVo\",\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}},\"$$ref\":\"#/components/schemas/DataResultSalesRankingProductStatisticsVo\"}",
+      "desc": "<p>获取产品销售排行的所有页汇总数据，底部显示合计行包含总销量、总订单金额、总毛利等。<br>\n当用户需要查看产品销售排行的整体概览或导出汇总统计时使用。<br>\n仍为分页展示但底部含全量合计行。</p>\n",
+      "markdown": "获取产品销售排行的所有页汇总数据，底部显示合计行包含总销量、总订单金额、总毛利等。\n当用户需要查看产品销售排行的整体概览或导出汇总统计时使用。\n仍为分页展示但底部含全量合计行。"
+    },
+    {
+      "_id": 125412,
+      "method": "POST",
+      "title": "数据罗盘-品类分析-列表",
+      "path": "/category-analyse/page",
+      "catid": 12074,
+      "tag": [
+        "品类分析"
+      ],
+      "req_body_type": "json",
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：付款时间：payTime 发货时间：shipTime 审核时间：auditTime 创建时间：createTime\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区，例：+8\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式: yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式: yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeType\",\"timeZone\",\"startTime\",\"endTime\"],\"description\":\"时间条件\"},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"platform：平台 userAccount：店铺 country：国家 orderType：订单类型 warehousePcName1：品类\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"值\"}}},\"description\":\"筛选类型\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种代码，例：RMB\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码，默认1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"页大小，默认20\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，例：saleQty\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序顺序，例：desc\"}},\"required\":[\"currencyCode\",\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38499df47e107d9391c9",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"warehousePcName1Id\":{\"type\":\"string\",\"description\":\"一级品类代码\"},\"warehousePcName2Id\":{\"type\":\"string\",\"description\":\"二级品类代码\"},\"warehousePcName3Id\":{\"type\":\"string\",\"description\":\"三级品类代码\"},\"warehousePcName1\":{\"type\":\"string\",\"description\":\"一级品类\"},\"warehousePcName2\":{\"type\":\"string\",\"description\":\"二级品类\"},\"warehousePcName3\":{\"type\":\"string\",\"description\":\"三级品类\"},\"recipientCountry\":{\"type\":\"string\",\"description\":\"收货国家\"},\"countryName\":{\"type\":\"string\",\"description\":\"国家名称\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"saleQty\":{\"type\":\"number\",\"description\":\"销量\"},\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售金额\"},\"totalRevenue\":{\"type\":\"number\",\"description\":\"总收入\"},\"grossCharge\":{\"type\":\"number\",\"description\":\"总支出\"},\"grossProfit\":{\"type\":\"number\",\"description\":\"毛利\"},\"grossProfitRate\":{\"type\":\"string\",\"description\":\"毛利率\"}},\"required\":[\"warehousePcName1Id\",\"warehousePcName2Id\",\"warehousePcName3Id\",\"warehousePcName1\",\"warehousePcName2\",\"warehousePcName3\",\"recipientCountry\",\"countryName\",\"currencyCode\",\"currencySymbol\",\"saleQty\",\"salesAmountGoods\",\"totalRevenue\",\"grossCharge\",\"grossProfit\",\"grossProfitRate\"]},\"description\":\"返回真实列表\"},\"total\":{\"type\":\"number\",\"description\":\"总数\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "desc": "<p>查询品类维度的销售分析列表，展示各品类（一级/二级/三级）在不同收货国家的销量、总收入、总支出、毛利及毛利率。<br>\n当用户需要分析各品类销售表现、对比品类盈利能力或按国家维度分析品类销售时使用。<br>\n支持按平台、店铺、国家、品类、订单类型筛选；需指定日期范围。</p>\n",
+      "markdown": "查询品类维度的销售分析列表，展示各品类（一级/二级/三级）在不同收货国家的销量、总收入、总支出、毛利及毛利率。\n当用户需要分析各品类销售表现、对比品类盈利能力或按国家维度分析品类销售时使用。\n支持按平台、店铺、国家、品类、订单类型筛选；需指定日期范围。"
+    },
+    {
+      "_id": 125413,
+      "method": "POST",
+      "title": "数据罗盘-品类分析-所有页汇总",
+      "path": "/category-analyse/queryTotal",
+      "catid": 12074,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"pageTotalType\":{\"type\":\"number\",\"description\":\"页面汇总类型 0-当前页汇总  1-所有页汇总\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：付款时间：payTime 发货时间：shipTime 审核时间：auditTime 创建时间：createTime\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区，例：+8\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式: yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式: yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeType\",\"timeZone\",\"startTime\",\"endTime\"],\"description\":\"时间条件\"},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"platform：平台 userAccount：店铺 country：国家 orderType：订单类型 warehousePcName1：品类\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"值\"}}},\"description\":\"筛选类型\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种代码，例：RMB\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码，默认1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"页大小，默认20\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，例：saleQty\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序顺序，例：desc\"}},\"required\":[\"currencyCode\",\"pageSize\",\"pageNo\",\"sortField\",\"sortOrder\",\"pageTotalType\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38509df47e107d9391ca",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"saleQtyTotal\":{\"type\":\"number\",\"description\":\"销量汇总\"},\"salesAmountGoodsTotal\":{\"type\":\"number\",\"description\":\"销售金额汇总\"},\"totalRevenueTotal\":{\"type\":\"number\",\"description\":\"总收入汇总\"},\"grossChargeTotal\":{\"type\":\"number\",\"description\":\"总支出汇总\"},\"grossProfitTotal\":{\"type\":\"number\",\"description\":\"毛利汇总\"},\"grossProfitRateTotal\":{\"type\":\"number\",\"description\":\"毛利率\"}},\"description\":\"返回数据\",\"required\":[\"grossProfitRateTotal\"]},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "desc": "<p>获取品类分析的所有页汇总数据，底部显示合计行包含总销量、总收入、总支出、总毛利等。<br>\n当用户需要查看品类分析的整体概览或导出汇总统计时使用。<br>\n仍为分页展示但底部含全量合计行。</p>\n",
+      "markdown": "获取品类分析的所有页汇总数据，底部显示合计行包含总销量、总收入、总支出、总毛利等。\n当用户需要查看品类分析的整体概览或导出汇总统计时使用。\n仍为分页展示但底部含全量合计行。"
+    },
+    {
+      "_id": 125414,
+      "method": "POST",
+      "title": "数据罗盘-品类分析-图表",
+      "path": "/category-analyse/char",
+      "catid": 12074,
+      "tag": [
+        "品类分析"
+      ],
+      "req_body_type": "json",
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：付款时间：payTime 发货时间：shipTime 审核时间：auditTime 创建时间：createTime\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区，例：+8\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式: yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式: yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeType\",\"timeZone\",\"startTime\",\"endTime\"],\"description\":\"时间条件\"},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"platform：平台 userAccount：店铺 country：国家 orderType：订单类型 warehousePcName1：品类\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"值\"}}},\"description\":\"筛选类型\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种代码，例：RMB\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码，默认1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"页大小，默认20\"}},\"required\":[\"timeCondition\",\"currencyCode\",\"pageNo\",\"pageSize\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38559df47e107d9391cb",
+          "name": "Content-Type",
+          "value": "application/json",
+          "example": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"site\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\",\"description\":\"Id\"},\"value\":{\"type\":\"string\",\"description\":\"值\"},\"name\":{\"type\":\"string\",\"description\":\"名称\"},\"amount\":{\"type\":\"string\",\"description\":\"金额\"},\"percentage\":{\"type\":\"string\",\"description\":\"百分比\"},\"countryName\":{\"type\":[\"string\",\"null\"],\"description\":\"国家\"},\"child\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\",\"description\":\"Id\"},\"value\":{\"type\":\"string\",\"description\":\"值\"},\"name\":{\"type\":\"string\",\"description\":\"名称\"},\"amount\":{\"type\":\"string\",\"description\":\"金额\"},\"percentage\":{\"type\":\"string\",\"description\":\"百分比\"},\"countryName\":{\"type\":\"string\",\"description\":\"国家\"}},\"required\":[\"id\",\"value\",\"name\",\"amount\",\"percentage\",\"countryName\"]}}},\"required\":[\"id\",\"value\",\"name\",\"amount\",\"percentage\",\"countryName\",\"child\"]},\"description\":\"站点\"},\"siteByCat\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\",\"description\":\"Id\"},\"value\":{\"type\":\"string\",\"description\":\"值\"},\"name\":{\"type\":\"string\",\"description\":\"名称\"},\"amount\":{\"type\":\"string\",\"description\":\"金额\"},\"percentage\":{\"type\":\"string\",\"description\":\"百分比\"},\"countryName\":{\"type\":\"string\",\"description\":\"国家\"}},\"required\":[\"id\",\"value\",\"name\",\"amount\",\"percentage\",\"countryName\"]},\"description\":\"站点-国家\"},\"cat\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\",\"description\":\"Id\"},\"value\":{\"type\":\"string\",\"description\":\"值\"},\"name\":{\"type\":\"string\",\"description\":\"名称\"},\"amount\":{\"type\":\"string\",\"description\":\"金额\"},\"percentage\":{\"type\":\"string\",\"description\":\"百分比\"},\"countryName\":{\"type\":\"string\",\"description\":\"国家\"},\"child\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\",\"description\":\"Id\"},\"value\":{\"type\":\"string\",\"description\":\"值\"},\"name\":{\"type\":\"string\",\"description\":\"名称\"},\"amount\":{\"type\":\"string\",\"description\":\"金额\"},\"percentage\":{\"type\":\"string\",\"description\":\"百分比\"},\"countryName\":{\"type\":[\"string\",\"null\"],\"description\":\"国家\"}},\"required\":[\"id\",\"value\",\"name\",\"amount\",\"percentage\",\"countryName\"]}}},\"required\":[\"id\",\"value\",\"name\",\"amount\",\"percentage\",\"countryName\",\"child\"]},\"description\":\"品类\"},\"catBySite\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\",\"description\":\"Id\"},\"value\":{\"type\":\"string\",\"description\":\"值\"},\"name\":{\"type\":\"string\",\"description\":\"名称\"},\"amount\":{\"type\":\"string\",\"description\":\"金额\"},\"percentage\":{\"type\":\"string\",\"description\":\"百分比\"},\"countryName\":{\"type\":[\"string\",\"null\"],\"description\":\"国家\"}},\"required\":[\"id\",\"value\",\"name\",\"amount\",\"percentage\",\"countryName\"]},\"description\":\"品类-国家\"},\"mark\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "desc": "<p>查询品类维度的销售分析图表，展示各品类（一级/二级/三级）在不同收货国家的销量、总收入、总支出、毛利及毛利率。<br>\n当用户需要分析各品类销售表现、对比品类盈利能力或按国家维度分析品类销售时使用。<br>\n支持按平台、店铺、国家、品类、订单类型筛选；需指定日期范围。</p>\n",
+      "markdown": "查询品类维度的销售分析图表，展示各品类（一级/二级/三级）在不同收货国家的销量、总收入、总支出、毛利及毛利率。\n当用户需要分析各品类销售表现、对比品类盈利能力或按国家维度分析品类销售时使用。\n支持按平台、店铺、国家、品类、订单类型筛选；需指定日期范围。"
+    },
+    {
+      "_id": 125418,
+      "method": "POST",
+      "title": "数据罗盘-销售日历-订单-列表每日数据",
+      "path": "/sale-calendar-order/order-detail-date",
+      "catid": 12088,
+      "tag": [
+        "销售日历"
+      ],
+      "req_body_type": "json",
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；site-站点；userAccount-店铺；warehouse-仓库；orderType-订单类型\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉选中的值列表\"}}},\"description\":\"下拉筛选条件列表\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"description\":\"时间筛选条件\",\"required\":[\"timeType\",\"timeZone\",\"startTime\",\"endTime\"]},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：platformSku-SellerSKU，warehouseSku-仓库SKU，productTitle-产品名称，productStyle-产品款式\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"输入的值列表\"}}},\"description\":\"输入条件查询列表\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR、GBP、JPY、AUD\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，例：orderCount\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序顺序，例：desc\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码，默认1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"页大小，默认20\"},\"convertOrder\":{\"type\":\"string\",\"description\":\"数据转换正序或倒序，1-正序；2-倒序\"}},\"required\":[\"currencyCode\",\"sortField\",\"sortOrder\",\"pageNo\",\"pageSize\",\"convertOrder\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38d39df47e107d9391d5",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"object\",\"properties\":{\"数据ID\":{\"type\":\"object\",\"properties\":{\"yyyy-MM-dd\":{\"type\":\"object\",\"properties\":{\"orderCount\":{\"type\":\"number\",\"description\":\"总订单数\"},\"totalAmount\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"description\":\"日期：2026-06-18\"}},\"description\":\"数据ID,关联\\\"销售日历-订单-列表汇总\\\"\"},\"totalData\":{\"type\":\"object\",\"properties\":{\"yyyy-MM-dd\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\",\"description\":\"总订单数\"},\"totalAmountTotal\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"description\":\"日期：2026-06-18\"}},\"description\":\"总数据\"}},\"description\":\"返回真实列表\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "desc": "<p>查询销售日历中的订单列表，按日期维度展示每日订单数量和金额，表头以日期（含星期）为列。<br>\n当用户需要查看每日销售节奏、对比各店铺每日订单量或追踪日常销售趋势时使用。<br>\n数据按日历格式展示（日期为列）；支持按平台、站点、店铺、仓库、订单类型筛选；需指定日期范围。</p>\n",
+      "markdown": "查询销售日历中的订单列表，按日期维度展示每日订单数量和金额，表头以日期（含星期）为列。\n当用户需要查看每日销售节奏、对比各店铺每日订单量或追踪日常销售趋势时使用。\n数据按日历格式展示（日期为列）；支持按平台、站点、店铺、仓库、订单类型筛选；需指定日期范围。"
+    },
+    {
+      "_id": 125420,
+      "method": "POST",
+      "title": "数据罗盘-销售日历-订单-所有页汇总",
+      "path": "/sale-calendar-order/order-total",
+      "catid": 12088,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；site-站点；userAccount-店铺；warehouse-仓库；orderType-订单类型\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉选中的值列表\"}}},\"description\":\"下拉筛选条件列表\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时区\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"description\":\"时间筛选条件\",\"required\":[\"timeType\",\"timeZone\",\"startTime\",\"endTime\"]},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：platformSku-SellerSKU，warehouseSku-仓库SKU，productTitle-产品名称，productStyle-产品款式\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"输入的值列表\"}}},\"description\":\"输入条件查询列表\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR、GBP、JPY、AUD\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，例：orderCount\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序顺序，例：desc\"},\"pageTotalType\":{\"type\":\"string\",\"description\":\"页面汇总类型(0-当前页汇总,1-所有页汇总)\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码，默认1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"页大小，默认20\"}},\"required\":[\"currencyCode\",\"sortField\",\"sortOrder\",\"pageTotalType\",\"pageNo\",\"pageSize\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38d89df47e107d9391d6",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"totalData\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\",\"description\":\"总订单数\"},\"totalAmountTotal\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"description\":\"总数据\"},\"records\":{\"type\":\"object\",\"properties\":{\"yyyy-MM-dd\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\",\"description\":\"总订单数\"},\"totalAmountTotal\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"description\":\"日期：2026-06-18\"}},\"description\":\"每日数据\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "desc": "<p>获取销售日历订单的所有页汇总数据，底部显示合计行包含总订单数、总金额及每日汇总。<br>\n当用户需要查看销售日历订单的整体概览或统计周期内的订单汇总时使用。<br>\n仍为分页展示但底部含全量合计行。</p>\n",
+      "markdown": "获取销售日历订单的所有页汇总数据，底部显示合计行包含总订单数、总金额及每日汇总。\n当用户需要查看销售日历订单的整体概览或统计周期内的订单汇总时使用。\n仍为分页展示但底部含全量合计行。"
+    },
+    {
+      "_id": 125421,
+      "method": "POST",
+      "title": "数据罗盘-销售日历-仓库SKU-列表每日数据",
+      "path": "/api/sale-calendar-sku/sku-detail-date",
+      "catid": 12095,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码\",\"default\":1,\"新属性4\":\"新值\"},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小\",\"default\":20},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，默认：orderCount\",\"enum\":[\"orderCount\"]},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序方式：desc-降序；asc-升序\",\"enum\":[\"desc\",\"asc\"]},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR、GBP、JPY、AUD\",\"enum\":[\"RMB\"]},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\"},\"timeType\":{\"type\":\"string\",\"enum\":[\"payTime\"],\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；site-站点；userAccount-店铺；warehouse-仓库；organizationName-全部团队；orderType-订单类型\",\"enum\":[\"platform\",\"site\",\"userAccount\",\"warehouse\",\"organizationName\",\"orderType\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"}}}}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入条件查询列表\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：platformSku-SellerSKU，warehouseSku-仓库SKU，productTitle-产品名称，productStyle-产品款式\",\"enum\":[\"platformSku\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入的值列表\",\"items\":{\"type\":\"string\"}}}}}},\"required\":[\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0ff42c9df47e107d93927b",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"object\",\"properties\":{\"ed20ddb55413d27e859a6cde3a090ebe\":{\"type\":\"object\",\"properties\":{\"2026-07-31\":{\"type\":\"object\",\"properties\":{\"orderCount\":{\"type\":\"number\"},\"totalAmount\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-07-28\":{\"type\":\"object\",\"properties\":{\"orderCount\":{\"type\":\"number\"},\"totalAmount\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-08-01\":{\"type\":\"object\",\"properties\":{\"orderCount\":{\"type\":\"number\"},\"totalAmount\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-07-29\":{\"type\":\"object\",\"properties\":{\"orderCount\":{\"type\":\"number\"},\"totalAmount\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-07-30\":{\"type\":\"object\",\"properties\":{\"orderCount\":{\"type\":\"number\"},\"totalAmount\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-08-02\":{\"type\":\"object\",\"properties\":{\"orderCount\":{\"type\":\"number\"},\"totalAmount\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-08-03\":{\"type\":\"object\",\"properties\":{\"orderCount\":{\"type\":\"number\"},\"totalAmount\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"salesAvg\":{\"type\":\"object\",\"properties\":{\"orderCount\":{\"type\":\"number\",\"description\":\"平均销量\"},\"totalAmount\":{\"type\":\"number\",\"description\":\"平均销售额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"货币\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"货币币种符号\"}}}}}}}}},\"totalData\":{\"type\":\"object\",\"properties\":{\"2026-07-31\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\"},\"totalAmountTotal\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-07-28\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\"},\"totalAmountTotal\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-08-01\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\"},\"totalAmountTotal\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-07-29\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\"},\"totalAmountTotal\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-07-30\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\"},\"totalAmountTotal\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-08-02\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\"},\"totalAmountTotal\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}},\"2026-08-03\":{\"type\":\"object\",\"properties\":{\"orderCountTotal\":{\"type\":\"number\"},\"totalAmountTotal\":{\"type\":\"number\"},\"currencyCode\":{\"type\":\"string\"},\"currencySymbol\":{\"type\":\"string\"}}}}},\"timestamp\":{\"type\":\"string\"},\"copyright\":{\"type\":\"string\"},\"requestId\":{\"type\":\"string\"}}}",
+      "desc": "<p>查询销售日历中的仓库SKU列表，按产品维度展示每日销量和金额，表头以日期为列。<br>\n当用户需要从产品/仓库SKU角度查看每日销售明细或分析SKU级销售节奏时使用。<br>\n数据按日历格式展示；支持按平台、站点、店铺、仓库、团队筛选；不统计当日数据，仅支持近6个月。</p>\n",
+      "markdown": "查询销售日历中的仓库SKU列表，按产品维度展示每日销量和金额，表头以日期为列。\n当用户需要从产品/仓库SKU角度查看每日销售明细或分析SKU级销售节奏时使用。\n数据按日历格式展示；支持按平台、站点、店铺、仓库、团队筛选；不统计当日数据，仅支持近6个月。"
+    },
+    {
+      "_id": 125424,
+      "method": "POST",
+      "title": "数据罗盘-销售日历-订单-列表汇总",
+      "path": "/api/sale-calendar-order/order",
+      "catid": 12088,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码\",\"default\":1,\"新属性4\":\"新值\"},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小\",\"default\":20},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，默认：orderCount\",\"enum\":[\"orderCount\"]},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序方式：desc-降序；asc-升序\",\"enum\":[\"desc\",\"asc\"]},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR、GBP、JPY、AUD\",\"enum\":[\"RMB\"]},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\"},\"timeType\":{\"type\":\"string\",\"enum\":[\"payTime\"],\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；site-站点；userAccount-店铺；warehouse-仓库；orderType-订单类型\",\"enum\":[\"platform\",\"site\",\"userAccount\",\"warehouse\",\"orderType\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"}}}}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入条件查询列表\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：platformSku-SellerSKU，warehouseSku-仓库SKU，productTitle-产品名称，productStyle-产品款式\",\"enum\":[\"platformSku\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入的值列表\",\"items\":{\"type\":\"string\"}}}}}},\"required\":[\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38dc9df47e107d9391d7",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"description\":\"返回数据\",\"properties\":{\"records\":{\"type\":\"array\",\"description\":\"分页数据\",\"items\":{\"type\":\"object\",\"description\":\"SaleCalendarOrderVo\",\"properties\":{\"orderCount\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"总订单数\"},\"totalAmount\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"warehouseSku\":{\"type\":\"string\",\"description\":\"仓库sku\"},\"productTitle\":{\"type\":\"string\",\"description\":\"产品名称\"},\"productTitleUrl\":{\"type\":\"string\",\"description\":\"产品图片\"},\"organizationName\":{\"type\":\"string\",\"description\":\"归属团队\"},\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺别名\"},\"site\":{\"type\":\"string\",\"description\":\"站点\"},\"dataId\":{\"type\":\"string\",\"description\":\"数据ID\"}},\"$$ref\":\"#/components/schemas/SaleCalendarOrderVo\"}},\"totalData\":{\"type\":\"object\",\"description\":\"分页汇总数据\",\"properties\":{\"orderCountTotal\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"总订单数\"},\"totalAmountTotal\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"$$ref\":\"#/components/schemas/SaleCalendarOrderTotalBaseVo\"},\"paginator\":{\"type\":\"object\",\"properties\":{\"total\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"总条数\"},\"pageSize\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"页面大小\"},\"pageNo\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"当前页\"}},\"$$ref\":\"#/components/schemas/PageInfo\",\"description\":\"分页信息\"}},\"$$ref\":\"#/components/schemas/SaleCalendarOrderReturnVo\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}},\"$$ref\":\"#/components/schemas/DataResultSaleCalendarOrderReturnVo\"}",
+      "desc": "<p>查询销售日历中的订单列表，按日期维度展示总订单数量和总金额。<br>\n当用户需要查看每日销售节奏、对比各店铺每日订单量或追踪日常销售趋势时使用。<br>\n数据按日历格式展示（日期为列）；支持按平台、站点、店铺、仓库、订单类型筛选；需指定日期范围。</p>\n",
+      "markdown": "查询销售日历中的订单列表，按日期维度展示总订单数量和总金额。\n当用户需要查看每日销售节奏、对比各店铺每日订单量或追踪日常销售趋势时使用。\n数据按日历格式展示（日期为列）；支持按平台、站点、店铺、仓库、订单类型筛选；需指定日期范围。"
+    },
+    {
+      "_id": 125425,
+      "method": "POST",
+      "title": "数据罗盘-销售日历-仓库SKU-列表汇总",
+      "path": "/api/sale-calendar-sku/sku",
+      "catid": 12095,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码\",\"default\":1,\"新属性4\":\"新值\"},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小\",\"default\":20},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，默认：orderCount\",\"enum\":[\"orderCount\"]},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序方式：desc-降序；asc-升序\",\"enum\":[\"desc\",\"asc\"]},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR、GBP、JPY、AUD\",\"enum\":[\"RMB\"]},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\"},\"timeType\":{\"type\":\"string\",\"enum\":[\"payTime\"],\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；site-站点；userAccount-店铺；warehouse-仓库；organizationName-全部团队；orderType-订单类型\",\"enum\":[\"platform\",\"site\",\"userAccount\",\"warehouse\",\"organizationName\",\"orderType\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"}}}}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入条件查询列表\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：platformSku-SellerSKU，warehouseSku-仓库SKU，productTitle-产品名称，productStyle-产品款式\",\"enum\":[\"platformSku\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入的值列表\",\"items\":{\"type\":\"string\"}}}}}},\"required\":[\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6b0d38b79df47e107d9391d4",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"data\":{\"type\":\"object\",\"description\":\"SaleCalendarOrderReturnVo\",\"properties\":{\"records\":{\"type\":\"array\",\"description\":\"分页数据\",\"items\":{\"type\":\"object\",\"description\":\"SaleCalendarOrderVo\",\"properties\":{\"orderCount\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"总订单数\"},\"totalAmount\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"warehouseSku\":{\"type\":\"string\",\"description\":\"仓库sku\"},\"productTitle\":{\"type\":\"string\",\"description\":\"产品名称\"},\"productTitleUrl\":{\"type\":\"string\",\"description\":\"产品图片\"},\"organizationName\":{\"type\":\"string\",\"description\":\"归属团队\"},\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺别名\"},\"site\":{\"type\":\"string\",\"description\":\"站点\"},\"dataId\":{\"type\":\"string\",\"description\":\"数据ID\"}},\"$$ref\":\"#/components/schemas/SaleCalendarOrderVo\"}},\"totalData\":{\"type\":\"object\",\"description\":\"SaleCalendarOrderTotalBaseVo\",\"properties\":{\"orderCountTotal\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"总订单数\"},\"totalAmountTotal\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"$$ref\":\"#/components/schemas/SaleCalendarOrderTotalBaseVo\"},\"paginator\":{\"type\":\"object\",\"properties\":{\"total\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"总条数\"},\"pageSize\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"页面大小\"},\"pageNo\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"当前页\"}},\"$$ref\":\"#/components/schemas/PageInfo\"}},\"$$ref\":\"#/components/schemas/SaleCalendarOrderReturnVo\"},\"timestamp\":{\"type\":\"string\"},\"copyright\":{\"type\":\"string\"},\"requestId\":{\"type\":\"string\"}},\"$$ref\":\"#/components/schemas/DataResultSaleCalendarOrderReturnVo\"}",
+      "desc": "<p>查询销售日历中的仓库SKU列表，按产品维度展示总销量和总金额（含产品图片），表头以日期为列。<br>\n当用户需要从产品/仓库SKU角度查看每日销售明细或分析SKU级销售节奏时使用。<br>\n数据按日历格式展示；支持按平台、站点、店铺、仓库、团队筛选；不统计当日数据，仅支持近6个月。</p>\n",
+      "markdown": "查询销售日历中的仓库SKU列表，按产品维度展示总销量和总金额（含产品图片），表头以日期为列。\n当用户需要从产品/仓库SKU角度查看每日销售明细或分析SKU级销售节奏时使用。\n数据按日历格式展示；支持按平台、站点、店铺、仓库、团队筛选；不统计当日数据，仅支持近6个月。"
+    },
+    {
+      "_id": 125426,
+      "method": "POST",
+      "title": "数据罗盘-销售日历-仓库SKU-所有页汇总(✅️)",
+      "path": "/api/sale-calendar-sku/sku-total",
+      "catid": 12095,
+      "tag": [],
+      "req_body_type": "json",
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码\",\"default\":1,\"新属性4\":\"新值\"},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小\",\"default\":20},\"pageTotalType\":{\"type\":\"integer\",\"description\":\"页面汇总类型：0-当前页汇总；1-所有页汇总，默认值 1\",\"enum\":[0,1],\"default\":1},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，默认：orderCount\",\"enum\":[\"orderCount\"]},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序方式：desc-降序；asc-升序\",\"enum\":[\"desc\",\"asc\"]},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种编码，如 RMB、USD、EUR、GBP、JPY、AUD\",\"enum\":[\"RMB\"]},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间筛选条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，如 +8、-5、+0 等\"},\"timeType\":{\"type\":\"string\",\"enum\":[\"payTime\"],\"description\":\"时间类型：payTime-付款时间，shipTime-发货时间，auditTime-审核时间，createTime-创建时间\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式：yyyy-MM-dd HH:mm:ss\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式：yyyy-MM-dd HH:mm:ss\"}},\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉筛选条件列表\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；site-站点；userAccount-店铺；warehouse-仓库；organizationName-全部团队；orderType-订单类型\",\"enum\":[\"platform\",\"site\",\"userAccount\",\"warehouse\",\"organizationName\",\"orderType\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉选中的值列表\",\"items\":{\"type\":\"string\"}}}}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入条件查询列表\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：platformSku-SellerSKU，warehouseSku-仓库SKU，productTitle-产品名称，productStyle-产品款式\",\"enum\":[\"platformSku\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入的值列表\",\"items\":{\"type\":\"string\"}}}}}},\"required\":[\"pageNo\",\"pageSize\",\"pageTotalType\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_form": [],
+      "req_query": [],
+      "req_params": [],
+      "req_headers": [
+        {
+          "required": "1",
+          "_id": "6a7f4de8e7a3021053516f44",
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "res_body_type": "json",
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"data\":{\"type\":\"object\",\"description\":\"SaleCalendarOrderTotalVo\",\"properties\":{\"totalData\":{\"type\":\"object\",\"description\":\"SaleCalendarOrderTotalBaseVo\",\"properties\":{\"orderCountTotal\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"总订单数\"},\"totalAmountTotal\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"$$ref\":\"#/components/schemas/SaleCalendarOrderTotalBaseVo\"},\"records\":{\"type\":\"object\",\"additionalProperties\":{\"type\":\"object\",\"description\":\"SaleCalendarOrderTotalBaseVo\",\"properties\":{\"orderCountTotal\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"总订单数\"},\"totalAmountTotal\":{\"type\":\"number\",\"description\":\"总订单金额\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"$$ref\":\"#/components/schemas/SaleCalendarOrderTotalBaseVo\"},\"description\":\"每日数据\",\"properties\":{}}},\"$$ref\":\"#/components/schemas/SaleCalendarOrderTotalVo\"},\"timestamp\":{\"type\":\"string\"},\"copyright\":{\"type\":\"string\"},\"requestId\":{\"type\":\"string\"}},\"$$ref\":\"#/components/schemas/DataResultSaleCalendarOrderTotalVo\"}",
+      "desc": "<p>获取销售日历仓库SKU的所有页汇总数据，底部显示合计行包含总销量、总金额及每日汇总。<br>\n当用户需要查看仓库SKU销售的整体概览或汇总统计时使用。<br>\n仍为分页展示但底部含全量合计行。</p>\n",
+      "markdown": "获取销售日历仓库SKU的所有页汇总数据，底部显示合计行包含总销量、总金额及每日汇总。\n当用户需要查看仓库SKU销售的整体概览或汇总统计时使用。\n仍为分页展示但底部含全量合计行。"
+    }
+  ]
+}

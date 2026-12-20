@@ -1,0 +1,904 @@
+{
+  "project": {
+    "basepath": "/mpp/api",
+    "desc": "多平台利润",
+    "name": "多平台利润"
+  },
+  "cats": [],
+  "list": [
+    {
+      "catid": 11971,
+      "id": 124951,
+      "method": "POST",
+      "path": "/operations-manager/page",
+      "title": "多平台利润-运营负责人-列表"
+    },
+    {
+      "catid": 11975,
+      "id": 124971,
+      "method": "POST",
+      "path": "/rma-refund/queryPage",
+      "title": "多平台利润-RMA退款-列表"
+    },
+    {
+      "catid": 11971,
+      "id": 124975,
+      "method": "POST",
+      "path": "/operations-manager/queryTotal",
+      "title": "多平台利润-运营负责人-所有页汇总"
+    },
+    {
+      "catid": 11977,
+      "id": 124979,
+      "method": "POST",
+      "path": "/rma-resend/queryPage",
+      "title": "多平台利润-RMA重发-列表"
+    },
+    {
+      "catid": 11975,
+      "id": 124999,
+      "method": "POST",
+      "path": "/rma-refund/queryTotal",
+      "title": "多平台利润-RMA退款-所有页汇总"
+    },
+    {
+      "catid": 11977,
+      "id": 125003,
+      "method": "POST",
+      "path": "/rma-resend/queryTotal",
+      "title": "多平台利润-RMA重发-所有页汇总"
+    },
+    {
+      "catid": 11979,
+      "id": 125007,
+      "method": "POST",
+      "path": "/rma-return/queryPage",
+      "title": "多平台利润-RMA退件-列表"
+    },
+    {
+      "catid": 11979,
+      "id": 125011,
+      "method": "POST",
+      "path": "/rma-return/queryTotal",
+      "title": "多平台利润-RMA退件-所有页汇总"
+    },
+    {
+      "catid": 11967,
+      "id": 125059,
+      "method": "POST",
+      "path": "/seller-sku/page",
+      "title": "多平台利润-SellerSku-列表"
+    },
+    {
+      "catid": 11967,
+      "id": 125067,
+      "method": "POST",
+      "path": "/seller-sku/queryTotal",
+      "title": "多平台利润-当前页-所有页总计"
+    },
+    {
+      "catid": 11973,
+      "id": 125135,
+      "method": "POST",
+      "path": "/order-statistic/page",
+      "title": "多平台利润-订单统计-列表"
+    },
+    {
+      "catid": 11973,
+      "id": 125139,
+      "method": "POST",
+      "path": "/order-statistic/queryTotal",
+      "title": "多平台利润-订单统计-所有页汇总"
+    },
+    {
+      "catid": 11973,
+      "id": 125143,
+      "method": "POST",
+      "path": "/order-statistic/detail",
+      "title": "多平台利润-订单统计-详情"
+    },
+    {
+      "catid": 11969,
+      "id": 125183,
+      "method": "POST",
+      "path": "/warehouse-sku/page",
+      "title": "多平台利润-仓库SKU-列表"
+    },
+    {
+      "catid": 11965,
+      "id": 125219,
+      "method": "POST",
+      "path": "/user-account/queryOverview",
+      "title": "多平台利润-店铺维度-毛利/总收入/总支出汇总"
+    },
+    {
+      "catid": 11965,
+      "id": 125223,
+      "method": "POST",
+      "path": "/user-account/queryMoreAnalysis",
+      "title": "多平台利润-店铺维度-更多分析"
+    },
+    {
+      "catid": 11965,
+      "id": 125231,
+      "method": "POST",
+      "path": "/user-account/queryDetail",
+      "title": "多平台利润-店铺维度-利润/收入/支出分布情况"
+    },
+    {
+      "catid": 11969,
+      "id": 125852,
+      "method": "POST",
+      "path": "/warehouse-sku/queryTotal",
+      "title": "多平台利润-仓库SKU-所有页汇总"
+    }
+  ],
+  "details": [
+    {
+      "__v": 0,
+      "_id": 124951,
+      "add_time": 1780382613,
+      "api_opened": true,
+      "catid": 11971,
+      "desc": "<p>查询运营负责人维度的利润列表，展示每位运营人员的销量、总销售额、总成本、总费用、预估毛利及毛利率等数据。<br>\n当用户需要评估运营团队绩效、对比各运营人员业绩或按负责人维度分析利润时使用。<br>\n支持自定义维度（销售区域/采购负责人/平台/仓库等）和指标列；需指定日期范围。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "查询运营负责人维度的利润列表，展示每位运营人员的销量、总销售额、总成本、总费用、预估毛利及毛利率等数据。\n当用户需要评估运营团队绩效、对比各运营人员业绩或按负责人维度分析利润时使用。\n支持自定义维度（销售区域/采购负责人/平台/仓库等）和指标列；需指定日期范围。",
+      "method": "POST",
+      "path": "/operations-manager/page",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/operations-manager/page"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"}}}},\"description\":\"下拉条件查询：\\n    platform-平台\\n    userAccount-店铺\\n    site-站点\\n    operationManager-运营负责人\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\",\"mock\":{\"mock\":\"RMB\"}},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：          payTime-付款时间          shipTime-发货时间          auditTime-审核时间          createTime-创建时间          accountTime-核算时间\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 23:59:59\"}},\"required\":[\"timeType\",\"timeZone\",\"startTime\",\"endTime\"],\"description\":\"时间筛选\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则\"},\"pageTotalType\":{\"type\":\"number\",\"description\":\"页面汇总类型 0-当前页汇总  1-所有页汇总\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\"},\"viewType\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"product_sku_user_name（运营负责人，一定要传）,platform_user_name（店铺）,user_account（店铺英文名）,   platform（平台），site（站点）, warehouse_code（仓库）,warehouse_virtual（仓库属性）\"}},\"required\":[\"pageSize\",\"pageNo\",\"pageTotalType\",\"sortOrder\",\"sortField\",\"currencyCode\",\"timeCondition\",\"viewType\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d376b9df47e107d9391ae",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"productSkuUserCode\":{\"type\":\"string\",\"description\":\"ERP运营用户编码\"},\"productSkuUserName\":{\"type\":\"string\",\"description\":\"ERP运营用户名称\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺别名\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺英文名称\"},\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"site\":{\"type\":\"string\",\"description\":\"站点\"},\"saleQty\":{\"type\":\"number\",\"description\":\"销量：所选日期内订单的商品销量\"},\"orderCurrency\":{\"type\":\"string\",\"description\":\"订单币种\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"订单币种符号\"},\"totalSaleAmount\":{\"type\":\"number\",\"description\":\"总销售额：商品销售额+商品退款\"},\"totalCostAmount\":{\"type\":\"number\",\"description\":\"总成本：采购成本+采购成本-退货+采购运费+采购运费-退货+采购税费+采购税费-退货+头程运费+头程运费-退货+头程税费+头程税费-退货\"},\"totalExpenseAmount\":{\"type\":\"number\",\"description\":\"总费用：平台运费+支付手续费+FBA费用+平台补贴费+包材费用+派送费用+其他费用+线下费用汇总\"},\"estimatedGrossProfit\":{\"type\":\"number\",\"description\":\"预估毛利\"},\"estimatedGrossProfitRate\":{\"type\":\"string\",\"description\":\"预估毛利率\"},\"estimatedGrossProfitRateBigDecimal\":{\"type\":\"number\",\"description\":\"预估毛利率格式\"},\"warehouseSkuSaleAmount\":{\"type\":\"number\",\"description\":\"商品销售额\"},\"warehouseSkuRefundAmount\":{\"type\":\"number\",\"description\":\"商品退款\"},\"warehouseSkuPurchaseCost\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseReturnCost\":{\"type\":\"number\",\"description\":\"采购成本-退货\"},\"warehouseSkuPurchaseShippingCost\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuPurchaseShippingReturnCost\":{\"type\":\"number\",\"description\":\"采购运费-退货\"},\"warehouseSkuPurchaseTaxCost\":{\"type\":\"number\",\"description\":\"采购税费\"},\"warehouseSkuPurchaseTaxReturnCost\":{\"type\":\"number\",\"description\":\"采购税费-退货\"},\"warehouseSkuFirstShinppingCost\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuFirstShinppingReturnCost\":{\"type\":\"number\",\"description\":\"头程运费-退货\"},\"warehouseSkuFirstTaxCost\":{\"type\":\"number\",\"description\":\"头程税费\"},\"warehouseSkuFirstTaxReturnCost\":{\"type\":\"number\",\"description\":\"头程税费-退货\"},\"platformShipFee\":{\"type\":\"number\",\"description\":\"平台运费\"},\"platformPayFee\":{\"type\":\"number\",\"description\":\"支付手续费\"},\"platformFee\":{\"type\":\"number\",\"description\":\"平台手续费\"},\"fbaFee\":{\"type\":\"number\",\"description\":\"FBA费用\"},\"platformRebateFee\":{\"type\":\"number\",\"description\":\"平台补贴费\"},\"productTax\":{\"type\":\"number\",\"description\":\"税费\"},\"warehouseSkuPackageFee\":{\"type\":\"number\",\"description\":\"包材费用\"},\"warehouseSkuShippingFee\":{\"type\":\"number\",\"description\":\"派送运费\"},\"otherFee\":{\"type\":\"number\",\"description\":\"其他费用\"},\"warehouseSkuManagementCost\":{\"type\":\"number\",\"description\":\"管理费\"},\"warehouseSkuManagementReturnCost\":{\"type\":\"number\",\"description\":\"管理费-退货\"},\"mfeeTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"mfeeItemMap\":{\"type\":\"string\",\"description\":\"线下费用费用项（Map类型，key为费用项编码（字符类型），value为费用项全名（字符类型））\"},\"mfeeItemNameMap\":{\"type\":\"string\",\"description\":\"线下费用明细（Map类型，key为费用项编码（字符类型），value为费用项金额（数值类型））\"}},\"required\":[\"productSkuUserCode\",\"productSkuUserName\",\"platformUserName\",\"userAccount\",\"platform\",\"site\",\"saleQty\",\"orderCurrency\",\"orderCurrencySymbol\",\"totalSaleAmount\",\"totalCostAmount\",\"totalExpenseAmount\",\"estimatedGrossProfit\",\"estimatedGrossProfitRate\",\"estimatedGrossProfitRateBigDecimal\",\"warehouseSkuSaleAmount\",\"warehouseSkuRefundAmount\",\"warehouseSkuPurchaseCost\",\"warehouseSkuPurchaseReturnCost\",\"warehouseSkuPurchaseShippingCost\",\"warehouseSkuPurchaseShippingReturnCost\",\"warehouseSkuPurchaseTaxCost\",\"warehouseSkuPurchaseTaxReturnCost\",\"warehouseSkuFirstShinppingCost\",\"warehouseSkuFirstShinppingReturnCost\",\"warehouseSkuFirstTaxCost\",\"warehouseSkuFirstTaxReturnCost\",\"platformShipFee\",\"platformPayFee\",\"platformFee\",\"fbaFee\",\"platformRebateFee\",\"productTax\",\"warehouseSkuPackageFee\",\"warehouseSkuShippingFee\",\"otherFee\",\"warehouseSkuManagementCost\",\"warehouseSkuManagementReturnCost\",\"mfeeTotal\",\"mfeeItemNameMap\",\"mfeeItemMap\"]}},\"total\":{\"type\":\"number\",\"description\":\"总数\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码\"}},\"required\":[\"records\",\"total\",\"pageSize\",\"pageNo\"],\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}},\"required\":[\"code\",\"message\",\"data\",\"timestamp\",\"copyright\",\"requestId\"]}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-运营负责人-列表",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028267,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 124971,
+      "add_time": 1780383050,
+      "api_opened": false,
+      "catid": 11975,
+      "desc": "<p>查询RMA退款列表，展示退款订单的平台、店铺、仓库、RMA创建时间、退款时间、退款状态、仓库SKU及数量、退款金额等数据。<br>\n当用户需要查看退款记录、分析退款趋势或追踪退款处理进度时使用。<br>\n支持按RMA创建时间/退款时间筛选；支持按仓库SKU和编码搜索；需指定日期范围。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "查询RMA退款列表，展示退款订单的平台、店铺、仓库、RMA创建时间、退款时间、退款状态、仓库SKU及数量、退款金额等数据。\n当用户需要查看退款记录、分析退款趋势或追踪退款处理进度时使用。\n支持按RMA创建时间/退款时间筛选；支持按仓库SKU和编码搜索；需指定日期范围。",
+      "method": "POST",
+      "path": "/rma-refund/queryPage",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/rma-refund/queryPage"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"string\",\"description\":\"页码\",\"default\":\"1\"},\"pageSize\":{\"type\":\"string\",\"description\":\"当前页面返回数量\",\"default\":\"20\"},\"sortFiled\":{\"type\":\"string\",\"description\":\"排序字段（按照返回字段传入）\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则（asc-升序；desc-降序）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种（仅支持RMB/USD/EUR/GBP/JPY/AUD）\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型（payTime - RMA创建时间；    auditTime - RMA审核时间；    createTime - RMA退款时间；    refundTime - 原订单付款时间；）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间（yyyy-mm-dd HH:mm:ss格式）\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间（yyyy-mm-dd HH:mm:ss格式）\"}},\"description\":\"时间条件\",\"required\":[\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型（platform - 平台；   userAccount - 店铺；   warehouse - 仓库；   warehouseVirtual - 仓库属性（自营，第三方，平台仓，平台虚拟仓）；   refundStatus - 退款状态（0-存草稿；1-待审核；2-已审核；3-已退款；4-退款失败；5-作废；7-平台审核中；））\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉列表值\"}},\"description\":\"下拉查询列表\"},\"description\":\"下拉条件（包含平台，店铺，仓库，退款状态）\"},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型（warehouseSku - 仓库sku；   productTitle - 产品名称；   productStyle - 产品款式；   refundBillNo - 退款原订单号；）\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"输入列表值\"}},\"description\":\"输入查询列表\"},\"description\":\"输入条件（包含仓库sku，产品名称，产品款式，退款原订单号）\"}},\"required\":[\"currencyCode\",\"timeCondition\",\"pageNo\",\"pageSize\",\"sortFiled\",\"sortOrder\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d37469df47e107d9391a9",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"rmaId\":{\"type\":\"number\",\"description\":\"RMA ID\"},\"rmaRefundedReason\":{\"type\":\"string\",\"description\":\"平台退款原因\"},\"rmaRefundName\":{\"type\":[\"null\",\"string\"],\"description\":\"退款名称\"},\"sellerResponsibleCode\":{\"type\":\"null\",\"description\":\"销售负责人编码\"},\"sellerResponsibleName\":{\"type\":\"null\",\"description\":\"销售负责人\"},\"developResponsibleCode\":{\"type\":\"string\",\"description\":\"开发负责人编码\"},\"developResponsibleName\":{\"type\":\"string\",\"description\":\"开发负责人\"},\"productSkuUserName\":{\"type\":[\"null\",\"string\"],\"description\":\"运营负责人\"},\"rmaPlatform\":{\"type\":\"string\",\"description\":\"平台\"},\"rmaUserPlatformUserName\":{\"type\":\"string\",\"description\":\"店铺\"},\"rmaUserAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"rmaSite\":{\"type\":\"string\",\"description\":\"站点\"},\"rmaWarehouseCode\":{\"type\":\"string\",\"description\":\"仓库编码\"},\"rmaWarehouseName\":{\"type\":\"string\",\"description\":\"仓库名称\"},\"rmaCountry\":{\"type\":\"string\",\"description\":\"订单目的国家\"},\"rmaCreateDate\":{\"type\":\"string\",\"description\":\"RMA创建时间\"},\"rmaVerifyDate\":{\"type\":\"string\",\"description\":\"RMA审核时间\"},\"rmapSyncTime\":{\"type\":\"string\",\"description\":\"RMA退款时间\"},\"rmaDatePaidPlatform\":{\"type\":\"string\",\"description\":\"原订单付款时间\"},\"rmaRefrenceNoPlatform\":{\"type\":\"string\",\"description\":\"退款原订单号\"},\"rmaRefrenceNo\":{\"type\":\"string\",\"description\":\"退款原订单参考号\"},\"rmaTrackNo\":{\"type\":\"string\",\"description\":\"退款原订单跟踪号\"},\"rmaPayRefId\":{\"type\":\"string\",\"description\":\"PayPal退款交易号\"},\"rmaRefundType\":{\"type\":\"string\",\"description\":\"退款类型（1-部分退款；0-全款；-1 - 特殊类型不参与退款）\"},\"rmaShippingMethodCode\":{\"type\":\"string\",\"description\":\"运输方式代码\"},\"rmaShippingMethodCodeName\":{\"type\":\"string\",\"description\":\"运输方式名称\"},\"rmaStatus\":{\"type\":\"string\",\"description\":\"退款状态（0-存草稿；1-待审核；2-已审核；3-已退款；4-退款失败；5-作废；7-平台审核中；）\"},\"rmaRefundId\":{\"type\":\"string\",\"description\":\"退款方式（0-系统；其他为标记退款）\"},\"purchaseUserCode\":{\"type\":\"string\",\"description\":\"产品默认采购员编码\"},\"purchaseUserName\":{\"type\":\"string\",\"description\":\"产品默认采购员\"},\"rmaCurrency\":{\"type\":\"string\",\"description\":\"币种\"},\"rmapWarehouseAmountTotalPrice\":{\"type\":\"number\",\"description\":\"退款金额\"},\"rmapSysReasonName\":{\"type\":\"string\",\"description\":\"退款原因\"},\"rmaCreatorName\":{\"type\":\"string\",\"description\":\"创建人\"},\"rmaNote\":{\"type\":\"string\",\"description\":\"退款备注\"},\"rmaFinancialNote\":{\"type\":\"string\",\"description\":\"财务备注\"},\"rmaCurrencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"skuList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"rmaId\":{\"type\":\"number\",\"description\":\"rma_id\"},\"rmapWarehouseSku\":{\"type\":\"string\",\"description\":\"仓库SKU\"},\"num\":{\"type\":\"number\",\"description\":\"数量\"}},\"required\":[\"rmaId\",\"rmapWarehouseSku\",\"num\"]},\"description\":\"RMA产品（数量）l列表\"}},\"required\":[\"rmaId\",\"rmaRefundedReason\",\"rmaRefundName\",\"sellerResponsibleCode\",\"sellerResponsibleName\",\"developResponsibleCode\",\"developResponsibleName\",\"productSkuUserName\",\"rmaPlatform\",\"rmaUserPlatformUserName\",\"rmaUserAccount\",\"rmaSite\",\"rmaWarehouseCode\",\"rmaWarehouseName\",\"rmaCountry\",\"rmaCreateDate\",\"rmaVerifyDate\",\"rmapSyncTime\",\"rmaDatePaidPlatform\",\"rmaRefrenceNoPlatform\",\"rmaRefrenceNo\",\"rmaTrackNo\",\"rmaPayRefId\",\"rmaRefundType\",\"rmaShippingMethodCode\",\"rmaShippingMethodCodeName\",\"rmaStatus\",\"rmaRefundId\",\"purchaseUserCode\",\"purchaseUserName\",\"rmaCurrency\",\"rmapWarehouseAmountTotalPrice\",\"rmapSysReasonName\",\"rmaCreatorName\",\"rmaNote\",\"rmaFinancialNote\",\"rmaCurrencySymbol\",\"skuList\"]},\"description\":\"返回真实列表\"},\"total\":{\"type\":\"number\",\"description\":\"总数\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-RMA退款-列表",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028230,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 124975,
+      "add_time": 1780384635,
+      "api_opened": false,
+      "catid": 11971,
+      "desc": "<p>获取运营负责人利润的所有页汇总数据，底部显示合计行包含总销售额、总成本、预估毛利等汇总指标。<br>\n当用户需要查看运营团队整体利润概览或导出汇总数据时使用。<br>\n仍为分页展示但底部含全量合计行。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "获取运营负责人利润的所有页汇总数据，底部显示合计行包含总销售额、总成本、预估毛利等汇总指标。\n当用户需要查看运营团队整体利润概览或导出汇总数据时使用。\n仍为分页展示但底部含全量合计行。",
+      "method": "POST",
+      "path": "/operations-manager/queryTotal",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/operations-manager/queryTotal"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"}}}},\"description\":\"下拉条件查询：     platform-平台     userAccount-店铺     site-站点     operationManager-运营负责人\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\",\"mock\":{\"mock\":\"默认：RMB\"}},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：     payTime-付款时间     shipTime-发货时间     auditTime-审核时间     createTime-创建时间     accountTime-核算时间\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区\",\"mock\":{\"mock\":\"默认：东八区\"}},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 23:59:59\"}},\"required\":[\"timeType\",\"timeZone\",\"startTime\",\"endTime\"],\"description\":\"时间筛选\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则\"},\"pageTotalType\":{\"type\":\"number\",\"description\":\"页面汇总类型 0-当前页汇总  1-所有页汇总\",\"mock\":{\"mock\":\"默认:1\"}},\"pageNo\":{\"type\":\"number\",\"description\":\"页码\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\"}},\"required\":[\"currencyCode\",\"timeCondition\",\"sortField\",\"sortOrder\",\"pageTotalType\",\"pageNo\",\"pageSize\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d37639df47e107d9391ad",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"data\":{\"type\":\"object\",\"properties\":{\"saleQtyTotal\":{\"type\":\"number\",\"description\":\"销量汇总\"},\"returnQtyTotal\":{\"type\":\"number\",\"description\":\"退货量汇总\"},\"totalSaleAmountTotal\":{\"type\":\"number\",\"description\":\"总销售额汇总\"},\"warehouseSkuSaleAmountTotal\":{\"type\":\"number\",\"description\":\"商品销售额汇总\"},\"warehouseSkuRefundAmountTotal\":{\"type\":\"number\",\"description\":\"商品退款汇总\"},\"totalCostAmountTotal\":{\"type\":\"number\",\"description\":\"总成本汇总\"},\"warehouseSkuPurchaseCostTotal\":{\"type\":\"number\",\"description\":\"采购成本汇总\"},\"warehouseSkuPurchaseReturnCostTotal\":{\"type\":\"number\",\"description\":\"采购成本-退货汇总\"},\"warehouseSkuPurchaseShippingCostTotal\":{\"type\":\"number\",\"description\":\"采购运费汇总\"},\"warehouseSkuPurchaseShippingReturnCostTotal\":{\"type\":\"number\",\"description\":\"采购运费-退货汇总\"},\"warehouseSkuPurchaseTaxCostTotal\":{\"type\":\"number\",\"description\":\"采购税费汇总\"},\"warehouseSkuPurchaseTaxReturnCostTotal\":{\"type\":\"number\",\"description\":\"采购税费-退货汇总\"},\"warehouseSkuFirstShinppingCostTotal\":{\"type\":\"number\",\"description\":\"头程运费汇总\"},\"warehouseSkuFirstShinppingReturnCostTotal\":{\"type\":\"number\",\"description\":\"头程运费-退货汇总\"},\"warehouseSkuFirstTaxCostTotal\":{\"type\":\"number\",\"description\":\"头程税费汇总\"},\"warehouseSkuFirstTaxReturnCostTotal\":{\"type\":\"number\",\"description\":\"头程税费-退货汇总\"},\"totalExpenseAmountTotal\":{\"type\":\"number\",\"description\":\"总费用汇总\"},\"platformShipFeeTotal\":{\"type\":\"number\",\"description\":\"平台运费汇总\"},\"platformPayFeeTotal\":{\"type\":\"number\",\"description\":\"支付手续费汇总\"},\"platformFeeTotal\":{\"type\":\"number\",\"description\":\"平台手续费汇总\"},\"fbaFeeTotal\":{\"type\":\"number\",\"description\":\"FBA费用汇总\"},\"platformRebateFeeTotal\":{\"type\":\"number\",\"description\":\"平台补贴费汇总\"},\"productTaxTotal\":{\"type\":\"number\",\"description\":\"税费汇总\"},\"warehouseSkuPackageFeeTotal\":{\"type\":\"number\",\"description\":\"包材费用汇总\"},\"warehouseSkuShippingFeeTotal\":{\"type\":\"number\",\"description\":\"派送运费汇总\"},\"otherFeeTotal\":{\"type\":\"number\",\"description\":\"其他费用汇总\"},\"warehouseSkuManagementCostTotal\":{\"type\":\"null\",\"description\":\"管理费汇总\"},\"warehouseSkuManagementReturnCostTotal\":{\"type\":\"null\",\"description\":\"管理费-退货汇总\"},\"estimatedGrossProfitTotal\":{\"type\":\"number\",\"description\":\"预估毛利汇总\"},\"estimatedGrossProfitRateTotal\":{\"type\":\"string\",\"description\":\"预估毛利率汇总\"},\"estimatedGrossProfitRateTotalBigDecimal\":{\"type\":\"number\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"订单币种符号\"},\"mfeeTotalTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"mfeeItemMap\":{\"type\":\"string\",\"description\":\"线下费用费用项（Map类型，key为费用项编码（字符类型），value为费用项全名（字符类型））\"},\"mfeeItemNameMap\":{\"type\":\"string\",\"description\":\"线下费用明细（Map类型，key为费用项编码（字符类型），value为费用项金额（数值类型））\"}},\"required\":[\"saleQtyTotal\",\"returnQtyTotal\",\"totalSaleAmountTotal\",\"warehouseSkuSaleAmountTotal\",\"warehouseSkuRefundAmountTotal\",\"totalCostAmountTotal\",\"warehouseSkuPurchaseCostTotal\",\"warehouseSkuPurchaseReturnCostTotal\",\"warehouseSkuPurchaseShippingCostTotal\",\"warehouseSkuPurchaseShippingReturnCostTotal\",\"warehouseSkuPurchaseTaxCostTotal\",\"warehouseSkuPurchaseTaxReturnCostTotal\",\"warehouseSkuFirstShinppingCostTotal\",\"warehouseSkuFirstShinppingReturnCostTotal\",\"warehouseSkuFirstTaxCostTotal\",\"warehouseSkuFirstTaxReturnCostTotal\",\"totalExpenseAmountTotal\",\"platformShipFeeTotal\",\"platformPayFeeTotal\",\"platformFeeTotal\",\"fbaFeeTotal\",\"platformRebateFeeTotal\",\"productTaxTotal\",\"warehouseSkuPackageFeeTotal\",\"warehouseSkuShippingFeeTotal\",\"otherFeeTotal\",\"warehouseSkuManagementCostTotal\",\"warehouseSkuManagementReturnCostTotal\",\"estimatedGrossProfitTotal\",\"estimatedGrossProfitRateTotal\",\"estimatedGrossProfitRateTotalBigDecimal\",\"orderCurrencySymbol\",\"mfeeTotalTotal\",\"mfeeItemNameMap\",\"mfeeItemMap\"]},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}},\"required\":[\"code\",\"message\",\"data\",\"timestamp\",\"copyright\",\"requestId\"]}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [
+        "仓库SKU"
+      ],
+      "title": "多平台利润-运营负责人-所有页汇总",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028259,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 124979,
+      "add_time": 1780387472,
+      "api_opened": false,
+      "catid": 11977,
+      "desc": "<p>查询RMA重发列表，展示重发订单的平台、店铺、RMA创建时间、发货时间、重发单号、仓库SKU及数量、FBA费用、采购成本等数据。<br>\n当用户需要查看重发记录、分析重发成本或追踪重发物流状态时使用。<br>\n支持按RMA创建时间筛选；支持按仓库SKU和编码搜索；需指定日期范围。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "查询RMA重发列表，展示重发订单的平台、店铺、RMA创建时间、发货时间、重发单号、仓库SKU及数量、FBA费用、采购成本等数据。\n当用户需要查看重发记录、分析重发成本或追踪重发物流状态时使用。\n支持按RMA创建时间筛选；支持按仓库SKU和编码搜索；需指定日期范围。",
+      "method": "POST",
+      "path": "/rma-resend/queryPage",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/rma-resend/queryPage"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"number\",\"description\":\"页码\",\"default\":\"1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\",\"default\":\"20\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段（按照返回字段传入）\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则（asc-升序；desc-降序）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种（仅支持RMB/USD/EUR/GBP/JPY/AUD）\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型（createTime - RMA创建时间；   auditTime - RMA审核时间；   shipTime - RMA发货时间；   payTime - 原订单付款时间；）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间（yyyy-mm-dd HH:mm:ss格式）\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间（yyyy-mm-dd HH:mm:ss格式）\"}},\"description\":\"时间条件\",\"required\":[\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型（platform - 平台；   userAccount - 店铺；   warehouse - 仓库；   warehouseVirtual - 仓库属性（自营，第三方，平台仓，平台虚拟仓）；   orderStatus - 订单状态（0-已废弃；1-付款未完成；2-待发货审核；3-待发货；4-已发货；5-冻结中；6-缺货；7-问题件;）；）\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉列表值\"}},\"required\":[\"selectType\",\"selectValue\"],\"description\":\"下拉列表\"},\"description\":\"下拉条件（包含平台，店铺，仓库，仓库属性，订单状态）\"},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型（warehouseSku - 仓库sku；   productTitle - 产品名称；   productStyle - 产品款式；   resendBillNo - 重发单号；   resendOriBillNo - 重发原单号；）\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"输入列表值\"}},\"required\":[\"inputType\",\"inputValue\"]},\"description\":\"输入条件（包含仓库sku，产品名称，产品款式，重发单号，重发原单号）\"}},\"required\":[\"currencyCode\",\"timeCondition\",\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d373d9df47e107d9391a7",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"rsPlatform\":{\"type\":\"string\",\"description\":\"平台\"},\"rsUserAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"rsUserPlatformUserName\":{\"type\":\"string\",\"description\":\"店铺\"},\"rsSite\":{\"type\":\"string\",\"description\":\"站点\"},\"rsWarehouseCode\":{\"type\":\"string\",\"description\":\"重发仓库编码\"},\"rsWarehouseName\":{\"type\":\"string\",\"description\":\"重发仓库\"},\"rsWarehouseVirtual\":{\"type\":\"string\",\"description\":\"仓库属性\"},\"rmaCreateDate\":{\"type\":\"string\",\"description\":\"RMA创建时间\"},\"rmaVerifyDate\":{\"type\":\"string\",\"description\":\"RMA审核时间\"},\"rsDateWarehouseShipping\":{\"type\":\"string\",\"description\":\"RMA发货时间\"},\"rsOrderSellStatus\":{\"type\":\"string\",\"description\":\"订单状态（0-已废弃；1-付款未完成；2-待发货审核；3-待发货；4-已发货；5-冻结中；6-缺货；7-问题件;）\"},\"rsRefrenceNoPlatform\":{\"type\":\"string\",\"description\":\"重发单号\"},\"rmaRefrenceNoPlatform\":{\"type\":\"string\",\"description\":\"原订单单号\"},\"rmaRefrenceNoWarehouse\":{\"type\":\"string\",\"description\":\"原订单仓库单号\"},\"rmaCostCurrency\":{\"type\":\"string\",\"description\":\"币种\"},\"rsRefrenceNoWarehouse\":{\"type\":\"string\",\"description\":\"仓库单号\"},\"rsTrackingNo\":{\"type\":\"null\",\"description\":\"跟踪单号\"},\"rsShippingMethodCode\":{\"type\":\"string\",\"description\":\"运输方式\"},\"rsOrderPickType\":{\"type\":\"string\",\"description\":\"下架类型（0-一票多件；1-一票一件；2-一票一件多个；3-一票多件多个）\"},\"rsGiveUp\":{\"type\":\"string\",\"description\":\"是否发货（0-是；1-否）\"},\"rsOrderWeightWarehouseSku\":{\"type\":\"number\",\"description\":\"发货订单出库重量\"},\"rmapSysReason\":{\"type\":\"string\",\"description\":\"重发原因\"},\"rmaCreatorName\":{\"type\":\"string\",\"description\":\"创建人\"},\"rmaNote\":{\"type\":\"string\",\"description\":\"重发备注\"},\"rmaFinancialNote\":{\"type\":\"string\",\"description\":\"财务备注\"},\"rsFbaFee\":{\"type\":\"number\",\"description\":\"FBA费用\"},\"rsWarehouseSkuPurchaseCost\":{\"type\":\"number\",\"description\":\"采购成本\"},\"rsWarehouseSkuPurchaseShippingFee\":{\"type\":\"number\",\"description\":\"采购运费\"},\"rsWarehouseSkuPurchaseTaxationFee\":{\"type\":\"number\",\"description\":\"采购税费\"},\"rsWarehouseSkuFirstCarrierFreight\":{\"type\":\"number\",\"description\":\"头程成本\"},\"rsWarehouseSkuTariffFee\":{\"type\":\"number\",\"description\":\"头程税费\"},\"rsWarehouseSkuShippingFee\":{\"type\":\"number\",\"description\":\"派送运费\"},\"rsWarehouseSkuPackageFee\":{\"type\":\"number\",\"description\":\"包材成本\"},\"totalProfit\":{\"type\":\"number\",\"description\":\"总成本\"},\"rmapSysReasonList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"退件原因id\":{\"type\":\"string\",\"description\":\"退件原因id\"},\"退件原因\":{\"type\":\"string\",\"description\":\"退件原因\"}},\"required\":[\"退件原因id\",\"退件原因\"]},\"description\":\"重发原因列表\"},\"rsReceivingCodeList\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"批次号列表\"},\"rsReceivingCodes\":{\"type\":\"null\",\"description\":\"批次号列表字符串形式\"},\"rmaCostCurrencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"rsOrderWeightWarehouseSkuUnit\":{\"type\":\"string\",\"description\":\"发货订单出库重量单位\"},\"skuList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"rsRefrenceNoPlatform\":{\"type\":\"string\",\"description\":\"重发单号\"},\"rsWarehouseSku\":{\"type\":\"string\",\"description\":\"仓库SKU\"},\"rsWarehouseSkuUnitSales\":{\"type\":\"string\",\"description\":\"仓库SKU的销售数量\"},\"receivingCodes\":{\"type\":\"null\",\"description\":\"批次号\"},\"receivingCodeList\":{\"type\":\"null\",\"description\":\"批次号列表\"}},\"required\":[\"rsRefrenceNoPlatform\",\"rsWarehouseSku\",\"rsWarehouseSkuUnitSales\",\"receivingCodes\",\"receivingCodeList\"]},\"description\":\"仓库SKU | 数量\"}},\"required\":[\"rsPlatform\",\"rsUserAccount\",\"rsUserPlatformUserName\",\"rsSite\",\"rsWarehouseCode\",\"rsWarehouseName\",\"rsWarehouseVirtual\",\"rmaCreateDate\",\"rmaVerifyDate\",\"rsDateWarehouseShipping\",\"rsOrderSellStatus\",\"rsRefrenceNoPlatform\",\"rmaRefrenceNoPlatform\",\"rmaRefrenceNoWarehouse\",\"rmaCostCurrency\",\"rsRefrenceNoWarehouse\",\"rsTrackingNo\",\"rsShippingMethodCode\",\"rsOrderPickType\",\"rsGiveUp\",\"rsOrderWeightWarehouseSku\",\"rmapSysReason\",\"rmaCreatorName\",\"rmaNote\",\"rmaFinancialNote\",\"rsFbaFee\",\"rsWarehouseSkuPurchaseCost\",\"rsWarehouseSkuPurchaseShippingFee\",\"rsWarehouseSkuPurchaseTaxationFee\",\"rsWarehouseSkuFirstCarrierFreight\",\"rsWarehouseSkuTariffFee\",\"rsWarehouseSkuShippingFee\",\"rsWarehouseSkuPackageFee\",\"totalProfit\",\"rmapSysReasonList\",\"rsReceivingCodeList\",\"rsReceivingCodes\",\"rmaCostCurrencySymbol\",\"rsOrderWeightWarehouseSkuUnit\",\"skuList\"]},\"description\":\"返回真实列表\"},\"total\":{\"type\":\"number\",\"description\":\"总数\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-RMA重发-列表",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028221,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 124999,
+      "add_time": 1780455119,
+      "api_opened": false,
+      "catid": 11975,
+      "desc": "<p>获取RMA退款的所有页汇总数据，底部显示合计行包含退款总额等统计指标。<br>\n当用户需要查看退款整体概览或分析退款对利润的影响时使用。<br>\n仍为分页展示但底部含全量合计行。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "获取RMA退款的所有页汇总数据，底部显示合计行包含退款总额等统计指标。\n当用户需要查看退款整体概览或分析退款对利润的影响时使用。\n仍为分页展示但底部含全量合计行。",
+      "method": "POST",
+      "path": "/rma-refund/queryTotal",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/rma-refund/queryTotal"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"string\",\"description\":\"页码\",\"default\":\"1\"},\"pageSize\":{\"type\":\"string\",\"description\":\"当前页面返回数量\",\"default\":\"20\"},\"sortFiled\":{\"type\":\"string\",\"description\":\"排序字段（按照返回字段传入）\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则（asc-升序；desc-降序）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种（仅支持RMB/USD/EUR/GBP/JPY/AUD）\"},\"pageTotalType\":{\"type\":\"number\",\"description\":\"页面汇总类型 0-当前页汇总  1-所有页汇总\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型（payTime - RMA创建时间；    auditTime - RMA审核时间；    createTime - RMA退款时间；    refundTime - 原订单付款时间；）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间（yyyy-mm-dd HH:mm:ss格式）\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间（yyyy-mm-dd HH:mm:ss格式）\"}},\"description\":\"时间条件\",\"required\":[\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型（platform - 平台；   userAccount - 店铺；   warehouse - 仓库；   warehouseVirtual - 仓库属性（自营，第三方，平台仓，平台虚拟仓）；   refundStatus - 退款状态（0-存草稿；1-待审核；2-已审核；3-已退款；4-退款失败；5-作废；7-平台审核中；））\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉列表值\"}},\"required\":[\"selectType\",\"selectValue\"],\"description\":\"下拉查询列表\"},\"description\":\"下拉条件（包含平台，店铺，仓库，退款状态）\"},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型（warehouseSku - 仓库sku；   productTitle - 产品名称；   productStyle - 产品款式；   refundBillNo - 退款原订单号；）\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"输入列表值\"}},\"required\":[\"inputType\",\"inputValue\"],\"description\":\"输入查询列表\"},\"description\":\"输入条件（包含仓库sku，产品名称，产品款式，退款原订单号）\"}},\"required\":[\"currencyCode\",\"pageTotalType\",\"timeCondition\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d374a9df47e107d9391aa",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"rmapWarehouseAmountTotalPriceTotal\":{\"type\":\"number\",\"description\":\"退款金额汇总\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-RMA退款-所有页汇总",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028234,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125003,
+      "add_time": 1780455162,
+      "api_opened": false,
+      "catid": 11977,
+      "desc": "<p>获取RMA重发的所有页汇总数据，底部显示合计行包含重发总数、FBA费用、采购成本等统计指标。<br>\n当用户需要查看重发整体概览或分析重发对利润的影响时使用。<br>\n仍为分页展示但底部含全量合计行。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "获取RMA重发的所有页汇总数据，底部显示合计行包含重发总数、FBA费用、采购成本等统计指标。\n当用户需要查看重发整体概览或分析重发对利润的影响时使用。\n仍为分页展示但底部含全量合计行。",
+      "method": "POST",
+      "path": "/rma-resend/queryTotal",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/rma-resend/queryTotal"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"number\",\"description\":\"页码\",\"default\":\"1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\",\"default\":\"20\"},\"pageTotalType\":{\"type\":\"string\",\"description\":\"页面汇总类型 0-当前页汇总  1-所有页汇总\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段（按照返回字段传入）\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则（asc-升序；desc-降序）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种（仅支持RMB/USD/EUR/GBP/JPY/AUD）\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型（createTime - RMA创建时间；   auditTime - RMA审核时间；   shipTime - RMA发货时间；   payTime - 原订单付款时间；）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间（yyyy-mm-dd HH:mm:ss格式）\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间（yyyy-mm-dd HH:mm:ss格式）\"}},\"description\":\"时间条件\",\"required\":[\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型（platform - 平台；   userAccount - 店铺；   warehouse - 仓库；   warehouseVirtual - 仓库属性（自营，第三方，平台仓，平台虚拟仓）；   orderStatus - 订单状态（0-已废弃；1-付款未完成；2-待发货审核；3-待发货；4-已发货；5-冻结中；6-缺货；7-问题件;）；）\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉列表值\"}},\"description\":\"下拉条件列表\"},\"description\":\"下拉条件（包含平台，店铺，仓库，仓库属性，订单状态）\"},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型（warehouseSku - 仓库sku；   productTitle - 产品名称；   productStyle - 产品款式；   resendBillNo - 重发单号；   resendOriBillNo - 重发原单号；）\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"输入列表值\"}},\"description\":\"输入条件列表\"},\"description\":\"输入条件（包含仓库sku，产品名称，产品款式，重发单号，重发原单号）\"}},\"required\":[\"pageNo\",\"pageSize\",\"pageTotalType\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d37419df47e107d9391a8",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"rsFbaFeeTotal\":{\"type\":\"number\",\"description\":\"FBA费用汇总\"},\"rsWarehouseSkuPurchaseCostTotal\":{\"type\":\"number\",\"description\":\"采购成本汇总\"},\"rsWarehouseSkuPurchaseShippingFeeTotal\":{\"type\":\"number\",\"description\":\"采购运费汇总\"},\"rsWarehouseSkuPurchaseTaxationFeeTotal\":{\"type\":\"number\",\"description\":\"采购税费汇总\"},\"rsWarehouseSkuFirstCarrierFreightTotal\":{\"type\":\"number\",\"description\":\"头程成本汇总\"},\"rsWarehouseSkuTariffFeeTotal\":{\"type\":\"number\",\"description\":\"头程税费汇总\"},\"rsWarehouseSkuShippingFeeTotal\":{\"type\":\"number\",\"description\":\"派送运费汇总\"},\"rsWarehouseSkuPackageFeeTotal\":{\"type\":\"number\",\"description\":\"包材成本汇总\"},\"totalProfitTotal\":{\"type\":\"number\",\"description\":\"总成本汇总\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-RMA重发-所有页汇总",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028225,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125007,
+      "add_time": 1780455199,
+      "api_opened": false,
+      "catid": 11979,
+      "desc": "<p>查询RMA退货列表，展示退货订单的平台、店铺、退货仓库、RMA创建时间、仓库SKU及数量、退件状态、退件原因、采购成本等数据。<br>\n当用户需要查看退货记录、分析退货率或追踪退货处理进度时使用。<br>\n支持自定义列显示（含退件状态/备件属性/质检备注等）；需指定日期范围。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "查询RMA退货列表，展示退货订单的平台、店铺、退货仓库、RMA创建时间、仓库SKU及数量、退件状态、退件原因、采购成本等数据。\n当用户需要查看退货记录、分析退货率或追踪退货处理进度时使用。\n支持自定义列显示（含退件状态/备件属性/质检备注等）；需指定日期范围。",
+      "method": "POST",
+      "path": "/rma-return/queryPage",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/rma-return/queryPage"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"number\",\"description\":\"页码\",\"default\":\"1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\",\"default\":\"20\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段（按照返回字段传入）\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则（asc-升序；desc-降序）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种（仅支持RMB/USD/EUR/GBP/JPY/AUD）\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型（createTime - RMA创建时间；   auditTime - RMA审核时间；   completeTime - RMA完成时间；   payTime - 原订单付款时间；）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间（yyyy-mm-dd HH:mm:ss格式）\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间（yyyy-mm-dd HH:mm:ss格式）\"}},\"description\":\"时间条件\",\"required\":[\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型（ platform - 平台；   userAccount - 店铺；   warehouse - 仓库；   warehouseVirtual - 仓库属性（自营，第三方，平台仓，平台虚拟仓）；   returnStatus - 退件状态（0-作废;1-待确认;2-待处理;3-到货异常;4-处理完成;）;   dataResource - 数据源（1-RMA退货;2-ozon商品销售报告）;）\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉列表值\"}}},\"description\":\"下拉条件（包含平台，店铺，仓库，仓库属性，退件状态，数据源）\"},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型（warehouseSku - 仓库sku；   productTitle - 产品名称；   productStyle - 产品款式；   returnBillNo - 退件原单号；   returnTrackNo - 退件跟踪号；）\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"输入列表值\"}}},\"description\":\"输入条件（包含仓库sku，产品名称，产品款式，退件原单号，退件跟踪号）\"}},\"required\":[\"timeCondition\",\"currencyCode\",\"sortOrder\",\"sortField\",\"pageNo\",\"pageSize\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d37349df47e107d9391a5",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"roId\":{\"type\":\"string\",\"description\":\"ro_id\"},\"roPlatform\":{\"type\":\"string\",\"description\":\"平台\"},\"roPlatformUserName\":{\"type\":\"string\",\"description\":\"店铺\"},\"roUserAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"roSite\":{\"type\":\"string\",\"description\":\"站点\"},\"roWarehouseCode\":{\"type\":\"string\",\"description\":\"退回仓库编码\"},\"roWarehouseName\":{\"type\":\"string\",\"description\":\"退回仓库\"},\"roWarehouseVirtual\":{\"type\":\"string\",\"description\":\"仓库属性\"},\"roAddTime\":{\"type\":\"string\",\"description\":\"RMA创建时间\"},\"roConfirmTime\":{\"type\":\"string\",\"description\":\"RMA审核时间\"},\"roCompleteTime\":{\"type\":\"string\",\"description\":\"RMA完成时间\"},\"roDatePaidPlatform\":{\"type\":\"string\",\"description\":\"原订单付款时间\"},\"roCode\":{\"type\":\"string\",\"description\":\"RMA单号\"},\"roRefrenceNoPlatform\":{\"type\":\"string\",\"description\":\"退件原订单号\"},\"roRefrenceNoWarehouse\":{\"type\":\"string\",\"description\":\"原订单仓库单号\"},\"roTrackingNo\":{\"type\":\"string\",\"description\":\"退件跟踪号\"},\"ropReceivedQty\":{\"type\":\"number\",\"description\":\"仓库sku上架数量\"},\"ropQuantityUnsellable\":{\"type\":\"number\",\"description\":\"RMA收货不良品数量\"},\"roStatus\":{\"type\":\"string\",\"description\":\"退件状态（0-作废;1-待确认;2-待处理;3-到货异常;4-处理完成;）\"},\"fromWarehouseName\":{\"type\":\"string\",\"description\":\"发货仓库\"},\"ropReasonName\":{\"type\":[\"string\",\"null\"],\"description\":\"退件原因\"},\"ropDesc\":{\"type\":\"string\",\"description\":\"退件描述\"},\"roCreaterName\":{\"type\":\"string\",\"description\":\"创建人\"},\"ropNote\":{\"type\":[\"string\",\"null\"],\"description\":\"备注\"},\"roNote\":{\"type\":[\"null\",\"string\"],\"description\":\"退件备注\"},\"ropReceivingNote\":{\"type\":\"string\",\"description\":\"仓库收货备注\"},\"productSkuUserName\":{\"type\":[\"string\",\"null\"],\"description\":\"运营负责人\"},\"warehouseSkuPurchaseShipFeeReceiving\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuTariffFeeReceiving\":{\"type\":\"number\",\"description\":\"头程税费\"},\"warehouseSkuShippingFeeReceiving\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuManagementCost\":{\"type\":\"number\",\"description\":\"管理费\"},\"warehouseSkuPurchaseCostReceiving\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseTaxationFeeReceiving\":{\"type\":\"number\",\"description\":\"采购税费\"},\"skuList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"roId\":{\"type\":\"string\",\"description\":\"ro_id\"},\"warehouseSku\":{\"type\":\"string\",\"description\":\"仓库SKU\"},\"ropQuantity\":{\"type\":\"string\",\"description\":\"数量\"},\"receivingCodeList\":{\"type\":\"string\",\"description\":\"出库批次原始JSON\"}},\"required\":[\"roId\",\"warehouseSku\",\"ropQuantity\",\"receivingCodeList\"]},\"description\":\"仓库SKU | 数量\"},\"originReceivingCodeList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"receivingCode\":{\"type\":\"string\",\"description\":\"出库批次\"},\"qty\":{\"type\":\"string\",\"description\":\"数量\"}},\"required\":[\"receivingCode\",\"qty\"]},\"description\":\"出库批次 | 数量\"},\"recipientCountry\":{\"type\":[\"string\",\"null\"],\"description\":\"收货国家\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"required\":[\"roId\",\"roPlatform\",\"roPlatformUserName\",\"roUserAccount\",\"roSite\",\"roWarehouseCode\",\"roWarehouseName\",\"roWarehouseVirtual\",\"roAddTime\",\"roConfirmTime\",\"roCompleteTime\",\"roDatePaidPlatform\",\"roCode\",\"roRefrenceNoPlatform\",\"roRefrenceNoWarehouse\",\"roTrackingNo\",\"ropReceivedQty\",\"ropQuantityUnsellable\",\"roStatus\",\"fromWarehouseName\",\"ropReasonName\",\"ropDesc\",\"roCreaterName\",\"ropNote\",\"roNote\",\"ropReceivingNote\",\"productSkuUserName\",\"warehouseSkuPurchaseShipFeeReceiving\",\"warehouseSkuTariffFeeReceiving\",\"warehouseSkuShippingFeeReceiving\",\"warehouseSkuManagementCost\",\"warehouseSkuPurchaseCostReceiving\",\"warehouseSkuPurchaseTaxationFeeReceiving\",\"skuList\",\"originReceivingCodeList\",\"recipientCountry\",\"currencyCode\",\"currencySymbol\"],\"description\":\"真实对象列表\"},\"description\":\"返回真实列表\"},\"total\":{\"type\":\"number\",\"description\":\"总数\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-RMA退件-列表",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028212,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125011,
+      "add_time": 1780455277,
+      "api_opened": false,
+      "catid": 11979,
+      "desc": "<p>获取RMA退货的所有页汇总数据，底部显示合计行包含退货总数、采购成本合计等统计指标。<br>\n当用户需要查看退货整体概览或评估退货对库存和利润的影响时使用。<br>\n仍为分页展示但底部含全量合计行。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "获取RMA退货的所有页汇总数据，底部显示合计行包含退货总数、采购成本合计等统计指标。\n当用户需要查看退货整体概览或评估退货对库存和利润的影响时使用。\n仍为分页展示但底部含全量合计行。",
+      "method": "POST",
+      "path": "/rma-return/queryTotal",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/rma-return/queryTotal"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"number\",\"description\":\"页码\",\"default\":\"1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\",\"default\":\"20\"},\"pageTotalType\":{\"type\":\"number\",\"description\":\"页面汇总类型 0-当前页汇总  1-所有页汇总\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段（按照返回字段传入）\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则（asc-升序；desc-降序）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种（仅支持RMB/USD/EUR/GBP/JPY/AUD）\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型（createTime - RMA创建时间；   auditTime - RMA审核时间；   completeTime - RMA完成时间；   payTime - 原订单付款时间；）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间（yyyy-mm-dd HH:mm:ss格式）\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间（yyyy-mm-dd HH:mm:ss格式）\"}},\"description\":\"时间条件\",\"required\":[\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型（ platform - 平台；   userAccount - 店铺；   warehouse - 仓库；   warehouseVirtual - 仓库属性（自营，第三方，平台仓，平台虚拟仓）；   returnStatus - 退件状态（0-作废;1-待确认;2-待处理;3-到货异常;4-处理完成;）;   dataResource - 数据源（1-RMA退货;2-ozon商品销售报告）;）\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉列表值\"}}},\"description\":\"下拉条件（包含平台，店铺，仓库，仓库属性，退件状态，数据源）\"},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型（warehouseSku - 仓库sku；   productTitle - 产品名称；   productStyle - 产品款式；   returnBillNo - 退件原单号；   returnTrackNo - 退件跟踪号；）\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"输入列表值\"}}},\"description\":\"输入条件（包含仓库sku，产品名称，产品款式，退件原单号，退件跟踪号）\"}},\"required\":[\"currencyCode\",\"pageTotalType\",\"timeCondition\",\"sortOrder\",\"sortField\",\"pageSize\",\"pageNo\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d37389df47e107d9391a6",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"warehouseSkuPurchaseShipFeeReceivingTotal\":{\"type\":\"number\",\"description\":\"采购运费汇总\"},\"warehouseSkuTariffFeeReceivingTotal\":{\"type\":\"number\",\"description\":\"头程税费汇总\"},\"warehouseSkuShippingFeeReceivingTotal\":{\"type\":\"number\",\"description\":\"头程运费汇总\"},\"warehouseSkuPurchaseCostReceivingTotal\":{\"type\":\"number\",\"description\":\"采购成本汇总\"},\"warehouseSkuPurchaseTaxationFeeReceivingTotal\":{\"type\":\"number\",\"description\":\"采购税费汇总\"},\"warehouseSkuManagementCostTotal\":{\"type\":\"number\",\"description\":\"管理费汇总\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-RMA退件-所有页汇总",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028216,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125059,
+      "add_time": 1780543235,
+      "api_opened": false,
+      "catid": 11967,
+      "desc": "",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "",
+      "method": "POST",
+      "path": "/seller-sku/page",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/seller-sku/page"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码，默认1\",\"default\":1},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小，默认20\",\"default\":20},\"pageTotalType\":{\"type\":\"integer\",\"description\":\"页面汇总类型(0-当前页汇总,1-所有页汇总)，queryTotal接口使用\",\"enum\":[0,1]},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序顺序\",\"enum\":[\"asc\",\"desc\"]},\"viewType\":{\"type\":\"array\",\"description\":\"GROUP BY维度列表\",\"items\":{\"type\":\"string\"}},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种代码\"},\"managementCostEnabled\":{\"type\":\"boolean\",\"description\":\"是否启用管理费，默认false（Controller中自动设置）\",\"default\":false},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间条件\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型\",\"enum\":[\"payTime\",\"shipTime\",\"auditTime\",\"createTime\",\"accountTime\"]},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式: yyyy-MM-dd HH:mm:ss\",\"example\":\"2024-01-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式: yyyy-MM-dd HH:mm:ss\",\"example\":\"2024-01-31 23:59:59\"}},\"ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉选项条件列表\",\"items\":{\"type\":\"object\",\"description\":\"下拉选项条件\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型\",\"enum\":[\"platform\",\"userAccount\",\"site\",\"operationManager\",\"warehouse\",\"warehouseVirtual\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉值列表\",\"items\":{\"type\":\"string\"}}},\"ref\":\"#/components/schemas/SelectOptionsCondition\"}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入框选项条件列表\",\"items\":{\"type\":\"object\",\"description\":\"输入框选项条件\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型\",\"enum\":[\"productSku\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入值列表\",\"items\":{\"type\":\"string\"}}},\"ref\":\"#/components/schemas/InputOptionsCondition\"}}},\"ref\":\"#/components/schemas/SearchConditionDto\",\"required\":[\"pageNo\",\"pageSize\",\"pageTotalType\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d37759df47e107d9391af",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"type\":\"object\",\"description\":\"分页结果\",\"properties\":{\"records\":{\"type\":\"array\",\"description\":\"结果数据列表\",\"items\":{\"type\":\"object\",\"description\":\"SellerSku数据\",\"properties\":{\"productSku\":{\"type\":\"string\",\"description\":\"SellerSku\"},\"warehouseSkuCombine\":{\"type\":\"string\",\"description\":\"仓库SKU组合\"},\"warehouseSkuStr\":{\"type\":\"string\",\"description\":\"仓库SKU字符串\"},\"productSkuUserNames\":{\"type\":\"string\",\"description\":\"运营负责人名字(逗号分隔)\"},\"productSkuUserName\":{\"type\":\"array\",\"description\":\"运营负责人列表\",\"items\":{\"type\":\"string\"}},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺中文名\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺账号\"},\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"site\":{\"type\":\"string\",\"description\":\"站点\"},\"warehouseCode\":{\"type\":\"string\",\"description\":\"仓库代码\"},\"warehouseName\":{\"type\":\"string\",\"description\":\"仓库名称\"},\"warehouseVirtual\":{\"type\":\"string\",\"description\":\"仓库属性\"},\"saleQty\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"销量\"},\"orderCurrency\":{\"type\":\"string\",\"description\":\"订单币种\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"订单币种符号\"},\"totalSaleAmount\":{\"type\":\"number\",\"description\":\"总销售额\"},\"totalCostAmount\":{\"type\":\"number\",\"description\":\"总成本\"},\"totalExpenseAmount\":{\"type\":\"number\",\"description\":\"总费用\"},\"estimatedGrossProfit\":{\"type\":\"number\",\"description\":\"预估毛利\"},\"estimatedGrossProfitRate\":{\"type\":\"string\",\"description\":\"预估毛利率(百分比字符串)\"},\"estimatedGrossProfitRateBigDecimal\":{\"type\":\"number\",\"description\":\"预估毛利率(数值)\"},\"warehouseSkuSaleAmount\":{\"type\":\"number\",\"description\":\"商品销售额\"},\"warehouseSkuRefundAmount\":{\"type\":\"number\",\"description\":\"商品退款\"},\"warehouseSkuPurchaseCost\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseReturnCost\":{\"type\":\"number\",\"description\":\"采购成本-退货\"},\"warehouseSkuPurchaseShippingCost\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuPurchaseShippingReturnCost\":{\"type\":\"number\",\"description\":\"采购运费-退货\"},\"warehouseSkuPurchaseTaxCost\":{\"type\":\"number\",\"description\":\"采购税费\"},\"warehouseSkuPurchaseTaxReturnCost\":{\"type\":\"number\",\"description\":\"采购税费-退货\"},\"warehouseSkuFirstShinppingCost\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuFirstShinppingReturnCost\":{\"type\":\"number\",\"description\":\"头程运费-退货\"},\"warehouseSkuFirstTaxCost\":{\"type\":\"number\",\"description\":\"头程税费\"},\"warehouseSkuFirstTaxReturnCost\":{\"type\":\"number\",\"description\":\"头程税费-退货\"},\"platformShipFee\":{\"type\":\"number\",\"description\":\"平台运费\"},\"platformPayFee\":{\"type\":\"number\",\"description\":\"支付手续费\"},\"platformFee\":{\"type\":\"number\",\"description\":\"平台手续费\"},\"fbaFee\":{\"type\":\"number\",\"description\":\"FBA费用\"},\"platformRebateFee\":{\"type\":\"number\",\"description\":\"平台补贴费\"},\"productTax\":{\"type\":\"number\",\"description\":\"税费\"},\"warehouseSkuPackageFee\":{\"type\":\"number\",\"description\":\"包材费用\"},\"warehouseSkuShippingFee\":{\"type\":\"number\",\"description\":\"派送运费\"},\"otherFee\":{\"type\":\"number\",\"description\":\"其他费用\"},\"mFeeTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"warehouseSkuManagementCost\":{\"type\":\"number\",\"description\":\"管理费(managementCostEnabled=true时返回)\"},\"warehouseSkuManagementReturnCost\":{\"type\":\"number\",\"description\":\"管理费-退货(managementCostEnabled=true时返回)\"},\"mfeeItemMap\":{\"type\":\"object\",\"properties\":{},\"description\":\"线下费用费用项（Map类型，key为费用项编码（字符类型），value为费用项全名（字符类型））\"},\"mfeeItemNameMap\":{\"type\":\"object\",\"properties\":{},\"description\":\"线下费用明细（Map类型，key为费用项编码（字符类型），value为费用项金额（数值类型））\"}},\"$$ref\":\"#/components/schemas/SellerSkuVo\"}},\"total\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"总记录数\"},\"pageSize\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"每页大小\"},\"pageNo\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"当前页码\"}},\"$$ref\":\"#/components/schemas/PageResultSellerSkuVo\"}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [
+        "SellerSku"
+      ],
+      "title": "多平台利润-SellerSku-列表",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028277,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125067,
+      "add_time": 1780544011,
+      "api_opened": false,
+      "catid": 11967,
+      "desc": "",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "",
+      "method": "POST",
+      "path": "/seller-sku/queryTotal",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/seller-sku/queryTotal"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码，默认1\",\"default\":1},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小，默认20\",\"default\":20},\"pageTotalType\":{\"type\":\"integer\",\"description\":\"页面汇总类型(0-当前页汇总,1-所有页汇总)，queryTotal接口使用\",\"enum\":[0,1]},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序顺序\",\"enum\":[\"asc\",\"desc\"]},\"viewType\":{\"type\":\"array\",\"description\":\"GROUP BY维度列表\",\"items\":{\"type\":\"string\"}},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种代码\"},\"managementCostEnabled\":{\"type\":\"boolean\",\"description\":\"是否启用管理费，默认false（Controller中自动设置）\",\"default\":false},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间条件\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型\",\"enum\":[\"payTime\",\"shipTime\",\"auditTime\",\"createTime\",\"accountTime\"]},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式: yyyy-MM-dd HH:mm:ss\",\"example\":\"2024-01-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式: yyyy-MM-dd HH:mm:ss\",\"example\":\"2024-01-31 23:59:59\"}},\"ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉选项条件列表\",\"items\":{\"type\":\"object\",\"description\":\"下拉选项条件\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型\",\"enum\":[\"platform\",\"userAccount\",\"site\",\"operationManager\",\"warehouse\",\"warehouseVirtual\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉值列表\",\"items\":{\"type\":\"string\"}}},\"ref\":\"#/components/schemas/SelectOptionsCondition\"}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入框选项条件列表\",\"items\":{\"type\":\"object\",\"description\":\"输入框选项条件\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型\",\"enum\":[\"productSku\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入值列表\",\"items\":{\"type\":\"string\"}}},\"ref\":\"#/components/schemas/InputOptionsCondition\"}}},\"ref\":\"#/components/schemas/SearchConditionDto\",\"required\":[\"pageNo\",\"pageSize\",\"pageTotalType\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d377f9df47e107d9391b0",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"type\":\"object\",\"description\":\"数据结果\",\"properties\":{\"data\":{\"type\":\"object\",\"description\":\"SellerSku汇总统计数据\",\"properties\":{\"saleQtyTotal\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"销量汇总\"},\"returnQtyTotal\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"退货量汇总\"},\"totalSaleAmountTotal\":{\"type\":\"number\",\"description\":\"总销售额汇总\"},\"warehouseSkuSaleAmountTotal\":{\"type\":\"number\",\"description\":\"商品销售额汇总\"},\"warehouseSkuRefundAmountTotal\":{\"type\":\"number\",\"description\":\"商品退款汇总\"},\"totalCostAmountTotal\":{\"type\":\"number\",\"description\":\"总成本汇总\"},\"warehouseSkuPurchaseCostTotal\":{\"type\":\"number\",\"description\":\"采购成本汇总\"},\"warehouseSkuPurchaseReturnCostTotal\":{\"type\":\"number\",\"description\":\"采购成本-退货汇总\"},\"warehouseSkuPurchaseShippingCostTotal\":{\"type\":\"number\",\"description\":\"采购运费汇总\"},\"warehouseSkuPurchaseShippingReturnCostTotal\":{\"type\":\"number\",\"description\":\"采购运费-退货汇总\"},\"warehouseSkuPurchaseTaxCostTotal\":{\"type\":\"number\",\"description\":\"采购税费汇总\"},\"warehouseSkuPurchaseTaxReturnCostTotal\":{\"type\":\"number\",\"description\":\"采购税费-退货汇总\"},\"warehouseSkuFirstShinppingCostTotal\":{\"type\":\"number\",\"description\":\"头程运费汇总\"},\"warehouseSkuFirstShinppingReturnCostTotal\":{\"type\":\"number\",\"description\":\"头程运费-退货汇总\"},\"warehouseSkuFirstTaxCostTotal\":{\"type\":\"number\",\"description\":\"头程税费汇总\"},\"warehouseSkuFirstTaxReturnCostTotal\":{\"type\":\"number\",\"description\":\"头程税费-退货汇总\"},\"totalExpenseAmountTotal\":{\"type\":\"number\",\"description\":\"总费用汇总\"},\"platformShipFeeTotal\":{\"type\":\"number\",\"description\":\"平台运费汇总\"},\"platformPayFeeTotal\":{\"type\":\"number\",\"description\":\"支付手续费汇总\"},\"platformFeeTotal\":{\"type\":\"number\",\"description\":\"平台手续费汇总\"},\"fbaFeeTotal\":{\"type\":\"number\",\"description\":\"FBA费用汇总\"},\"platformRebateFeeTotal\":{\"type\":\"number\",\"description\":\"平台补贴费汇总\"},\"productTaxTotal\":{\"type\":\"number\",\"description\":\"税费汇总\"},\"warehouseSkuPackageFeeTotal\":{\"type\":\"number\",\"description\":\"包材费用汇总\"},\"warehouseSkuShippingFeeTotal\":{\"type\":\"number\",\"description\":\"派送运费汇总\"},\"otherFeeTotal\":{\"type\":\"number\",\"description\":\"其他费用汇总\"},\"mFeeTotalTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"warehouseSkuManagementCostTotal\":{\"type\":\"number\",\"description\":\"管理费汇总(managementCostEnabled=true时返回)\"},\"warehouseSkuManagementReturnCostTotal\":{\"type\":\"number\",\"description\":\"管理费-退货汇总(managementCostEnabled=true时返回)\"},\"estimatedGrossProfitTotal\":{\"type\":\"number\",\"description\":\"预估毛利汇总\"},\"estimatedGrossProfitRateTotal\":{\"type\":\"string\",\"description\":\"预估毛利率汇总(百分比字符串)\"},\"estimatedGrossProfitRateTotalBigDecimal\":{\"type\":\"number\",\"description\":\"预估毛利率汇总(数值)\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"订单币种符号\"},\"mfeeItemMap\":{\"type\":\"string\",\"description\":\"线下费用费用项（Map类型，key为费用项编码（字符类型），value为费用项全名（字符类型））\"},\"mfeeItemNameMap\":{\"type\":\"string\",\"description\":\"线下费用明细（Map类型，key为费用项编码（字符类型），value为费用项金额（数值类型））\"}},\"$$ref\":\"#/components/schemas/SellerSkuStatisticsVo\",\"required\":[\"mfeeItemMap\",\"mfeeItemNameMap\"]},\"code\":{\"type\":\"string\",\"description\":\"返回码\"},\"message\":{\"type\":\"string\",\"description\":\"返回消息\"},\"success\":{\"type\":\"boolean\",\"description\":\"是否成功\"}},\"$$ref\":\"#/components/schemas/DataResultSellerSkuStatisticsVo\"}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [
+        "SellerSku"
+      ],
+      "title": "多平台利润-当前页-所有页总计",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028287,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125135,
+      "add_time": 1780900551,
+      "api_opened": false,
+      "catid": 11973,
+      "desc": "<p>查询订单维度的利润列表，展示每笔订单的平台、店铺、站点、仓库、付款时间、订单状态、订单类型及利润数据，支持按平台订单号和SellerSKU搜索。提供两种模式：【默认模式】适用于按订单查看利润情况、排查单笔订单盈亏，限制90天内的订单；【精确模式】适用于精确核算每笔订单的实际利润、进行财务对账，按订单号筛选且不限时间。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "查询订单维度的利润列表，展示每笔订单的平台、店铺、站点、仓库、付款时间、订单状态、订单类型及利润数据，支持按平台订单号和SellerSKU搜索。提供两种模式：【默认模式】适用于按订单查看利润情况、排查单笔订单盈亏，限制90天内的订单；【精确模式】适用于精确核算每笔订单的实际利润、进行财务对账，按订单号筛选且不限时间。",
+      "method": "POST",
+      "path": "/order-statistic/page",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/order-statistic/page"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"number\",\"description\":\"页码\",\"default\":\"1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\",\"default\":\"20\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段（按照返回字段传入）\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则（asc-升序；desc-降序）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种（仅支持RMB/USD/EUR/GBP/JPY/AUD/付款币种）\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型（   payTime - 付款时间；   shipTime - 发货时间；   auditTime - 审核时间；   createTime - 创建时间；）（查询分为精确模式和默认模式，默认模式下时间类型必填）\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区： {   \\\"0\\\": \\\"UTC 0 (英国)\\\",   \\\"+1\\\": \\\"UTC +1 (法国)\\\",   \\\"+2\\\": \\\"UTC +2 (希腊)\\\",   \\\"+3\\\": \\\"UTC +3 (俄罗斯莫斯科)\\\",   \\\"+4\\\": \\\"UTC +4 (阿拉伯联合酋长国)\\\",   \\\"+5\\\": \\\"UTC +5 (巴基斯坦)\\\",   \\\"+6\\\": \\\"UTC +6 (哈萨克斯坦)\\\",   \\\"+7\\\": \\\"UTC +7 (泰国)\\\",   \\\"+8\\\": \\\"UTC +8 (中国)\\\",   \\\"+9\\\": \\\"UTC +9 (日本)\\\",   \\\"+10\\\": \\\"UTC +10 (澳大利亚东部时间)\\\",   \\\"+11\\\": \\\"UTC +11 (所罗门群岛)\\\",   \\\"+12\\\": \\\"UTC +12 (斐济)\\\",   \\\"-1\\\": \\\"UTC -1 (亚速尔群岛)\\\",   \\\"-2\\\": \\\"UTC -2 (南乔治亚岛)\\\",   \\\"-3\\\": \\\"UTC -3 (阿根廷)\\\",   \\\"-4\\\": \\\"UTC -4 (大西洋时间，巴哈马)\\\",   \\\"-5\\\": \\\"UTC -5 (美国东部时间，纽约)\\\",   \\\"-6\\\": \\\"UTC -6 (美国中部时间，得克萨斯)\\\",   \\\"-7\\\": \\\"UTC -7 (美国山地时间，科罗拉多)\\\",   \\\"-8\\\": \\\"UTC -8 (美国西部时间，加利福尼亚)\\\",   \\\"-9\\\": \\\"UTC -9 (美国阿拉斯加)\\\",   \\\"-10\\\": \\\"UTC -10 (美国夏威夷)\\\",   \\\"-11\\\": \\\"UTC -11 (美国中途岛)\\\" }（查询分为精确模式和默认模式，默认模式下时区必填）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间（yyyy-mm-dd HH:mm:ss格式）（查询分为精确模式和默认模式，默认模式下开始时间必填）\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间（yyyy-mm-dd HH:mm:ss格式）（查询分为精确模式和默认模式，默认模式下结束时间必填）\"}},\"description\":\"时间条件（查询分为精确模式和默认模式，默认模式下时间条件必填）\",\"required\":[\"timeType\",\"timeZone\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型（   platform - 平台；   userAccount - 店铺；   warehouseVirtual - 仓库属性（自营，第三方，平台仓，平台虚拟仓）；   warehouse - 仓库；   receivingCountry - 收货国家州省;   orderStatus - 订单状态（0-已废弃；1-付款未完成；2-待发货审核；3-待发货；4-已发货；5-冻结中；6-缺货；7-问题件;）;   orderType - 订单类型（sale-正常销售订单；resend-重发订单；line-线下订单；Replacement order-FBA换货单；）；   site - 站点；   transportMode - 运输方式；   isAfterSales - 是否有售后（0-否；1-是）；）\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉列表值\"}},\"required\":[\"selectType\",\"selectValue\"]},\"description\":\"下拉条件（包括平台，店铺，仓库属性，仓库，收货国家州省，订单状态，订单类型，站点，运输方式，是否有售后）\"},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型（   platformSku - SellerSKU；   warehouseSku - 仓库SKU；   warehouseSkuName - 产品名称；   productStyle - 产品款式；   platformOrder - 平台订单号；   warehouseOrder - 仓配订单号；   traceOrder - 跟踪单号；   referenceOrder - 参考号；   refrenceNoSys - 销售订单号；   productPriceMinValue - 订单商品金额最小值；   productPriceMaxValue - 订单商品金额最大值；）（查询分为精确模式和默认模式，默认模式下输入条件必填至少一条且输入类型不可为空）\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"number\"},\"description\":\"输入列表值（查询分为精确模式和默认模式，默认模式下输入条件必填至少一条输入值列表不可为空）\"}},\"required\":[\"inputType\",\"inputValue\"]},\"description\":\"输入条件（包括SellerSKU，仓库SKU，产品名称，产品款式，平台订单号，仓配订单号，跟踪单号，参考号，销售订单号，订单商品金额最小值，订单商品金额最大值）（查询分为精确模式和默认模式，默认模式下输入条件必填至少一条输入值列表不可为空）\"}},\"required\":[\"currencyCode\",\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\",\"timeCondition\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d36ef9df47e107d939197",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺\"},\"userAccountUserName\":{\"type\":\"null\",\"description\":\"店铺负责人\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"site\":{\"type\":\"string\",\"description\":\"站点\"},\"warehouseCode\":{\"type\":\"string\",\"description\":\"仓库编码\"},\"warehouseName\":{\"type\":\"string\",\"description\":\"仓库名称\"},\"warehouseVirtual\":{\"type\":\"string\",\"description\":\"仓库属性\"},\"dateCreate\":{\"type\":\"string\",\"description\":\"创建时间\"},\"datePaidPlatform\":{\"type\":\"string\",\"description\":\"付款时间\"},\"dateRelease\":{\"type\":\"string\",\"description\":\"审核时间\"},\"dateWarehouseShipping\":{\"type\":\"string\",\"description\":\"发货时间\"},\"orderSellStatus\":{\"type\":\"string\",\"description\":\"订单状态（0-已废弃；1-付款未完成；2-待发货审核；3-待发货；4-已发货；5-冻结中；6-缺货；7-问题件;）\"},\"orderType\":{\"type\":\"string\",\"description\":\"订单类型\"},\"refrenceNoPlatform\":{\"type\":\"string\",\"description\":\"订单号\"},\"refrenceNo\":{\"type\":\"string\",\"description\":\"参考号\"},\"refrenceNoSys\":{\"type\":\"null\",\"description\":\"销售订单号\"},\"organizationName\":{\"type\":\"string\",\"description\":\"归属团队\"},\"refrenceNoWarehouse\":{\"type\":[\"null\",\"string\"],\"description\":\"仓库单号\"},\"serviceNumber\":{\"type\":\"null\",\"description\":\"服务商单号\"},\"shippingMethodNo\":{\"type\":[\"null\",\"string\"],\"description\":\"跟踪单号\"},\"transactionId\":{\"type\":\"string\",\"description\":\"交易号\"},\"shippingMethodCode\":{\"type\":[\"string\",\"null\"],\"description\":\"运输方式编码\"},\"shippingMethodName\":{\"type\":[\"string\",\"null\"],\"description\":\"运输方式名称\"},\"orderCurrency\":{\"type\":\"string\",\"description\":\"币种\"},\"warehouseSkuPayAmount\":{\"type\":\"number\",\"description\":\"订单总金额\"},\"unitOrderAmount\":{\"type\":\"number\",\"description\":\"订单商品金额\"},\"warehouseSkuShipFee\":{\"type\":\"number\",\"description\":\"平台运费\"},\"warehouseSkuPlatformFee\":{\"type\":\"number\",\"description\":\"支付手续费\"},\"warehouseSkuFinalValueFee\":{\"type\":\"number\",\"description\":\"平台手续费\"},\"warehouseSkuFbaFee\":{\"type\":\"number\",\"description\":\"fba费用\"},\"warehouseSkuSellerRebate\":{\"type\":\"number\",\"description\":\"平台补贴费\"},\"warehouseSkuProductTax\":{\"type\":\"number\",\"description\":\"税费\"},\"warehouseSkuOtherFee\":{\"type\":\"number\",\"description\":\"其他费用\"},\"warehouseSkuPurchaseCost\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseShippingFee\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuPurchaseTaxationFee\":{\"type\":\"number\",\"description\":\"采购税费\"},\"warehouseSkuFirstCarrierFreight\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuTariffFee\":{\"type\":\"number\",\"description\":\"头程税费\"},\"forecastWarehouseSkuFirstCarrierFreight\":{\"type\":\"number\",\"description\":\"预估头程运费\"},\"forecastWarehouseSkuFirstTariffFee\":{\"type\":\"number\",\"description\":\"预估头程税费\"},\"warehouseSkuPackageFee\":{\"type\":\"number\",\"description\":\"包材费用\"},\"warehouseSkuShippingFee\":{\"type\":\"number\",\"description\":\"派送费用\"},\"warehouseSkuManagementCost\":{\"type\":\"number\",\"description\":\"管理费\"},\"totalExpenseAmount\":{\"type\":\"number\",\"description\":\"总费用\"},\"totalProfit\":{\"type\":\"number\",\"description\":\"总成本\"},\"grossProfit\":{\"type\":\"number\",\"description\":\"毛利率（百分比字符类型xx.xx%）\"},\"grossProfitRateBigDecimal\":{\"type\":\"number\",\"description\":\"毛利率（数值类型）\"},\"itemIdList\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"ITEM_ID\"},\"asinArr\":{\"type\":\"string\",\"description\":\"ASIN\"},\"productSkuWithQuantityList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"productSku\":{\"type\":\"string\",\"description\":\"SellerSKU\"},\"opQuantity\":{\"type\":\"number\",\"description\":\"SellerSKU数量\"}},\"required\":[\"productSku\",\"opQuantity\"]},\"description\":\"SellerSKU | 数量\"},\"refrenceNoSystem\":{\"type\":\"string\",\"description\":\"原销售订单号\"},\"orderBuyerId\":{\"type\":[\"null\",\"string\"],\"description\":\"买家ID\"},\"orderBuyerMail\":{\"type\":\"null\",\"description\":\"买家邮箱\"},\"orderBuyerPhone\":{\"type\":\"null\",\"description\":\"电话\"},\"orderBuyerName\":{\"type\":[\"null\",\"string\"],\"description\":\"买家姓名\"},\"recipientName\":{\"type\":[\"null\",\"string\"],\"description\":\"收件人\"},\"recipientCountry\":{\"type\":\"string\",\"description\":\"收货国家\"},\"recipientProvinceOrState\":{\"type\":\"null\",\"description\":\"州/省\"},\"recipientCity\":{\"type\":\"null\",\"description\":\"城市\"},\"recipientAddress\":{\"type\":\"string\",\"description\":\"联系地址\"},\"recipientPostalCode\":{\"type\":\"null\",\"description\":\"邮编\"},\"customerServiceNote\":{\"type\":\"null\",\"description\":\"客服备注\"},\"systemNote\":{\"type\":\"null\",\"description\":\"系统备注\"},\"oaFinancialRemark\":{\"type\":\"null\",\"description\":\"财务备注\"},\"shipmentServiceLevelCategory\":{\"type\":\"null\",\"description\":\"shopify支付方式\"},\"paypalTransactionId\":{\"type\":\"null\",\"description\":\"shopify支付交易号\"},\"grossProfitRate\":{\"type\":\"string\",\"description\":\"毛利率（百分比字符类型xx.xx%）\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"订单币种符号\"},\"orderWeight\":{\"type\":\"string\",\"description\":\"产品重量\"},\"receivingCodeListArr\":{\"type\":\"null\",\"description\":\"发货批次号\"},\"sellerAttachList\":{\"type\":\"null\",\"description\":\"附属销售员\"},\"orderCurrencyPaid\":{\"type\":\"string\",\"description\":\"订单付款币种\"},\"currencyRatePaid\":{\"type\":\"string\",\"description\":\"汇率（转本位币汇率）\"},\"warehouseSkuPayAmountPaid\":{\"type\":\"number\",\"description\":\"订单总金额（付款币种）\"},\"unitOrderAmountPaid\":{\"type\":\"number\",\"description\":\"订单商品金额（付款币种）\"},\"warehouseSkuShipFeePaid\":{\"type\":\"number\",\"description\":\"平台运费（付款币种）\"},\"warehouseSkuPlatformFeePaid\":{\"type\":\"number\",\"description\":\"支付手续费（付款币种）\"},\"warehouseSkuFinalValueFeePaid\":{\"type\":\"number\",\"description\":\"平台手续费（付款币种）\"},\"costCurrencyCode\":{\"type\":\"null\",\"description\":\"平台手续费原币种\"},\"finalValueFeeOrg\":{\"type\":\"number\",\"description\":\"平台手续费（原币种金额）\"},\"warehouseSkuFbaFeePaid\":{\"type\":\"number\",\"description\":\"fba费用（付款币种）\"},\"warehouseSkuSellerRebatePaid\":{\"type\":\"number\",\"description\":\"平台补贴费（付款币种）\"},\"warehouseSkuProductTaxPaid\":{\"type\":\"number\",\"description\":\"税费（付款币种）\"},\"warehouseSkuOtherFeePaid\":{\"type\":\"number\",\"description\":\"其他费用（付款币种）\"},\"warehouseSkuPurchaseCostPaid\":{\"type\":\"number\",\"description\":\"采购成本（付款币种）\"},\"warehouseSkuPurchaseShippingFeePaid\":{\"type\":\"number\",\"description\":\"采购运费（付款币种）\"},\"warehouseSkuPurchaseTaxationFeePaid\":{\"type\":\"number\",\"description\":\"采购税费（付款币种）\"},\"warehouseSkuFirstCarrierFreightPaid\":{\"type\":\"number\",\"description\":\"头程运费（付款币种）\"},\"warehouseSkuTariffFeePaid\":{\"type\":\"number\",\"description\":\"头程税费（付款币种）\"},\"forecastWarehouseSkuFirstCarrierFreightPaid\":{\"type\":\"number\",\"description\":\"预估头程运费（付款币种）\"},\"forecastWarehouseSkuFirstTariffFeePaid\":{\"type\":\"number\",\"description\":\"预估头程税费（付款币种）\"},\"warehouseSkuPackageFeePaid\":{\"type\":\"number\",\"description\":\"包材费用（付款币种）\"},\"warehouseSkuShippingFeePaid\":{\"type\":\"number\",\"description\":\"派送运费（付款币种）\"},\"warehouseSkuManagementCostPaid\":{\"type\":\"number\",\"description\":\"管理费（付款币种）\"},\"mfeeItemMap\":{\"type\":\"object\",\"properties\":{},\"description\":\"线下费用费用项（Map类型，key为费用项编码（字符类型），value为费用项全名（字符类型））\"},\"mfeeTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"mfeeItemNameMap\":{\"type\":\"object\",\"properties\":{},\"description\":\"线下费用明细（Map类型，key为费用项编码（字符类型），value为费用项金额（数值类型））\"},\"warehouseSkuWithSalesList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"warehouseSku\":{\"type\":\"string\",\"description\":\"仓库sku\"},\"warehouseSkuUnitSales\":{\"type\":\"number\",\"description\":\"仓库sku数量\"}},\"required\":[\"warehouseSku\",\"warehouseSkuUnitSales\"]},\"description\":\"仓库sku | 数量\"}},\"required\":[\"platform\",\"platformUserName\",\"userAccountUserName\",\"userAccount\",\"site\",\"warehouseCode\",\"warehouseName\",\"warehouseVirtual\",\"dateCreate\",\"datePaidPlatform\",\"dateRelease\",\"dateWarehouseShipping\",\"orderSellStatus\",\"orderType\",\"refrenceNoPlatform\",\"refrenceNo\",\"refrenceNoSys\",\"organizationName\",\"refrenceNoWarehouse\",\"serviceNumber\",\"shippingMethodNo\",\"transactionId\",\"shippingMethodCode\",\"shippingMethodName\",\"orderCurrency\",\"warehouseSkuPayAmount\",\"unitOrderAmount\",\"warehouseSkuShipFee\",\"warehouseSkuPlatformFee\",\"warehouseSkuFinalValueFee\",\"warehouseSkuFbaFee\",\"warehouseSkuSellerRebate\",\"warehouseSkuProductTax\",\"warehouseSkuOtherFee\",\"warehouseSkuPurchaseCost\",\"warehouseSkuPurchaseShippingFee\",\"warehouseSkuPurchaseTaxationFee\",\"warehouseSkuFirstCarrierFreight\",\"warehouseSkuTariffFee\",\"forecastWarehouseSkuFirstCarrierFreight\",\"forecastWarehouseSkuFirstTariffFee\",\"warehouseSkuPackageFee\",\"warehouseSkuShippingFee\",\"warehouseSkuManagementCost\",\"totalExpenseAmount\",\"totalProfit\",\"grossProfit\",\"grossProfitRateBigDecimal\",\"itemIdList\",\"asinArr\",\"productSkuWithQuantityList\",\"refrenceNoSystem\",\"orderBuyerId\",\"orderBuyerMail\",\"orderBuyerPhone\",\"orderBuyerName\",\"recipientName\",\"recipientCountry\",\"recipientProvinceOrState\",\"recipientCity\",\"recipientAddress\",\"recipientPostalCode\",\"customerServiceNote\",\"systemNote\",\"oaFinancialRemark\",\"shipmentServiceLevelCategory\",\"paypalTransactionId\",\"grossProfitRate\",\"orderCurrencySymbol\",\"orderWeight\",\"receivingCodeListArr\",\"sellerAttachList\",\"orderCurrencyPaid\",\"currencyRatePaid\",\"warehouseSkuPayAmountPaid\",\"unitOrderAmountPaid\",\"warehouseSkuShipFeePaid\",\"warehouseSkuPlatformFeePaid\",\"warehouseSkuFinalValueFeePaid\",\"costCurrencyCode\",\"finalValueFeeOrg\",\"warehouseSkuFbaFeePaid\",\"warehouseSkuSellerRebatePaid\",\"warehouseSkuProductTaxPaid\",\"warehouseSkuOtherFeePaid\",\"warehouseSkuPurchaseCostPaid\",\"warehouseSkuPurchaseShippingFeePaid\",\"warehouseSkuPurchaseTaxationFeePaid\",\"warehouseSkuFirstCarrierFreightPaid\",\"warehouseSkuTariffFeePaid\",\"forecastWarehouseSkuFirstCarrierFreightPaid\",\"forecastWarehouseSkuFirstTariffFeePaid\",\"warehouseSkuPackageFeePaid\",\"warehouseSkuShippingFeePaid\",\"warehouseSkuManagementCostPaid\",\"mfeeItemMap\",\"mfeeTotal\",\"mfeeItemNameMap\",\"warehouseSkuWithSalesList\"]},\"description\":\"返回真实列表\"},\"total\":{\"type\":\"number\",\"description\":\"总数\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\"},\"pageNo\":{\"type\":\"number\",\"description\":\"页码\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-订单统计-列表",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028143,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125139,
+      "add_time": 1780900599,
+      "api_opened": false,
+      "catid": 11973,
+      "desc": "<p>获取订单利润的所有页汇总数据，底部显示合计行，包含总销售额、平台手续费、FBA费、采购成本、头程运费、总成本等各项汇总；仍为分页展示，但底部含全量合计行。提供两种模式：**默认模式**适用于查看订单利润的整体概览或全量汇总统计，限制90天内的订单；**精确模式**适用于精确核算订单利润总览或进行财务汇总对账，按订单号筛选且不限时间。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "获取订单利润的所有页汇总数据，底部显示合计行，包含总销售额、平台手续费、FBA费、采购成本、头程运费、总成本等各项汇总；仍为分页展示，但底部含全量合计行。提供两种模式：\\*\\*默认模式\\*\\*适用于查看订单利润的整体概览或全量汇总统计，限制90天内的订单；\\*\\*精确模式\\*\\*适用于精确核算订单利润总览或进行财务汇总对账，按订单号筛选且不限时间。",
+      "method": "POST",
+      "path": "/order-statistic/queryTotal",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/order-statistic/queryTotal"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"number\",\"description\":\"页码\",\"default\":\"1\"},\"pageSize\":{\"type\":\"number\",\"description\":\"当前页面返回数量\",\"default\":\"20\"},\"pageTotalType\":{\"type\":\"number\",\"description\":\"页面汇总类型 0-当前页汇总  1-所有页汇总\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段（按照返回字段传入）\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序规则（asc-升序；desc-降序）\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种（仅支持RMB/USD/EUR/GBP/JPY/AUD/付款币种）\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型（   payTime - 付款时间；   shipTime - 发货时间；   auditTime - 审核时间；   createTime - 创建时间；）（查询分为精确模式和默认模式，默认模式下时间类型必填）\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区： {   \\\"0\\\": \\\"UTC 0 (英国)\\\",   \\\"+1\\\": \\\"UTC +1 (法国)\\\",   \\\"+2\\\": \\\"UTC +2 (希腊)\\\",   \\\"+3\\\": \\\"UTC +3 (俄罗斯莫斯科)\\\",   \\\"+4\\\": \\\"UTC +4 (阿拉伯联合酋长国)\\\",   \\\"+5\\\": \\\"UTC +5 (巴基斯坦)\\\",   \\\"+6\\\": \\\"UTC +6 (哈萨克斯坦)\\\",   \\\"+7\\\": \\\"UTC +7 (泰国)\\\",   \\\"+8\\\": \\\"UTC +8 (中国)\\\",   \\\"+9\\\": \\\"UTC +9 (日本)\\\",   \\\"+10\\\": \\\"UTC +10 (澳大利亚东部时间)\\\",   \\\"+11\\\": \\\"UTC +11 (所罗门群岛)\\\",   \\\"+12\\\": \\\"UTC +12 (斐济)\\\",   \\\"-1\\\": \\\"UTC -1 (亚速尔群岛)\\\",   \\\"-2\\\": \\\"UTC -2 (南乔治亚岛)\\\",   \\\"-3\\\": \\\"UTC -3 (阿根廷)\\\",   \\\"-4\\\": \\\"UTC -4 (大西洋时间，巴哈马)\\\",   \\\"-5\\\": \\\"UTC -5 (美国东部时间，纽约)\\\",   \\\"-6\\\": \\\"UTC -6 (美国中部时间，得克萨斯)\\\",   \\\"-7\\\": \\\"UTC -7 (美国山地时间，科罗拉多)\\\",   \\\"-8\\\": \\\"UTC -8 (美国西部时间，加利福尼亚)\\\",   \\\"-9\\\": \\\"UTC -9 (美国阿拉斯加)\\\",   \\\"-10\\\": \\\"UTC -10 (美国夏威夷)\\\",   \\\"-11\\\": \\\"UTC -11 (美国中途岛)\\\" }（查询分为精确模式和默认模式，默认模式下时区必填）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间（yyyy-mm-dd HH:mm:ss格式）（查询分为精确模式和默认模式，默认模式下开始时间必填）\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间（yyyy-mm-dd HH:mm:ss格式）（查询分为精确模式和默认模式，默认模式下结束时间必填）\"}},\"description\":\"时间条件（查询分为精确模式和默认模式，默认模式下时间条件必填）\",\"required\":[\"timeType\",\"timeZone\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型（   platform - 平台；   userAccount - 店铺；   warehouseVirtual - 仓库属性（自营，第三方，平台仓，平台虚拟仓）；   warehouse - 仓库；   receivingCountry - 收货国家州省;   orderStatus - 订单状态（0-已废弃；1-付款未完成；2-待发货审核；3-待发货；4-已发货；5-冻结中；6-缺货；7-问题件;）;   orderType - 订单类型（sale-正常销售订单；resend-重发订单；line-线下订单；Replacement order-FBA换货单；）；   site - 站点；   transportMode - 运输方式；   isAfterSales - 是否有售后（0-否；1-是）；）\"},\"selectValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"下拉列表值\"}}},\"description\":\"下拉条件（包括平台，店铺，仓库属性，仓库，收货国家州省，订单状态，订单类型，站点，运输方式，是否有售后）\"},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型（   platformSku - SellerSKU；   warehouseSku - 仓库SKU；   warehouseSkuName - 产品名称；   productStyle - 产品款式；   platformOrder - 平台订单号；   warehouseOrder - 仓配订单号；   traceOrder - 跟踪单号；   referenceOrder - 参考号；   refrenceNoSys - 销售订单号；   productPriceMinValue - 订单商品金额最小值；   productPriceMaxValue - 订单商品金额最大值；）（查询分为精确模式和默认模式，默认模式下输入条件必填至少一条且输入类型不可为空）\"},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"number\"},\"description\":\"输入列表值（查询分为精确模式和默认模式，默认模式下输入条件必填至少一条输入值列表不可为空）\"}}},\"description\":\"输入条件（包括SellerSKU，仓库SKU，产品名称，产品款式，平台订单号，仓配订单号，跟踪单号，参考号，销售订单号，订单商品金额最小值，订单商品金额最大值）（查询分为精确模式和默认模式，默认模式下输入条件必填至少一条输入值列表不可为空）\"}},\"required\":[\"pageTotalType\",\"currencyCode\",\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\",\"timeCondition\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d36f49df47e107d939198",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"warehouseSkuUnitSalesTotal\":{\"type\":\"number\",\"description\":\"仓库Sku数量总计\"},\"productSkuOpQuantityTotal\":{\"type\":\"number\",\"description\":\"SellerSku数量总计\"},\"unitOrderAmountTotal\":{\"type\":\"number\",\"description\":\"订单商品金额总计\"},\"warehouseSkuPayAmountTotal\":{\"type\":\"number\",\"description\":\"订单总金额总计\"},\"warehouseSkuShipFeeTotal\":{\"type\":\"number\",\"description\":\"平台运费总计\"},\"warehouseSkuPlatformFeeTotal\":{\"type\":\"number\",\"description\":\"支付手续费总计\"},\"warehouseSkuFinalValueFeeTotal\":{\"type\":\"number\",\"description\":\"平台手续费总计\"},\"warehouseSkuFbaFeeTotal\":{\"type\":\"number\",\"description\":\"fba费用总计\"},\"warehouseSkuSellerRebateTotal\":{\"type\":\"number\",\"description\":\"平台补贴费总计\"},\"warehouseSkuProductTaxTotal\":{\"type\":\"number\",\"description\":\"税费总计\"},\"warehouseSkuOtherFeeTotal\":{\"type\":\"number\",\"description\":\"其他费用总计\"},\"warehouseSkuPurchaseCostTotal\":{\"type\":\"number\",\"description\":\"采购成本总计\"},\"warehouseSkuPurchaseShippingFeeTotal\":{\"type\":\"number\",\"description\":\"采购运费总计\"},\"warehouseSkuPurchaseTaxationFeeTotal\":{\"type\":\"number\",\"description\":\"采购税费总计\"},\"warehouseSkuFirstCarrierFreightTotal\":{\"type\":\"number\",\"description\":\"头程运费总计\"},\"warehouseSkuTariffFeeTotal\":{\"type\":\"number\",\"description\":\"头程税费总计\"},\"forecastWarehouseSkuFirstCarrierFreightTotal\":{\"type\":\"number\",\"description\":\"预估头程运费总计\"},\"forecastWarehouseSkuFirstTariffFeeTotal\":{\"type\":\"number\",\"description\":\"预估头程税费总计\"},\"warehouseSkuPackageFeeTotal\":{\"type\":\"number\",\"description\":\"包材费用总计\"},\"warehouseSkuShippingFeeTotal\":{\"type\":\"number\",\"description\":\"派送运费总计\"},\"warehouseSkuManagementCostTotal\":{\"type\":\"number\",\"description\":\"管理费总计\"},\"totalProfitTotal\":{\"type\":\"number\",\"description\":\"总成本总计\"},\"totalExpenseAmountTotal\":{\"type\":\"number\",\"description\":\"总费用总计\"},\"grossProfitTotal\":{\"type\":\"number\",\"description\":\"毛利总计\"},\"grossProfitRateTotal\":{\"type\":\"string\",\"description\":\"总计毛利率（百分比字符类型xx.xx%）\"},\"grossProfitRateTotalBigDecimal\":{\"type\":\"number\",\"description\":\"总计毛利率（数值类型）\"},\"orderCurrency\":{\"type\":\"string\",\"description\":\"币种\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"订单币种符号\"},\"mfeeItemMap\":{\"type\":\"object\",\"properties\":{},\"description\":\"线下费用项数据（Map类型，key为线下费用费用项编码（字符类型），value为费用项金额总计（数值类型））\"},\"mfeeTotalTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-订单统计-所有页汇总",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028148,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125143,
+      "add_time": 1780900717,
+      "api_opened": false,
+      "catid": 11973,
+      "desc": "<p>查看单笔订单的利润详情面板，包含产品信息（平台SKU/销量/售价/退费/手续费/FBA费）、订单信息（平台/站点/付款时间/店铺/买家/交易号）和收件信息（国家/城市/地址）。<br>\n当用户需要排查某笔订单的利润异常或查看订单完整信息时使用。<br>\n需提供具体订单号。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "查看单笔订单的利润详情面板，包含产品信息（平台SKU/销量/售价/退费/手续费/FBA费）、订单信息（平台/站点/付款时间/店铺/买家/交易号）和收件信息（国家/城市/地址）。\n当用户需要排查某笔订单的利润异常或查看订单完整信息时使用。\n需提供具体订单号。",
+      "method": "POST",
+      "path": "/order-statistic/detail",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/order-statistic/detail"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"currencyCode\":{\"type\":\"string\"},\"timeCondition\":{\"type\":\"object\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区（必填）： {   \\\"0\\\": \\\"UTC 0 (英国)\\\",   \\\"+1\\\": \\\"UTC +1 (法国)\\\",   \\\"+2\\\": \\\"UTC +2 (希腊)\\\",   \\\"+3\\\": \\\"UTC +3 (俄罗斯莫斯科)\\\",   \\\"+4\\\": \\\"UTC +4 (阿拉伯联合酋长国)\\\",   \\\"+5\\\": \\\"UTC +5 (巴基斯坦)\\\",   \\\"+6\\\": \\\"UTC +6 (哈萨克斯坦)\\\",   \\\"+7\\\": \\\"UTC +7 (泰国)\\\",   \\\"+8\\\": \\\"UTC +8 (中国)\\\",   \\\"+9\\\": \\\"UTC +9 (日本)\\\",   \\\"+10\\\": \\\"UTC +10 (澳大利亚东部时间)\\\",   \\\"+11\\\": \\\"UTC +11 (所罗门群岛)\\\",   \\\"+12\\\": \\\"UTC +12 (斐济)\\\",   \\\"-1\\\": \\\"UTC -1 (亚速尔群岛)\\\",   \\\"-2\\\": \\\"UTC -2 (南乔治亚岛)\\\",   \\\"-3\\\": \\\"UTC -3 (阿根廷)\\\",   \\\"-4\\\": \\\"UTC -4 (大西洋时间，巴哈马)\\\",   \\\"-5\\\": \\\"UTC -5 (美国东部时间，纽约)\\\",   \\\"-6\\\": \\\"UTC -6 (美国中部时间，得克萨斯)\\\",   \\\"-7\\\": \\\"UTC -7 (美国山地时间，科罗拉多)\\\",   \\\"-8\\\": \\\"UTC -8 (美国西部时间，加利福尼亚)\\\",   \\\"-9\\\": \\\"UTC -9 (美国阿拉斯加)\\\",   \\\"-10\\\": \\\"UTC -10 (美国夏威夷)\\\",   \\\"-11\\\": \\\"UTC -11 (美国中途岛)\\\" }\"}},\"required\":[\"timeZone\"]},\"inputOptionsConditionList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型（platformOrder - 平台订单号； ）\",\"enum\":[\"platformOrder\"]},\"inputValue\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"输入列表值（必填）\"}},\"required\":[\"inputType\",\"inputValue\"]},\"description\":\"输入条件（平台订单号（必填））\"}},\"required\":[\"timeCondition\",\"inputOptionsConditionList\",\"currencyCode\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d36f99df47e107d939199",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"$schema\":\"http://json-schema.org/draft-04/schema#\",\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\",\"description\":\"返回状态码\"},\"message\":{\"type\":\"string\",\"description\":\"成功:true，错误：具体错误信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"orderDetailProductInfoList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"productTitle\":{\"type\":\"string\",\"description\":\"产品名称\"},\"warehouseSku\":{\"type\":\"string\",\"description\":\"仓库SKU\"},\"productSku\":{\"type\":\"string\",\"description\":\"平台sku\"},\"giveUp\":{\"type\":\"boolean\",\"description\":\"是否发货\"},\"isAfterSales\":{\"type\":\"boolean\",\"description\":\"是否有售后\"},\"warehouseSkuUnitSales\":{\"type\":\"number\",\"description\":\"销量\"},\"unitWarehousePriceLocal\":{\"type\":\"number\",\"description\":\"销售单价\"},\"warehouseSkuShipFeeLocal\":{\"type\":\"number\",\"description\":\"平台运费\"},\"warehouseSkuPlatformfeeLocal\":{\"type\":\"number\",\"description\":\"支付手续费\"},\"warehouseSkuFinalvaluefeeLocal\":{\"type\":\"number\",\"description\":\"平台手续费\"},\"warehouseSkuFbaFeeLocal\":{\"type\":\"number\",\"description\":\"fba费用\"},\"warehouseSkuSellerRebateLocal\":{\"type\":\"number\",\"description\":\"平台补贴费\"},\"warehouseSkuProductTaxLocal\":{\"type\":\"number\",\"description\":\"税费\"},\"warehouseSkuOtherFeeLocal\":{\"type\":\"number\",\"description\":\"其他费用\"},\"warehouseSkuPackageFeeLocal\":{\"type\":\"number\",\"description\":\"包材费用\"},\"warehouseSkuShippingFeeLocal\":{\"type\":\"number\",\"description\":\"派送运费\"},\"receivingCodeCalculateList\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"receivingCode\":{\"type\":\"string\",\"description\":\"批次号\"},\"unitTariffFee\":{\"type\":\"number\",\"description\":\"单位头程税费\"},\"unitShippingFee\":{\"type\":\"number\",\"description\":\"单位头程运费\"},\"unitPurchaseShipFee\":{\"type\":\"number\",\"description\":\"单位采购运费\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencyRate\":{\"type\":\"number\",\"description\":\"币种汇率\"},\"unitPurchaseTaxationFee\":{\"type\":\"number\",\"description\":\"单位采购税费\"},\"unitPrice\":{\"type\":\"number\",\"description\":\"单位采购成本\"},\"qty\":{\"type\":\"string\",\"description\":\"销量\"},\"num\":{\"type\":\"string\",\"description\":\"数量\"}}},\"description\":\"出库批次 | 数量\"},\"warehouseSkuPurchaseCostLocal\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseShippingFeeLocal\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuPurchaseTaxationFeeLocal\":{\"type\":\"number\",\"description\":\"采购税费\"},\"warehouseSkuFirstCarrierFreightLocal\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuTariffFeeLocal\":{\"type\":\"number\",\"description\":\"头程税费\"},\"forecastWarehouseSkuFirstCarrierFreightLocal\":{\"type\":\"number\",\"description\":\"预估头程运费\"},\"forecastWarehouseSkuFirstTariffFeeLocal\":{\"type\":\"number\",\"description\":\"预估头程税费\"},\"warehouseSkuManagementCostLocal\":{\"type\":\"number\",\"description\":\"管理费\"},\"warehousePcName1\":{\"type\":\"null\",\"description\":\"一级品类\"},\"warehousePcName2\":{\"type\":\"null\",\"description\":\"二级品类\"},\"warehousePcName3\":{\"type\":\"null\",\"description\":\"三级品类\"},\"sellerResponsibleName\":{\"type\":\"null\",\"description\":\"销售负责人\"},\"sellerResponsibleCode\":{\"type\":\"null\",\"description\":\"销售负责人代码\"},\"purchaseUserName\":{\"type\":\"string\",\"description\":\"采购负责人\"},\"purchaseUserCode\":{\"type\":\"string\",\"description\":\"采购负责人代码\"},\"developResponsibleName\":{\"type\":\"null\",\"description\":\"开发负责人\"},\"developResponsibleCode\":{\"type\":\"null\",\"description\":\"开发负责人代码\"},\"orderCurrency\":{\"type\":\"string\",\"description\":\"币种\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"订单币种符号\"},\"mfeeTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"mfeeItemMap\":{\"type\":\"object\",\"properties\":{\"M_24\":{\"type\":\"number\"},\"M_13\":{\"type\":\"number\"},\"M_25\":{\"type\":\"number\"},\"M_14\":{\"type\":\"number\"},\"M_03\":{\"type\":\"number\"},\"M_26\":{\"type\":\"number\"},\"M_15\":{\"type\":\"number\"},\"M_04\":{\"type\":\"number\"},\"M_27\":{\"type\":\"number\"},\"M_16\":{\"type\":\"number\"},\"M_05\":{\"type\":\"number\"},\"M_20\":{\"type\":\"number\"},\"M_21\":{\"type\":\"number\"},\"M_22\":{\"type\":\"number\"},\"M_23\":{\"type\":\"number\"},\"M_12\":{\"type\":\"number\"},\"M_01\":{\"type\":\"number\"},\"M_17\":{\"type\":\"number\"},\"M_06\":{\"type\":\"number\"},\"M_18\":{\"type\":\"number\"},\"M_07\":{\"type\":\"number\"},\"M_19\":{\"type\":\"number\"},\"M_08\":{\"type\":\"number\"},\"M_09\":{\"type\":\"number\"}},\"description\":\"线下费用明细（Map类型，key为费用项编码（字符类型），value为费用项金额（数值类型））\"}}},\"description\":\"订单详情-产品信息列表\"},\"orderStatisticDetailTotal\":{\"type\":\"object\",\"properties\":{\"warehouseSkuUnitSalesTotal\":{\"type\":\"number\",\"description\":\"销量总计\"},\"unitWarehousePriceLocalTotal\":{\"type\":\"number\",\"description\":\"销售单价总计\"},\"warehouseSkuShipFeeLocalTotal\":{\"type\":\"number\",\"description\":\"平台运费总计\"},\"warehouseSkuPlatformfeeLocalTotal\":{\"type\":\"number\",\"description\":\"支付手续费总计\"},\"warehouseSkuFinalvaluefeeLocalTotal\":{\"type\":\"number\",\"description\":\"平台手续费总计\"},\"warehouseSkuFbaFeeLocalTotal\":{\"type\":\"number\",\"description\":\"fba费用总计\"},\"warehouseSkuSellerRebateLocalTotal\":{\"type\":\"number\",\"description\":\"平台补贴费总计\"},\"warehouseSkuProductTaxLocalTotal\":{\"type\":\"number\",\"description\":\"税费总计\"},\"warehouseSkuOtherFeeLocalTotal\":{\"type\":\"number\",\"description\":\"其他费用总计\"},\"warehouseSkuPackageFeeLocalTotal\":{\"type\":\"number\",\"description\":\"包材费用总计\"},\"warehouseSkuShippingFeeLocalTotal\":{\"type\":\"number\",\"description\":\"派送运费总计\"},\"warehouseSkuPurchaseCostLocalTotal\":{\"type\":\"number\",\"description\":\"采购成本总计\"},\"warehouseSkuPurchaseShippingFeeLocalTotal\":{\"type\":\"number\",\"description\":\"采购运费总计\"},\"warehouseSkuPurchaseTaxationFeeLocalTotal\":{\"type\":\"number\",\"description\":\"采购税费总计\"},\"warehouseSkuFirstCarrierFreightLocalTotal\":{\"type\":\"number\",\"description\":\"头程运费总计\"},\"warehouseSkuTariffFeeLocalTotal\":{\"type\":\"number\",\"description\":\"头程税费总计\"},\"forecastWarehouseSkuFirstCarrierFreightLocalTotal\":{\"type\":\"number\",\"description\":\"预估头程运费总计\"},\"forecastWarehouseSkuFirstTariffFeeLocalTotal\":{\"type\":\"number\",\"description\":\"预估头程税费总计\"},\"warehouseSkuManagementCostLocalTotal\":{\"type\":\"number\",\"description\":\"管理费总计\"},\"orderCurrency\":{\"type\":\"string\",\"description\":\"币种\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"订单币种符号\"},\"mfeeItemMap\":{\"type\":\"null\",\"description\":\"线下费用明细（Map类型，key为费用项编码（字符类型），value为费用项金额（数值类型））\"},\"mfeeTotalTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"}},\"description\":\"订单详情-产品信息汇总统计\"},\"orderDetailOrderAndRecipientInfoVo\":{\"type\":\"object\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区\"},\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺账号\"},\"orderSellStatus\":{\"type\":\"string\",\"description\":\"订单状态（0-已废弃；1-付款未完成；2-待发货审核；3-待发货；4-已发货；5-冻结中；6-缺货；7-问题件;）\"},\"refrenceNoPlatform\":{\"type\":\"string\",\"description\":\"订单号\"},\"warehouseName\":{\"type\":\"string\",\"description\":\"发货仓库\"},\"site\":{\"type\":\"string\",\"description\":\"站点\"},\"dateCreate\":{\"type\":\"string\",\"description\":\"创建时间\"},\"dateCreateStr\":{\"type\":\"string\",\"description\":\"创建时间（字符类型）\"},\"refrenceNo\":{\"type\":\"string\",\"description\":\"参考号\"},\"organizationName\":{\"type\":\"string\",\"description\":\"归属团队\"},\"shippingMethodName\":{\"type\":\"string\",\"description\":\"运输方式\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"datePaidPlatform\":{\"type\":\"string\",\"description\":\"付款时间\"},\"datePaidPlatformStr\":{\"type\":\"string\",\"description\":\"付款时间（字符类型）\"},\"refrenceNoWarehouse\":{\"type\":\"null\",\"description\":\"仓库单号\"},\"orderWeight\":{\"type\":\"number\",\"description\":\"发货重量\"},\"orderBuyerId\":{\"type\":\"null\",\"description\":\"买家ID\"},\"dateRelease\":{\"type\":\"string\",\"description\":\"审核时间\"},\"dateReleaseStr\":{\"type\":\"null\",\"description\":\"审核时间（字符类型）\"},\"serviceNumber\":{\"type\":\"null\",\"description\":\"服务商单号\"},\"shippingMethodNo\":{\"type\":\"null\",\"description\":\"跟踪单号\"},\"transactionId\":{\"type\":\"string\",\"description\":\"交易号\"},\"orderBuyerMail\":{\"type\":\"null\",\"description\":\"买家邮箱\"},\"dateWarehouseShipping\":{\"type\":\"string\",\"description\":\"发货时间\"},\"dateWarehouseShippingStr\":{\"type\":\"string\",\"description\":\"发货时间（字符类型）\"},\"refrenceNoSys\":{\"type\":\"null\",\"description\":\"销售订单号\"},\"customerServiceNote\":{\"type\":\"null\",\"description\":\"客服备注\"},\"systemNote\":{\"type\":\"null\",\"description\":\"买家留言\"},\"oaFinancialRemark\":{\"type\":\"null\",\"description\":\"财务备注\"},\"orderBuyerName\":{\"type\":\"null\",\"description\":\"收件人\"},\"recipientCountry\":{\"type\":\"string\",\"description\":\"国家\"},\"recipientProvinceOrState\":{\"type\":\"null\",\"description\":\"州/省\"},\"recipientCity\":{\"type\":\"null\",\"description\":\"城市\"},\"recipientPostalCode\":{\"type\":\"null\",\"description\":\"邮编\"},\"orderBuyerPhone\":{\"type\":\"null\",\"description\":\"电话\"},\"recipientAddress\":{\"type\":\"null\",\"description\":\"街道地址\"},\"orderCurrency\":{\"type\":\"string\",\"description\":\"币种\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"订单币种符号\"},\"dateReleaseStrStr\":{\"type\":\"string\",\"description\":\"审核时间（字符类型）（真实取值）\"}},\"description\":\"订单详情-订单信息和收件信息\"}},\"description\":\"返回数据\"},\"timestamp\":{\"type\":\"string\",\"description\":\"接口返回时间\"},\"copyright\":{\"type\":\"string\",\"description\":\"版权，默认：ECCANG\"},\"requestId\":{\"type\":\"string\",\"description\":\"当前请求唯一ID，traceId\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-订单统计-详情",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028153,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125183,
+      "add_time": 1780970119,
+      "api_opened": true,
+      "catid": 11969,
+      "desc": "<p>查询仓库SKU维度的利润列表，展示每个仓库SKU的产品信息、销量、退货量、退货率、退款率、总销售额、总成本、总费用等数据。<br>\n当用户需要从仓库SKU角度分析利润、定位退货率高或亏损的SKU时使用。<br>\n支持自定义维度和指标列显示；支持按平台、店铺、仓库筛选；需指定日期范围。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "查询仓库SKU维度的利润列表，展示每个仓库SKU的产品信息、销量、退货量、退货率、退款率、总销售额、总成本、总费用等数据。\n当用户需要从仓库SKU角度分析利润、定位退货率高或亏损的SKU时使用。\n支持自定义维度和指标列显示；支持按平台、店铺、仓库筛选；需指定日期范围。",
+      "method": "POST",
+      "path": "/warehouse-sku/page",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/warehouse-sku/page"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码，默认1\",\"default\":1},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小，默认20\",\"default\":20},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，例：saleQty\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序顺序，例：desc\",\"enum\":[\"asc\",\"desc\"]},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种代码，例：RMB\"},\"dimension\":{\"type\":\"string\",\"description\":\"warehouseSkuUnNormal：仓库sku非普通品。\"},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间条件\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间；shipTime-发货时间：auditTime-审核时间；createTime-创建时间；accountTime-核算时间；\",\"enum\":[\"payTime\",\"shipTime\",\"auditTime\",\"createTime\",\"accountTime\"]},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式: yyyy-MM-dd HH:mm:ss\",\"example\":\"2024-01-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式: yyyy-MM-dd HH:mm:ss\",\"example\":\"2024-01-31 23:59:59\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区，例：+8\"}},\"$$ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeType\",\"startTime\",\"endTime\",\"timeZone\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉选项条件列表\",\"items\":{\"type\":\"object\",\"description\":\"下拉选项条件\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉条件查：platform-平台；userAccount-店铺；site-站点；warehousePcName1-一级品类；warehousePcName3-末级品类；sellerResponsibleName-销售负责人；productType-产品类型；warehouse-仓库；warehouseVirtual-仓库属性；\",\"enum\":[\"platform\",\"userAccount\",\"site\",\"warehousePcName1\",\"warehousePcName3\",\"sellerResponsibleName\",\"productType\",\"warehouse\",\"warehouseVirtual\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉值列表，从对应接口查询\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/SelectOptionsCondition\"}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入框选项条件列表\",\"items\":{\"type\":\"object\",\"description\":\"输入框选项条件\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"单行或多行输入条件查询：productSku-SellerSKU；warehouseSku-仓库SKU；productTitle-产品名称；productStyle-产品款式；\",\"enum\":[\"productSku\",\"warehouseSku\",\"productTitle\",\"productStyle\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入值列表，需要输入的搜索条件\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/InputOptionsCondition\"}}},\"$$ref\":\"#/components/schemas/SearchConditionDto\",\"required\":[\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d372e9df47e107d9391a4",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"type\":\"object\",\"description\":\"分页结果\",\"properties\":{\"records\":{\"type\":\"array\",\"description\":\"结果数据列表\",\"items\":{\"type\":\"object\",\"description\":\"WarehouseSku数据\",\"properties\":{\"warehouseSku\":{\"type\":\"string\",\"description\":\"WarehouseSku\"},\"productTitle\":{\"type\":\"string\",\"description\":\"产品名称\"},\"productType\":{\"type\":\"string\",\"description\":\"产品类型\"},\"productTitleUrl\":{\"type\":\"string\",\"description\":\"产品图片\"},\"warehousePcName1\":{\"type\":\"string\",\"description\":\"一级品类\"},\"warehousePcName3\":{\"type\":\"string\",\"description\":\"三级品类\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"site\":{\"type\":\"string\",\"description\":\"站点\"},\"warehouseCode\":{\"type\":\"string\",\"description\":\"仓库code\"},\"warehouseName\":{\"type\":\"string\",\"description\":\"仓库名称\"},\"warehouseVirtual\":{\"type\":\"string\",\"description\":\"仓库属性\"},\"sellerResponsibleName\":{\"type\":\"string\",\"description\":\"销售负责人\"},\"orderCurrency\":{\"type\":\"string\",\"description\":\"币种\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"saleQty\":{\"type\":\"integer\",\"description\":\"销量\"},\"returnQty\":{\"type\":\"integer\",\"description\":\"退货量\"},\"returnRate\":{\"type\":\"string\",\"description\":\"退货率\"},\"refundQty\":{\"type\":\"integer\",\"description\":\"退款量\"},\"refundRate\":{\"type\":\"string\",\"description\":\"退款率\"},\"totalSaleAmount\":{\"type\":\"number\",\"description\":\"总销售额\"},\"totalCostAmount\":{\"type\":\"number\",\"description\":\"总成本\"},\"totalExpenseAmount\":{\"type\":\"number\",\"description\":\"总费用\"},\"estimatedGrossProfit\":{\"type\":\"number\",\"description\":\"预估毛利\"},\"estimatedGrossProfitRate\":{\"type\":\"string\",\"description\":\"预估毛利率\"},\"estimatedGrossProfitRateBigDecimal\":{\"type\":\"number\",\"description\":\"预估毛利率\"},\"warehouseSkuSaleAmount\":{\"type\":\"number\",\"description\":\"商品销售额\"},\"warehouseSkuRefundAmount\":{\"type\":\"number\",\"description\":\"商品退款\"},\"warehouseSkuPurchaseCost\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseReturnCost\":{\"type\":\"number\",\"description\":\"采购成本-退货\"},\"warehouseSkuPurchaseShippingCost\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuPurchaseShippingReturnCost\":{\"type\":\"number\",\"description\":\"采购运费-退货\"},\"warehouseSkuPurchaseTaxCost\":{\"type\":\"number\",\"description\":\"采购税费\"},\"warehouseSkuPurchaseTaxReturnCost\":{\"type\":\"number\",\"description\":\"采购税费-退货\"},\"warehouseSkuFirstShinppingCost\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuFirstShinppingReturnCost\":{\"type\":\"number\",\"description\":\"头程运费-退货\"},\"warehouseSkuFirstTaxCost\":{\"type\":\"number\",\"description\":\"头程税费\"},\"warehouseSkuFirstTaxReturnCost\":{\"type\":\"number\",\"description\":\"头程税费-退货\"},\"platformShipFee\":{\"type\":\"number\",\"description\":\"平台运费\"},\"platformPayFee\":{\"type\":\"number\",\"description\":\"支付手续费\"},\"platformFee\":{\"type\":\"number\",\"description\":\"平台手续费\"},\"fbaFee\":{\"type\":\"number\",\"description\":\"FBA费用\"},\"platformRebateFee\":{\"type\":\"number\",\"description\":\"平台补贴费\"},\"productTax\":{\"type\":\"number\",\"description\":\"税费\"},\"warehouseSkuPackageFee\":{\"type\":\"number\",\"description\":\"包材费用\"},\"warehouseSkuShippingFee\":{\"type\":\"number\",\"description\":\"派送运费\"},\"otherFee\":{\"type\":\"number\",\"description\":\"其他费用\"},\"warehouseSkuManagementCost\":{\"type\":\"number\",\"description\":\"管理费\"},\"warehouseSkuManagementReturnCost\":{\"type\":\"number\",\"description\":\"管理费-退货\"},\"warehouseSkuOrg\":{\"type\":\"string\",\"description\":\"原始SKU\"},\"subSkuList\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"description\":\"子sku数据\"},\"mfeeTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"mfeeItemMap\":{\"type\":\"string\",\"description\":\"线下费用费用项（Map类型，key为费用项编码（字符类型），value为费用项全名（字符类型））\"},\"mfeeItemNameMap\":{\"type\":\"string\",\"description\":\"线下费用明细（Map类型，key为费用项编码（字符类型），value为费用项金额（数值类型））\"}},\"$$ref\":\"#/components/schemas/SellerSkuVo\",\"required\":[\"warehouseSku\"]}},\"total\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"总记录数\"},\"pageSize\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"每页大小\"},\"pageNo\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"当前页码\"}},\"$$ref\":\"#/components/schemas/PageResultSellerSkuVo\"}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [
+        "仓库SKU"
+      ],
+      "title": "多平台利润-仓库SKU-列表",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028206,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125219,
+      "add_time": 1781063538,
+      "api_opened": false,
+      "catid": 11965,
+      "desc": "<p><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>查询店铺模块的利润总览数据，汇总展示总收入、总支出、毛利及各项费用合计金额。</strong></span><br>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>当</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>用户需</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>要快速</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>查看整</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>体利</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>润概况</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>、无需按维度细</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>分时使</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>用。</strong></span><br>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>支</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>持按</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>平台、</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>店铺、仓</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>库筛选；</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>需指</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>定日期</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>范围；</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>可</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>选择当前页</strong></span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\"><strong>汇总或所有页汇总。</strong></span></p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**查询店铺模块的利润总览数据，汇总展示总收入、总支出、毛利及各项费用合计金额。**</span>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**当**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**用户需**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**要快速**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**查看整**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**体利**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**润概况**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**、无需按维度细**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**分时使**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**用。**</span>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**支**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**持按**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**平台、**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**店铺、仓**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**库筛选；**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**需指**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**定日期**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**范围；**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**可**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**选择当前页**</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">**汇总或所有页汇总。**</span>",
+      "method": "POST",
+      "path": "/user-account/queryOverview",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/user-account/queryOverview"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"type\":\"object\",\"description\":\"搜索条件TO\",\"properties\":{\"timeCondition\":{\"type\":\"object\",\"description\":\"时间条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区，例：+8\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间；auditTime-审核时间；createTime-创建时间；accountTime-核算时间；shipTime-发货时间（默认）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 23:59:59\"}},\"$$ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉条件查询：platform-平台；userAccount-店铺；warehouse-仓库；warehouseVirtual-仓库属性\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；userAccount-店铺；warehouse-仓库；warehouseVirtual-仓库属性\"},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉值\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/SelectOptionsCondition\"}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入条件查询：warehouseSku-仓库SKU；productTitle-产品名称\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：warehouseSku-仓库SKU；productTitle-产品名称\"},\"inputValue\":{\"type\":\"array\",\"description\":\"输入值\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/InputOptionsCondition\"}},\"currencyCode\":{\"type\":\"string\",\"description\":\"支持币种\"},\"dimension\":{\"type\":\"string\",\"description\":\"计算维度\"}},\"$$ref\":\"#/components/schemas/SearchConditionDto\",\"required\":[\"timeCondition\",\"currencyCode\",\"dimension\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d37939df47e107d9391b3",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"data\":{\"type\":\"object\",\"properties\":{\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售金额\"},\"warehouseSkuShipFee\":{\"type\":\"number\",\"description\":\"销售运费\"},\"warehouseSkuSellerRebate\":{\"type\":\"number\",\"description\":\"平台补贴\"},\"warehouseSkuFinalValuefee\":{\"type\":\"number\",\"description\":\"平台手续费\"},\"warehouseSkuPlatformfee\":{\"type\":\"number\",\"description\":\"支付手续费\"},\"warehouseSkuFbaFee\":{\"type\":\"number\",\"description\":\"FBA费\"},\"warehouseSkuOtherFee\":{\"type\":\"number\",\"description\":\"其他费用\"},\"rmapWarehouseAmountTotalPrice\":{\"type\":\"number\",\"description\":\"退款金额\"},\"warehouseSkuPurchaseCostReceiving\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseShipFeeReceiving\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuPurchaseTaxationFeeReceiving\":{\"type\":\"number\",\"description\":\"采购税费\"},\"warehouseSkuShippingFeeReceiving\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuTariffFeeReceiving\":{\"type\":\"number\",\"description\":\"头程税费\"},\"warehouseSkuShippingFee\":{\"type\":\"number\",\"description\":\"尾程费用\"},\"warehouseSkuPackageFee\":{\"type\":\"number\",\"description\":\"包材费用\"},\"warehouseSkuManagementCost\":{\"type\":\"number\",\"description\":\"管理费\"},\"warehouseSkuManagementReturnCost\":{\"type\":\"number\",\"description\":\"管理费-退货\"},\"returnWarehouseSkuPurchaseCostReceiving\":{\"type\":\"number\",\"description\":\"采购成本-退货\"},\"returnWarehouseSkuPurchaseShipFeeReceiving\":{\"type\":\"number\",\"description\":\"采购运费-退货\"},\"returnWarehouseSkuPurchaseTaxationFeeReceiving\":{\"type\":\"number\",\"description\":\"采购税费-退货\"},\"returnWarehouseSkuShippingFeeReceiving\":{\"type\":\"number\",\"description\":\"头程运费-退货\"},\"returnWarehouseSkuTariffFeeReceiving\":{\"type\":\"number\",\"description\":\"头程税费-退货\"},\"totalRevenue\":{\"type\":\"number\",\"description\":\"总收入\"},\"grossCharge\":{\"type\":\"number\",\"description\":\"总支出\"},\"grossProfit\":{\"type\":\"number\",\"description\":\"毛利\"},\"grossProfitRate\":{\"type\":\"string\",\"description\":\"毛利率\"},\"salesAmountGoodsRatio\":{\"type\":\"string\",\"description\":\"销售金额占比\"},\"warehouseSkuSellerRebateRatio\":{\"type\":\"string\",\"description\":\"平台补贴占比\"},\"warehouseSkuShipFeeRatio\":{\"type\":\"string\",\"description\":\"销售运费占比\"},\"warehouseSkuFinalValuefeeRatio\":{\"type\":\"string\",\"description\":\"平台手续费占比\"},\"warehouseSkuPlatformfeeRatio\":{\"type\":\"string\",\"description\":\"支付手续费占比\"},\"warehouseSkuFbaFeeRatio\":{\"type\":\"string\",\"description\":\"FBA费占比\"},\"warehouseSkuOtherFeeRatio\":{\"type\":\"string\",\"description\":\"其他费用占比\"},\"rmapWarehouseAmountTotalPriceRatio\":{\"type\":\"string\",\"description\":\"退款金额占比\"},\"warehouseSkuPurchaseCostReceivingRatio\":{\"type\":\"string\",\"description\":\"采购成本占比\"},\"warehouseSkuPurchaseShipFeeReceivingRatio\":{\"type\":\"string\",\"description\":\"采购运费占比\"},\"warehouseSkuPurchaseTaxationFeeReceivingRatio\":{\"type\":\"string\",\"description\":\"采购税费占比\"},\"warehouseSkuShippingFeeReceivingRatio\":{\"type\":\"string\",\"description\":\"头程运费占比\"},\"warehouseSkuTariffFeeReceivingRatio\":{\"type\":\"string\",\"description\":\"头程税费占比\"},\"warehouseSkuShippingFeeRatio\":{\"type\":\"string\",\"description\":\"尾程费用占比\"},\"warehouseSkuPackageFeeRatio\":{\"type\":\"string\",\"description\":\"包材费用占比\"},\"warehouseSkuManagementCostRatio\":{\"type\":\"string\",\"description\":\"管理费占比\"},\"warehouseSkuManagementReturnCostRatio\":{\"type\":\"string\",\"description\":\"管理费-退货占比\"},\"returnWarehouseSkuTariffFeeReceivingRatio\":{\"type\":\"string\",\"description\":\"头程税费-退货占比\"},\"returnWarehouseSkuShippingFeeReceivingRatio\":{\"type\":\"string\",\"description\":\"头程运费-退货占比\"},\"returnWarehouseSkuPurchaseShipFeeReceivingRatio\":{\"type\":\"string\",\"description\":\"采购运费-退货占比\"},\"returnWarehouseSkuPurchaseTaxationFeeReceivingRatio\":{\"type\":\"string\",\"description\":\"采购税费-退货占比\"},\"returnWarehouseSkuPurchaseCostReceivingRatio\":{\"type\":\"string\",\"description\":\"采购成本-退货占比\"},\"grossProfitRatio\":{\"type\":\"string\",\"description\":\"毛利占比\"},\"warehouseSkuPurchaseCost\":{\"type\":\"number\",\"description\":\"仓库SKU采购成本\"},\"warehouseSkuPurchaseCostRatio\":{\"type\":\"string\",\"description\":\"仓库SKU采购成本占比\"},\"warehouseSkuPurchaseShippingFee\":{\"type\":\"number\",\"description\":\"仓库SKU采购运费\"},\"warehouseSkuPurchaseShippingFeeRatio\":{\"type\":\"string\",\"description\":\"仓库SKU采购运费占比\"},\"warehouseSkuPurchaseTaxationFee\":{\"type\":\"number\",\"description\":\"仓库SKU采购税费\"},\"warehouseSkuPurchaseTaxationFeeRatio\":{\"type\":\"string\",\"description\":\"仓库SKU采购税费占比\"},\"warehouseSkuTariffFee\":{\"type\":\"number\",\"description\":\"仓库SKU头程税费\"},\"warehouseSkuTariffFeeRatio\":{\"type\":\"string\",\"description\":\"仓库SKU头程税费占比\"},\"warehouseSkuFirstCarrierFreight\":{\"type\":\"number\",\"description\":\"仓库SKU头程运费\"},\"warehouseSkuFirstCarrierFreightRatio\":{\"type\":\"string\",\"description\":\"仓库SKU头程运费占比\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"currencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"mfeeTotalRatio\":{\"type\":\"string\"},\"mfeeTotal\":{\"type\":\"number\"}},\"$$ref\":\"#/components/schemas/UserAccountOverviewVo\",\"description\":\"数据\"},\"timestamp\":{\"type\":\"string\"},\"copyright\":{\"type\":\"string\"},\"requestId\":{\"type\":\"string\"}},\"$$ref\":\"#/components/schemas/DataResultUserAccountOverviewVo\"}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-店铺维度-毛利/总收入/总支出汇总",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028307,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125223,
+      "add_time": 1781063813,
+      "api_opened": false,
+      "catid": 11965,
+      "desc": "<p><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">查询店铺模块的多维度利润分析列表，支持自由组合维度列（平台、店铺、仓库、品类、负责人等）进行交叉分析，展示各维度组合下的收入、支出、毛利及各项费用数据。</span><br>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">当</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">用户需要</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">从多个</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">维度交叉</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">分析</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">利润、</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">定位亏损维度</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">组合或对</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">比不同维度下的</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">盈利表现时</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">使用。</span><br>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">支</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">持自</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">定义维度列显</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">示和排</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">序；支持</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">按平</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">台、店铺、仓库</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">筛选；需</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">指定日期范围和维度组合</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">。</span></p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">查询店铺模块的多维度利润分析列表，支持自由组合维度列（平台、店铺、仓库、品类、负责人等）进行交叉分析，展示各维度组合下的收入、支出、毛利及各项费用数据。</span>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">当</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">用户需要</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">从多个</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">维度交叉</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">分析</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">利润、</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">定位亏损维度</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">组合或对</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">比不同维度下的</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">盈利表现时</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">使用。</span>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">支</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">持自</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">定义维度列显</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">示和排</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">序；支持</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">按平</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">台、店铺、仓库</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">筛选；需</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">指定日期范围和维度组合</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">。</span>",
+      "method": "POST",
+      "path": "/user-account/queryMoreAnalysis",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/user-account/queryMoreAnalysis"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"type\":\"object\",\"description\":\"搜索条件TO\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"页码\"},\"pageSize\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"页大小\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段（驼峰命名，如totalRevenue、grossCharge等）\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序方式：asc-升序；desc-降序\"},\"viewType\":{\"type\":\"array\",\"description\":\"维度：platform-平台；userAccount-店铺；warehouseCode-仓库；warehousePcName1Id-一级品类ID；warehousePcName2Id-二级品类ID；warehousePcName3Id-末级品类ID；warehouseVirtual-仓库属性；sellerResponsibleCode-销售负责人编码；developResponsibleCode-开发负责人编码；purchaseUserCode-采购人编码；productSkuUserCode-产品SKU负责人编码\",\"items\":{\"type\":\"string\"}},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种，付款币种-付款币种 RMB-人民币 USD-美元 EUR-欧元 GBP-英镑 JPY-日元 AUD-澳大利亚元\"},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间；auditTime-审核时间；createTime-创建时间；accountTime-核算时间；shipTime-发货时间（默认）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 23:59:59\"}},\"$$ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉条件查询：platform-平台；userAccount-店铺；warehouse-仓库；warehouseVirtual-仓库属性\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；userAccount-店铺；warehouse-仓库；warehouseVirtual-仓库属性\"},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉值\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/SelectOptionsCondition\"}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入条件查询：warehouseSku-仓库SKU；productTitle-产品名称\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：warehouseSku-仓库SKU；productTitle-产品名称\"},\"inputValue\":{\"type\":\"array\",\"description\":\"输入值\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/InputOptionsCondition\"}}},\"$$ref\":\"#/components/schemas/SearchConditionDto\",\"required\":[\"sortOrder\",\"sortField\",\"timeCondition\",\"pageNo\",\"pageSize\",\"currencyCode\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d37879df47e107d9391b1",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"状态码，200表示成功\"},\"message\":{\"type\":\"string\",\"description\":\"提示信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"array\",\"description\":\"数据列表\",\"items\":{\"type\":\"object\",\"properties\":{\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺别名\"},\"recipientCountry\":{\"type\":\"string\",\"description\":\"收货国家\"},\"warehouseName\":{\"type\":\"string\",\"description\":\"仓库名称\"},\"warehouseVirtual\":{\"type\":\"string\",\"description\":\"仓库属性\"},\"warehouseCode\":{\"type\":\"string\",\"description\":\"仓库代码\"},\"sellerResponsibleName\":{\"type\":\"string\",\"description\":\"销售负责人\"},\"sellerResponsibleCode\":{\"type\":\"string\",\"description\":\"销售负责人代码\"},\"developResponsibleName\":{\"type\":\"string\",\"description\":\"开发负责人\"},\"developResponsibleCode\":{\"type\":\"string\",\"description\":\"开发负责人代码\"},\"purchaseUserName\":{\"type\":\"string\",\"description\":\"采购负责人\"},\"purchaseUserCode\":{\"type\":\"string\",\"description\":\"采购负责人代码\"},\"productSkuUserName\":{\"type\":\"string\",\"description\":\"平台sku负责人\"},\"productSkuUserCode\":{\"type\":\"string\",\"description\":\"平台sku负责人代码\"},\"warehousePcName1\":{\"type\":\"string\",\"description\":\"一级品类\"},\"warehousePcName2\":{\"type\":\"string\",\"description\":\"二级品类\"},\"warehousePcName3\":{\"type\":\"string\",\"description\":\"三级品类\"},\"warehousePcName1Id\":{\"type\":\"string\",\"description\":\"一级品类代码\"},\"warehousePcName2Id\":{\"type\":\"string\",\"description\":\"二级品类代码\"},\"warehousePcName3Id\":{\"type\":\"string\",\"description\":\"三级品类代码\"},\"totalRevenue\":{\"type\":\"string\",\"description\":\"总收入\"},\"grossCharge\":{\"type\":\"string\",\"description\":\"总支出\"},\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售金额\"},\"warehouseSkuShipFee\":{\"type\":\"number\",\"description\":\"平台运费\"},\"warehouseSkuSellerRebate\":{\"type\":\"number\",\"description\":\"平台补贴\"},\"warehouseSkuFinalValuefee\":{\"type\":\"number\",\"description\":\"平台手续费\"},\"warehouseSkuPlatformfee\":{\"type\":\"number\",\"description\":\"支付手续费\"},\"warehouseSkuFbaFee\":{\"type\":\"number\",\"description\":\"FBA费\"},\"warehouseSkuOtherFee\":{\"type\":\"number\",\"description\":\"其他费用\"},\"rmapWarehouseAmountTotalPrice\":{\"type\":\"number\",\"description\":\"退款金额\"},\"warehouseSkuPurchaseCostReceiving\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseShipFeeReceiving\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuPurchaseTaxationFeeReceiving\":{\"type\":\"number\",\"description\":\"采购税费\"},\"warehouseSkuShippingFeeReceiving\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuTariffFeeReceiving\":{\"type\":\"number\",\"description\":\"头程税费\"},\"warehouseSkuPackageFee\":{\"type\":\"number\",\"description\":\"包材费用\"},\"warehouseSkuShippingFee\":{\"type\":\"number\",\"description\":\"尾程费用\"},\"grossProfit\":{\"type\":\"number\",\"description\":\"毛利\"},\"warehouseSkuUnitSales\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"销量\"},\"mFeeTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"warehouseSkuManagementCost\":{\"type\":\"number\",\"description\":\"管理费\"},\"warehouseSkuManagementReturnCost\":{\"type\":\"number\",\"description\":\"管理费-退货\"},\"returnWarehouseSkuPurchaseCostReceiving\":{\"type\":\"number\",\"description\":\"采购成本-退货\"},\"returnWarehouseSkuPurchaseShipFeeReceiving\":{\"type\":\"number\",\"description\":\"采购运费-退货\"},\"returnWarehouseSkuPurchaseTaxationFeeReceiving\":{\"type\":\"number\",\"description\":\"采购税费-退货\"},\"returnWarehouseSkuShippingFeeReceiving\":{\"type\":\"number\",\"description\":\"头程运费-退货\"},\"returnWarehouseSkuTariffFeeReceiving\":{\"type\":\"number\",\"description\":\"头程税费-退货\"},\"warehouseSkuPurchaseCost\":{\"type\":\"number\",\"description\":\"仓库SKU采购成本\"},\"warehouseSkuPurchaseShippingFee\":{\"type\":\"number\",\"description\":\"仓库SKU采购运费\"},\"warehouseSkuPurchaseTaxationFee\":{\"type\":\"number\",\"description\":\"仓库SKU采购税费\"},\"warehouseSkuTariffFee\":{\"type\":\"number\",\"description\":\"仓库SKU头程税费\"},\"warehouseSkuFirstCarrierFreight\":{\"type\":\"number\",\"description\":\"仓库SKU头程运费\"},\"dynamicFields\":{\"type\":\"object\",\"description\":\"动态列字段\",\"additionalProperties\":{},\"properties\":{}}}}},\"total\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"总条数\"},\"pageSize\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"页面大小\"},\"pageNo\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"当前页\"}},\"description\":\"数据\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-店铺维度-更多分析",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028295,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125231,
+      "add_time": 1781071893,
+      "api_opened": false,
+      "catid": 11965,
+      "desc": "<p><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">查询店铺维度的利润明细列表，按平台、店铺、仓库维度分组展示各维度的总收入、总支出、毛利、毛利率及各项费用明细。</span><br>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">当</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">用户需要</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">从指定</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">维度角度</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">查看</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">利润明</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">细、对</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">比不同</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">平台</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">/店铺</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">/仓库的</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">盈利情</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">况时使</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">用。</span><br>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">支</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">持</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">按平</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">台、店铺</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">、仓</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">库筛选</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">；需指定日</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">期范围和维度分</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">组</span></p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">查询店铺维度的利润明细列表，按平台、店铺、仓库维度分组展示各维度的总收入、总支出、毛利、毛利率及各项费用明细。</span>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">当</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">用户需要</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">从指定</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">维度角度</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">查看</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">利润明</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">细、对</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">比不同</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">平台</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">/店铺</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">/仓库的</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">盈利情</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">况时使</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">用。</span>\n<span class=\"colour\" style=\"color:rgb(214, 214, 211)\">支</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">持</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">按平</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">台、店铺</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">、仓</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">库筛选</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">；需指定日</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">期范围和维度分</span><span class=\"colour\" style=\"color:rgb(214, 214, 211)\">组</span>",
+      "method": "POST",
+      "path": "/user-account/queryDetail",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/user-account/queryDetail"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"type\":\"object\",\"description\":\"搜索条件TO\",\"properties\":{\"pageTotalType\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"统计类型\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种，付款币种-付款币种 RMB-人民币 USD-美元 EUR-欧元 GBP-英镑 JPY-日元 AUD-澳大利亚元\"},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间条件\",\"properties\":{\"timeZone\":{\"type\":\"string\",\"description\":\"时区\"},\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间；auditTime-审核时间；createTime-创建时间；accountTime-核算时间；shipTime-发货时间（默认）\"},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间,格式：yyyy-MM-dd HH:mm:ss，eg: 2025-06-01 23:59:59\"}},\"$$ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeZone\",\"timeType\",\"startTime\",\"endTime\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉条件查询：platform-平台；userAccount-店铺；warehouse-仓库；warehouseVirtual-仓库属性\",\"items\":{\"type\":\"object\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉类型：platform-平台；userAccount-店铺；warehouse-仓库；warehouseVirtual-仓库属性\"},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉值\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/SelectOptionsCondition\"}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入条件查询：warehouseSku-仓库SKU；productTitle-产品名称\",\"items\":{\"type\":\"object\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"输入类型：warehouseSku-仓库SKU；productTitle-产品名称\"},\"inputValue\":{\"type\":\"array\",\"description\":\"输入值\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/InputOptionsCondition\"}},\"dimension\":{\"type\":\"string\",\"description\":\"维度(platform-平台；userAccount-店铺；warehouseCode-仓库)\"}},\"$$ref\":\"#/components/schemas/SearchConditionDto\",\"required\":[\"timeCondition\",\"pageTotalType\",\"currencyCode\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d378f9df47e107d9391b2",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"type\":\"object\",\"properties\":{\"code\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"状态码，200表示成功\"},\"message\":{\"type\":\"string\",\"description\":\"提示信息\"},\"data\":{\"type\":\"object\",\"properties\":{\"records\":{\"type\":\"array\",\"description\":\"数据列表\",\"items\":{\"type\":\"object\",\"properties\":{\"platform\":{\"type\":\"string\",\"description\":\"平台\"},\"userAccount\":{\"type\":\"string\",\"description\":\"店铺英文名\"},\"platformUserName\":{\"type\":\"string\",\"description\":\"店铺别名\"},\"warehouseCode\":{\"type\":\"string\",\"description\":\"仓库代码\"},\"warehouseName\":{\"type\":\"string\",\"description\":\"仓库名称\"},\"dimension\":{\"type\":\"string\",\"description\":\"维度(platform-平台；warehouse-仓库；userAccount-店铺)\"},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种\"},\"warehouseSkuUnitSales\":{\"type\":\"integer\",\"format\":\"int32\",\"description\":\"销售数量\"},\"salesAmountGoods\":{\"type\":\"number\",\"description\":\"销售金额\"},\"warehouseSkuShipFee\":{\"type\":\"number\",\"description\":\"销售运费\"},\"warehouseSkuSellerRebate\":{\"type\":\"number\",\"description\":\"平台补贴\"},\"totalRevenue\":{\"type\":\"number\",\"description\":\"总收入\"},\"grossCharge\":{\"type\":\"number\",\"description\":\"总支出\"},\"warehouseSkuFinalvaluefee\":{\"type\":\"number\",\"description\":\"平台手续费\"},\"warehouseSkuPlatformfee\":{\"type\":\"number\",\"description\":\"支付手续费\"},\"warehouseSkuFbaFee\":{\"type\":\"number\",\"description\":\"FBA费\"},\"warehouseSkuOtherFee\":{\"type\":\"number\",\"description\":\"其他费用\"},\"rmapWarehouseAmountTotalPrice\":{\"type\":\"number\",\"description\":\"退款金额\"},\"warehouseSkuPurchaseCostReceiving\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseShipFeeReceiving\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuPurchaseTaxationFeeReceiving\":{\"type\":\"number\",\"description\":\"采购税费\"},\"warehouseSkuShippingFeeReceiving\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuTariffFeeReceiving\":{\"type\":\"number\",\"description\":\"头程税费\"},\"warehouseSkuShippingFee\":{\"type\":\"number\",\"description\":\"尾程费用\"},\"warehouseSkuPackageFee\":{\"type\":\"number\",\"description\":\"包材费用\"},\"mFeeTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"warehouseSkuManagementCost\":{\"type\":\"number\",\"description\":\"管理费\"},\"warehouseSkuManagementReturnCost\":{\"type\":\"number\",\"description\":\"管理费-退货\"},\"returnWarehouseSkuTariffFeeReceiving\":{\"type\":\"number\",\"description\":\"头程税费-退货\"},\"returnWarehouseSkuShippingFeeReceiving\":{\"type\":\"number\",\"description\":\"头程运费-退货\"},\"returnWarehouseSkuPurchaseShipFeeReceiving\":{\"type\":\"number\",\"description\":\"采购运费-退货\"},\"returnWarehouseSkuPurchaseTaxationFeeReceiving\":{\"type\":\"number\",\"description\":\"采购税费-退货\"},\"returnWarehouseSkuPurchaseCostReceiving\":{\"type\":\"number\",\"description\":\"采购成本-退货\"},\"grossProfit\":{\"type\":\"number\",\"description\":\"毛利\"},\"grossProfitRate\":{\"type\":\"string\",\"description\":\"毛利率\"},\"grossProfitRatio\":{\"type\":\"string\",\"description\":\"利润率\"},\"totalRevenueRatio\":{\"type\":\"string\",\"description\":\"收入比率\"},\"grossChargeRatio\":{\"type\":\"string\",\"description\":\"支出比率\"},\"warehouseSkuPurchaseCost\":{\"type\":\"number\",\"description\":\"仓库SKU采购成本\"},\"warehouseSkuPurchaseShippingFee\":{\"type\":\"number\",\"description\":\"仓库SKU采购运费\"},\"warehouseSkuPurchaseTaxationFee\":{\"type\":\"number\",\"description\":\"仓库SKU采购税费\"},\"warehouseSkuFirstCarrierFreight\":{\"type\":\"number\",\"description\":\"仓库SKU头程运费\"},\"warehouseSkuTariffFee\":{\"type\":\"number\",\"description\":\"仓库SKU头程税费\"}}}},\"total\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"总条数\"},\"pageSize\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"页面大小\"},\"pageNo\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"当前页\"}},\"description\":\"数据\"}}}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [],
+      "title": "多平台利润-店铺维度-利润/收入/支出分布情况",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028303,
+      "username": "超级管理员"
+    },
+    {
+      "__v": 0,
+      "_id": 125852,
+      "add_time": 1782370132,
+      "api_opened": true,
+      "catid": 11969,
+      "desc": "<p>获取仓库SKU利润的所有页汇总数据，底部显示合计行包含总销售额、总成本、总费用、预估毛利等。<br>\n当用户需要查看仓库SKU利润的全局概览或导出汇总统计时使用。<br>\n仍为分页展示但底部含全量合计行。</p>\n",
+      "edit_uid": 0,
+      "index": 0,
+      "markdown": "获取仓库SKU利润的所有页汇总数据，底部显示合计行包含总销售额、总成本、总费用、预估毛利等。\n当用户需要查看仓库SKU利润的全局概览或导出汇总统计时使用。\n仍为分页展示但底部含全量合计行。",
+      "method": "POST",
+      "path": "/warehouse-sku/queryTotal",
+      "project_id": 1134,
+      "query_path": {
+        "params": [],
+        "path": "/warehouse-sku/queryTotal"
+      },
+      "req_body_form": [],
+      "req_body_is_json_schema": true,
+      "req_body_other": "{\"type\":\"object\",\"properties\":{\"pageNo\":{\"type\":\"integer\",\"description\":\"页码，默认1\",\"default\":1},\"pageSize\":{\"type\":\"integer\",\"description\":\"页大小，默认20\",\"default\":20},\"pageTotalType\":{\"type\":\"integer\",\"description\":\"页面汇总类型(0-当前页汇总,1-所有页汇总)，queryTotal接口使用\"},\"sortField\":{\"type\":\"string\",\"description\":\"排序字段，例：saleQty\"},\"sortOrder\":{\"type\":\"string\",\"description\":\"排序顺序，例：desc\",\"enum\":[\"asc\",\"desc\"]},\"currencyCode\":{\"type\":\"string\",\"description\":\"币种代码，例：RMB\"},\"dimension\":{\"type\":\"string\",\"description\":\"warehouseSkuUnNormal：仓库sku非普通品。\"},\"timeCondition\":{\"type\":\"object\",\"description\":\"时间条件\",\"properties\":{\"timeType\":{\"type\":\"string\",\"description\":\"时间类型：payTime-付款时间；shipTime-发货时间：auditTime-审核时间；createTime-创建时间；accountTime-核算时间；\",\"enum\":[\"payTime\",\"shipTime\",\"auditTime\",\"createTime\",\"accountTime\"]},\"startTime\":{\"type\":\"string\",\"description\":\"开始时间，格式: yyyy-MM-dd HH:mm:ss\",\"example\":\"2024-01-01 00:00:00\"},\"endTime\":{\"type\":\"string\",\"description\":\"结束时间，格式: yyyy-MM-dd HH:mm:ss\",\"example\":\"2024-01-31 23:59:59\"},\"timeZone\":{\"type\":\"string\",\"description\":\"时区，例：+8\"}},\"$$ref\":\"#/components/schemas/TimeCondition\",\"required\":[\"timeType\",\"startTime\",\"endTime\",\"timeZone\"]},\"selectOptionsConditionList\":{\"type\":\"array\",\"description\":\"下拉选项条件列表\",\"items\":{\"type\":\"object\",\"description\":\"下拉选项条件\",\"properties\":{\"selectType\":{\"type\":\"string\",\"description\":\"下拉条件查：platform-平台；userAccount-店铺；site-站点；warehousePcName1-一级品类；warehousePcName3-末级品类；sellerResponsibleName-销售负责人；productType-产品类型；warehouse-仓库；warehouseVirtual-仓库属性；\",\"enum\":[\"platform\",\"userAccount\",\"site\",\"warehousePcName1\",\"warehousePcName3\",\"sellerResponsibleName\",\"productType\",\"warehouse\",\"warehouseVirtual\"]},\"selectValue\":{\"type\":\"array\",\"description\":\"下拉值列表，从对应接口查询\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/SelectOptionsCondition\"}},\"inputOptionsConditionList\":{\"type\":\"array\",\"description\":\"输入框选项条件列表\",\"items\":{\"type\":\"object\",\"description\":\"输入框选项条件\",\"properties\":{\"inputType\":{\"type\":\"string\",\"description\":\"单行或多行输入条件查询：productSku-SellerSKU；warehouseSku-仓库SKU；productTitle-产品名称；productStyle-产品款式；\",\"enum\":[\"productSku\",\"warehouseSku\",\"productTitle\",\"productStyle\"]},\"inputValue\":{\"type\":\"array\",\"description\":\"输入值列表，需要输入的搜索条件\",\"items\":{\"type\":\"string\"}}},\"$$ref\":\"#/components/schemas/InputOptionsCondition\"}}},\"$$ref\":\"#/components/schemas/SearchConditionDto\",\"required\":[\"pageNo\",\"pageSize\",\"sortField\",\"sortOrder\",\"currencyCode\",\"timeCondition\",\"pageTotalType\"]}",
+      "req_body_type": "json",
+      "req_headers": [
+        {
+          "_id": "6b0d37239df47e107d9391a3",
+          "name": "Content-Type",
+          "required": "1",
+          "value": "application/json"
+        }
+      ],
+      "req_params": [],
+      "req_query": [],
+      "res_body": "{\"type\":\"object\",\"description\":\"分页结果\",\"properties\":{\"records\":{\"type\":\"array\",\"description\":\"结果数据列表\",\"items\":{\"type\":\"object\",\"description\":\"WarehouseSku数据\",\"properties\":{\"orderCurrency\":{\"type\":\"string\",\"description\":\"币种\"},\"orderCurrencySymbol\":{\"type\":\"string\",\"description\":\"币种符号\"},\"saleQty\":{\"type\":\"integer\",\"description\":\"销量\"},\"returnQty\":{\"type\":\"integer\",\"description\":\"退货量\"},\"returnRate\":{\"type\":\"string\",\"description\":\"退货率\"},\"refundQty\":{\"type\":\"integer\",\"description\":\"退款量\"},\"refundRate\":{\"type\":\"string\",\"description\":\"退款率\"},\"totalSaleAmount\":{\"type\":\"number\",\"description\":\"总销售额\"},\"totalCostAmount\":{\"type\":\"number\",\"description\":\"总成本\"},\"totalExpenseAmount\":{\"type\":\"number\",\"description\":\"总费用\"},\"estimatedGrossProfit\":{\"type\":\"number\",\"description\":\"预估毛利\"},\"estimatedGrossProfitRate\":{\"type\":\"string\",\"description\":\"预估毛利率\"},\"estimatedGrossProfitRateBigDecimal\":{\"type\":\"number\",\"description\":\"预估毛利率\"},\"warehouseSkuSaleAmount\":{\"type\":\"number\",\"description\":\"商品销售额\"},\"warehouseSkuRefundAmount\":{\"type\":\"number\",\"description\":\"商品退款\"},\"warehouseSkuPurchaseCost\":{\"type\":\"number\",\"description\":\"采购成本\"},\"warehouseSkuPurchaseReturnCost\":{\"type\":\"number\",\"description\":\"采购成本-退货\"},\"warehouseSkuPurchaseShippingCost\":{\"type\":\"number\",\"description\":\"采购运费\"},\"warehouseSkuPurchaseShippingReturnCost\":{\"type\":\"number\",\"description\":\"采购运费-退货\"},\"warehouseSkuPurchaseTaxCost\":{\"type\":\"number\",\"description\":\"采购税费\"},\"warehouseSkuPurchaseTaxReturnCost\":{\"type\":\"number\",\"description\":\"采购税费-退货\"},\"warehouseSkuFirstShinppingCost\":{\"type\":\"number\",\"description\":\"头程运费\"},\"warehouseSkuFirstShinppingReturnCost\":{\"type\":\"number\",\"description\":\"头程运费-退货\"},\"warehouseSkuFirstTaxCost\":{\"type\":\"number\",\"description\":\"头程税费\"},\"warehouseSkuFirstTaxReturnCost\":{\"type\":\"number\",\"description\":\"头程税费-退货\"},\"platformShipFee\":{\"type\":\"number\",\"description\":\"平台运费\"},\"platformPayFee\":{\"type\":\"number\",\"description\":\"支付手续费\"},\"platformFee\":{\"type\":\"number\",\"description\":\"平台手续费\"},\"fbaFee\":{\"type\":\"number\",\"description\":\"FBA费用\"},\"platformRebateFee\":{\"type\":\"number\",\"description\":\"平台补贴费\"},\"productTax\":{\"type\":\"number\",\"description\":\"税费\"},\"warehouseSkuPackageFee\":{\"type\":\"number\",\"description\":\"包材费用\"},\"warehouseSkuShippingFee\":{\"type\":\"number\",\"description\":\"派送运费\"},\"otherFee\":{\"type\":\"number\",\"description\":\"其他费用\"},\"warehouseSkuManagementCost\":{\"type\":\"number\",\"description\":\"管理费\"},\"warehouseSkuManagementReturnCost\":{\"type\":\"number\",\"description\":\"管理费-退货\"},\"mfeeTotal\":{\"type\":\"number\",\"description\":\"线下费用汇总\"},\"mfeeItemMap\":{\"type\":\"string\",\"description\":\"线下费用费用项（Map类型，key为费用项编码（字符类型），value为费用项全名（字符类型））\"},\"mfeeItemNameMap\":{\"type\":\"string\",\"description\":\"线下费用明细（Map类型，key为费用项编码（字符类型），value为费用项金额（数值类型））\"}},\"$$ref\":\"#/components/schemas/SellerSkuVo\",\"required\":[]}},\"total\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"总记录数\"},\"pageSize\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"每页大小\"},\"pageNo\":{\"type\":\"integer\",\"format\":\"int64\",\"description\":\"当前页码\"}},\"$$ref\":\"#/components/schemas/PageResultSellerSkuVo\"}",
+      "res_body_is_json_schema": true,
+      "res_body_type": "json",
+      "status": "done",
+      "tag": [
+        "仓库SKU"
+      ],
+      "title": "多平台利润-仓库SKU-所有页汇总",
+      "type": "static",
+      "uid": 1813,
+      "up_time": 1796028195,
+      "username": "超级管理员"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Host-only global plugin: no agent preset or mode is inserted.
+# On enable, index.js registers the ten bundled skills into the global skill
+# registry and adds a short conditional routing note to the system prompt.
+- insert:
+    - id: yecai-expert-team
+      name: '@eccang/dsh-yecai-center-expert'
+      config: {}

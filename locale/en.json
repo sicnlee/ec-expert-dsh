@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Eccang finance center expert team",
+    "description": "A global finance expert plugin for DeepSeek Harness, enabled from Plugins rather than selected as a mode or preset. In any ordinary session it stays inactive until a request matches Eccang finance topics or explicitly names the expert team. Nora then gates access, routes with JEV, and delegates to six business subagents for inventory, estimated multi-platform margin, settlement profit, Amazon profit, Kingdee Cloud ERP, and global sales. The plugin registers ten global skills and one conditional prompt section without replacing the current mode's tools. A Finance button beside the composer opens a capability deck with 6 experts, 54 domains, example questions, and scope limits. Domain contracts and write confirmations follow WorkBuddy 1.7.4; exports require an explicit request and return only the current live link. First use: open this plugin's page, click Login in the Eccang credential panel, and sign in in the browser window that opens. The plugin captures the token automatically and the existing finance tools continue unchanged."
+  }
+}

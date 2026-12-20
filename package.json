@@ -1,0 +1,45 @@
+{
+  "name": "@eccang/dsh-yecai-center-expert",
+  "version": "1.7.4",
+  "private": true,
+  "type": "module",
+  "description": "易仓-业财中心专家团：不需要切换模式的 DeepSeek Harness 全局插件。启用后为普通会话提供 1 主理人 + 6 业务子智能体 + 10 个领域技能。",
+  "author": {
+    "name": "Eccang"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "agents",
+    "client.js",
+    "skills",
+    "docs",
+    "index.js",
+    "login",
+    "locale/*.json",
+    "tests",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  }
+}
